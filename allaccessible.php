@@ -1,10 +1,10 @@
 <?php
 /**
 Plugin Name: AllAccessible
-Plugin URI: https://www.allaccessible.org/
+Plugin URI: https://www.allaccessible.org/platform/wordpress/
 Description: AllAccessible Accessibility Plugin
-Version: 1.0.0
-Author: AllAccessible
+Version: 1.1.0
+Author: AllAccessible Team
 Author URI: https://www.allaccessible.org/
 Text Domain: allaccessible
 */
@@ -28,9 +28,9 @@ Text Domain: allaccessible
 
 /**
  * @package     AllAccessible
- * @version     1.0.0
- * @since       1.0.0
- * @author      AllAccessible
+ * @version     1.1.0
+ * @since       1.1.0
+ * @author      AllAccessible Team
  * @copyright   Copyright (c) 2022 AllAccessible
  * @link        https://www.allaccessible.org/
  * @license     http://www.gnu.org/licenses/gpl.html
@@ -48,7 +48,7 @@ if ( !defined( 'AACB_NAME' ) ) {
 }
 //Set Current Plugin Version
 if ( !defined( 'AACB_VERSION' ) ) {
-    define( 'AACB_VERSION', '1.0.0' );
+    define( 'AACB_VERSION', '1.1.0' );
 }
 //Set Minimum WordPress version for compatibility
 if( !defined( 'AACB_WP_MIN_VERSION' ) ){
@@ -187,8 +187,8 @@ function AllAccessible_activation() {
  */
 function AllAccessible_save_settings() {
 
-  $opt_name = isset($_POST['opt_name']) ? $_POST['opt_name'] : null;
-  $opt_value = isset($_POST['opt_value']) ? $_POST['opt_value'] : null;
+  $opt_name = isset($_POST['opt_name']) ? sanitize_text_field($_POST['opt_name']) : null;
+  $opt_value = isset($_POST['opt_value']) ? sanitize_text_field($_POST['opt_value']) : null;
   $update = update_option($opt_name, $opt_value);
   
 }
@@ -213,7 +213,7 @@ function AllAccessible_log_debug( $message ) {
     if ( is_array( $message ) || is_object( $message ) ) {
       error_log( print_r( $message, true ) );
     } else {
-      error_log( $message );
+      error_log( esc_attr($message) );
     }
   }
 }

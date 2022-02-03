@@ -21,25 +21,20 @@
                 <div class="aacb-col-6">
 
                     <div class="panel">
-                        
-                            <p class="lead">If you have a new app ID, you can update it at anytime using the form below.</p>
-                            <form class="aacb-form" id="AACB_accountForm">
-                                <div class="form-group">
-                                    <label for="aacb_accountID">Account ID</label>
-                                    <input type="text" class="form-control" id="aacb_accountID" name="aacb_accountID" value="<?php echo get_option('aacb_accountID'); ?>">
-                                </div>
-                                <input class="btn btn-primary" type="submit" value="Update">
-                            </form>
+
                         <?php if(!get_option('aacb_accountID')){ ?>
+                            <p class="lead">Connect you AllAccessible account with your email in the form below. If you do not have an existing account, we will create a free 7 day trial for <?php echo get_bloginfo( 'name' ); ?>.</p>
                             <form class="aacb-form" id="AACB_trialForm">
-                                <p>Create a free 7 day trial for <?php echo get_bloginfo( 'name' ); ?>. All you need to do is verify your email below and hit submit. If you don't have an account, we'll automatically create one for you and email you a confirmation. If you already have an account, we'll add this site to your dashboard. We'll create a 7-day trial for your site.</p>
+<!--                                <p>Create a free 7 day trial for --><?php //echo get_bloginfo( 'name' ); ?><!--. All you need to do is verify your email below and hit submit. If you don't have an account, we'll automatically create one for you and email you a confirmation. If you already have an account, we'll add this site to your dashboard. We'll create a 7-day trial for your site.</p>-->
                                 <div class="form-group">
                                     <label for="aacb_email">Your Email (Used to manage your AllAccessible account)</label>
                                     <input type="text" class="form-control" id="aacb_email" name="aacb_email" value="<?php echo $user_info->user_email; ?>">
                                     <input type="hidden" name="aacb_url" id="aacb_url" value="<?php echo get_bloginfo('wpurl'); ?>">
                                 </div>
-                                <input class="btn btn-primary" type="submit" id="aacb-trial-btn" value="Start Trial">
+                                <input class="btn btn-primary" type="submit" id="aacb-trial-btn" value="Connect">
                             </form>
+                        <?php } else { ?>
+                            <p><?php echo get_bloginfo('wpurl'); ?> is connected to AllAccessible under account <?php echo get_option('aacb_accountID'); ?></p>
                         <?php } ?>
                     </div>
 

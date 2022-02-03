@@ -37,7 +37,6 @@ jQuery(document).ready(function ($) {
 
   // process the form
   $('#AACB_trialForm').on('submit', function(event) {
-    alert('submitted');
 
     $('#aacb-trial-btn').prop('disabled', true);
 
