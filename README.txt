@@ -4,8 +4,8 @@ Author URI: https://www.allaccessible.org/
 Contributors: allaccessible
 Tags: accessibility, wcag, ada, section 508, blind users, deaf users, 
 Requires at least: 5.0
-Tested up to: 5.9
-Stable tag: 1.1.2
+Tested up to: 5.9.2
+Stable tag: 1.1.3
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -57,6 +57,9 @@ Our goal is to simplify content management between both platforms. Please share 
 5. Verify the plugin is working on the homepage of the website. 
 
 == Changelog ==
+
+= 1.1.3 =
+* Improved Compatibility
 
 = 1.1.2 =
 * Admin UI Updates

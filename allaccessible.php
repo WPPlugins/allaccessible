@@ -3,7 +3,7 @@
 Plugin Name: AllAccessible
 Plugin URI: https://www.allaccessible.org/platform/wordpress/
 Description: AllAccessible Accessibility Plugin
-Version: 1.1.2
+Version: 1.1.3
 Author: AllAccessible Team
 Author URI: https://www.allaccessible.org/
 Text Domain: allaccessible
@@ -28,7 +28,7 @@ Text Domain: allaccessible
 
 /**
  * @package     AllAccessible
- * @version     1.1.2
+ * @version     1.1.3
  * @since       1.0
  * @author      AllAccessible Team
  * @copyright   Copyright (c) 2022 AllAccessible
@@ -43,74 +43,74 @@ if(!defined('ABSPATH')) {
 // =============================================
 // Define Global Constants
 // =============================================
-if ( !defined( 'AACB_NAME' ) ) {
-    define( 'AACB_NAME', 'AllAccessible' );
+if ( !defined('AACB_NAME') ) {
+    define('AACB_NAME','AllAccessible');
 }
 //Set Current Plugin Version
-if ( !defined( 'AACB_VERSION' ) ) {
-    define( 'AACB_VERSION', '1.1.2' );
+if ( !defined('AACB_VERSION') ) {
+    define('AACB_VERSION','1.1.3');
 }
 //Set Minimum WordPress version for compatibility
-if( !defined( 'AACB_WP_MIN_VERSION' ) ){
-    define( 'AACB_WP_MIN_VERSION', '5.0', true );
+if( !defined('AACB_WP_MIN_VERSION') ){
+    define('AACB_WP_MIN_VERSION','5.0');
 }
 
-if ( !defined( 'AACB_TEXT' ) ) {
-    define( 'AACB_TEXT', 'allaccessible' );
+if ( !defined('AACB_TEXT') ) {
+    define('AACB_TEXT','allaccessible');
 }
 
-if ( !defined( 'AACB_DIR' ) ) {
-    define( 'AACB_DIR', dirname( plugin_basename( __FILE__ ) ) );
+if ( !defined('AACB_DIR') ) {
+    define('AACB_DIR', dirname( plugin_basename( __FILE__ ) ) );
 }
 
 // Set constant URI to the plugin URL.
-if ( !defined( 'AACB_URL' ) ) {
-    define( 'AACB_URL', plugin_dir_url( __FILE__ ) );
+if ( !defined('AACB_URL') ) {
+    define('AACB_URL', plugin_dir_url( __FILE__ ) );
 }
 
 // Set constant path to the plugin directory.
-if ( !defined( 'AACB_PATH' ) ) {
-    define( 'AACB_PATH', plugin_dir_path( __FILE__ ) );
+if ( !defined('AACB_PATH') ) {
+    define('AACB_PATH', plugin_dir_path( __FILE__ ) );
 }
 
 // Set the constant path to the plugin's javascript directory.
-if( !defined( 'AACB_JS' ) ) {
-    define( 'AACB_JS', AACB_URL . trailingslashit( 'assets' ), true );
+if( !defined('AACB_JS') ) {
+    define('AACB_JS', AACB_URL . trailingslashit('assets') );
 }
 
 // Set the constant path to the plugin's CSS directory.
-if( !defined( 'AACB_CSS' ) ) {
-    define( 'AACB_CSS', AACB_URL . trailingslashit( 'assets' ), true );
+if( !defined('AACB_CSS') ) {
+    define('AACB_CSS', AACB_URL . trailingslashit('assets') );
 }
 
 // Set the constant path to the plugin's images directory.
-if( !defined( 'AACB_IMG' ) ) {
-    define( 'AACB_IMG', AACB_URL . trailingslashit( 'assets' ), true );
+if( !defined('AACB_IMG') ) {
+    define('AACB_IMG', AACB_URL . trailingslashit('assets') );
 }
 
 // Set the constant path to the plugin's includes directory.
-if( !defined( 'AACB_INC' ) ) {
-    define( 'AACB_INC', AACB_PATH . trailingslashit( 'inc' ), true );
+if( !defined('AACB_INC') ) {
+    define('AACB_INC', AACB_PATH . trailingslashit('inc') );
 }
 
 // Set the constant path to the plugin's includes directory.
-if( !defined( 'AACB_SUPPORT' ) ) {
-    define( 'AACB_SUPPORT', 'https://support.allaccessible.org/', true );
+if( !defined('AACB_SUPPORT') ) {
+    define('AACB_SUPPORT','https://support.allaccessible.org/');
 }
 
 /**
  *  Load AllAccessible options
  */
 function AllAccessible_getSiteOptions() {
-    $apiUrl      = 'https://app.allaccessible.org/api/get-site-options/';
+    $apiUrl      ='https://app.allaccessible.org/api/get-site-options/';
     $apiResponse = wp_remote_post( $apiUrl,
         [
-            'method'    => 'POST',
-            'sslverify' => false,
-            'headers'   => [
-                'content-type' => 'application/json',
+           'method'   =>'POST',
+           'sslverify'=> false,
+           'headers'  => [
+               'content-type'=>'application/json',
             ],
-            'body'        => json_encode(array('siteId' => get_option('aacb_siteID')))
+           'body'       => json_encode(array('siteId'=> get_option('aacb_siteID')))
         ]
     );
 
@@ -127,20 +127,20 @@ function AllAccessible_settings() {
   $GLOBALS['aacb_accountID'] = get_option('aacb_accountID');
 
   if(!get_option('aacb_siteID') && get_option('aacb_accountID')){
-    $apiUrl      = 'https://app.allaccessible.org/api/get-site-id/';
+    $apiUrl      ='https://app.allaccessible.org/api/get-site-id/';
     $apiResponse = wp_remote_post( $apiUrl,
         [
-            'method'    => 'POST',
-            'sslverify' => false,
-            'headers'   => [
-                'content-type' => 'application/json',
+           'method'   =>'POST',
+           'sslverify'=> false,
+           'headers'  => [
+               'content-type'=>'application/json',
             ],
-            'body'        => json_encode(array('pageUrl' => get_bloginfo('wpurl'), 'accountID' => get_option('aacb_accountID')))
+           'body'       => json_encode(array('pageUrl'=> get_bloginfo('wpurl'),'accountID'=> get_option('aacb_accountID')))
         ]
     );
     $apiBody     = json_decode( wp_remote_retrieve_body( $apiResponse ) );
 
-    update_option( 'aacb_siteID', $apiBody );
+    update_option('aacb_siteID', $apiBody );
   }
 
   $GLOBALS['aacb_accountID'] = get_option('aacb_siteID');
@@ -149,7 +149,7 @@ function AllAccessible_settings() {
     $GLOBALS['aacb_siteOptions'] = AllAccessible_getSiteOptions();
   }
 
-  include AACB_INC . 'AllAccessibleSettings.php';
+  include AACB_INC .'AllAccessibleSettings.php';
 }
 
 //=========================
@@ -157,15 +157,15 @@ function AllAccessible_settings() {
 //=========================
 
 if(get_option('aacb_accountID')){
-    function AllAccessible_loadWidget() {
-        echo '<script data-accessible-account-id="'.get_option('aacb_accountID').'" id="allAccessibleWidget" src="https://app.allaccessible.org/api/'.get_option('aacb_accountID').'.js"></script>';
-    }
-    add_action( 'wp_head', 'AllAccessible_loadWidget' );
+    function AllAccessible_loadWidget() { ?>
+        <script data-accessible-account-id="<?php echo get_option('aacb_accountID'); ?>" id="allAccessibleWidget" src="https://app.allaccessible.org/api/<?php echo get_option('aacb_accountID'); ?>.js"></script>
+    <?php }
+    add_action('wp_head','AllAccessible_loadWidget');
 }
 
 
-register_activation_hook( __FILE__ , 'AllAccessible_Activation' );
-register_deactivation_hook( __FILE__ , 'AllAccessible_Deactivation' );
+register_activation_hook( __FILE__ ,'AllAccessible_Activation');
+register_deactivation_hook( __FILE__ ,'AllAccessible_Deactivation');
 
 
 // =============================================
@@ -177,7 +177,7 @@ register_deactivation_hook( __FILE__ , 'AllAccessible_Deactivation' );
  */
 function AllAccessible_LoadScript($hook){
   
-  if ( 'toplevel_page_allaccessible' != $hook ) {
+  if ('toplevel_page_allaccessible'!= $hook ) {
         wp_enqueue_style('allaccessible-style', AACB_CSS .'allaccessible-style.css',AACB_VERSION);
         return;
     } else {
@@ -195,16 +195,16 @@ add_action('admin_enqueue_scripts','AllAccessible_LoadScript');
 /**
  *  Admin dashboard menu bar
  */
-add_action('admin_menu', 'AllAccessible_integration');
+add_action('admin_menu','AllAccessible_integration');
 
 function AllAccessible_integration() {
   add_menu_page(
-    'AllAccessible', 
-    'AllAccessible', 
-    'manage_options', 
-    'allaccessible', 
-    'allaccessible_settings', 
-    'data:image/svg+xml;base64,PHN2ZyBpZD0iTGF5ZXJfMSIgZGF0YS1uYW1lPSJMYXllciAxIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHhtbG5zOnhsaW5rPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5L3hsaW5rIiB2aWV3Qm94PSIwIDAgMzE3LjkgMzE3Ljg5Ij48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImxpbmVhci1ncmFkaWVudCIgeDE9IjE4My4yOSIgeTE9IjIxOC4yMiIgeDI9IjE4My4yOSIgeTI9IjQxLjI0IiBncmFkaWVudFVuaXRzPSJ1c2VyU3BhY2VPblVzZSI+PHN0b3Agb2Zmc2V0PSIwIiBzdG9wLWNvbG9yPSIjMGY4Y2ZhIi8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjNTRiOGZmIi8+PC9saW5lYXJHcmFkaWVudD48bGluZWFyR3JhZGllbnQgaWQ9ImxpbmVhci1ncmFkaWVudC0yIiB4MT0iMTU4Ljk0IiB5MT0iMzA5LjQ3IiB4Mj0iMTU4Ljk2IiB5Mj0iMjMuMDgiIGdyYWRpZW50VW5pdHM9InVzZXJTcGFjZU9uVXNlIj48c3RvcCBvZmZzZXQ9IjAiIHN0b3AtY29sb3I9IiMwOTU3YjAiLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiMyMTc5ZWIiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cGF0aCBkPSJNMjU2LjYyLDU3Ljg4bC05Ny45LDk3LjlMMTEwLDEwN2MtMTcuOTMtMTcuOTMtNDUsOS4xOC0yNy4xMSwyNy4xMWw2Mi4yLDYyLjJhMTkuMDgsMTkuMDgsMCwwLDAsMTMuMzUsNS41OWguNjdhMTkuMTQsMTkuMTQsMCwwLDAsMTMuMzUtNS41OUwyODMuNzMsODVDMzAxLjY3LDY3LjA2LDI3NC41NSw0MCwyNTYuNjIsNTcuODhaIiBzdHlsZT0iZmlsbC1ydWxlOmV2ZW5vZGQ7ZmlsbDp1cmwoI2xpbmVhci1ncmFkaWVudCkiLz48cGF0aCBkPSJNMTU5LDYwLjMxYTI3Ljg2LDI3Ljg2LDAsMSwxLTI3Ljg2LDI3Ljg1QTI3Ljg1LDI3Ljg1LDAsMCwxLDE1OSw2MC4zMVpNMTU5LDBhMTU4Ljg4LDE1OC44OCwwLDEsMCwxMzguOSw4MS42MiwzMC40OCwzMC40OCwwLDAsMS03LDEwLjU0TDI3OC4yNiwxMDQuOGExMzEuMTEsMTMxLjExLDAsMCwxLTI1Ljc1LDE0NS44MmwtNDcuMzUtNDcuMzVjLTE3LjkzLTE3LjkzLTQ1LDkuMTgtMjcuMTEsMjcuMTFMMjIxLjY2LDI3NEExMzEuMjEsMTMxLjIxLDAsMCwxLDk2LDI3My44M2w0My42LTQzLjZjMTcuOTQtMTcuOTQtOS4xOS00NS0yNy4xMS0yNy4xMUw2NS4xNiwyNTAuNEExMzEsMTMxLDAsMCwxLDI0Mi4yOSw1Ny44OGw3LjE3LTcuMTZhMjkuMzMsMjkuMzMsMCwwLDEsMTcuMTktOC42N0ExNTguNDEsMTU4LjQxLDAsMCwwLDE1OSwwWiIgc3R5bGU9ImZpbGwtcnVsZTpldmVub2RkO2ZpbGw6dXJsKCNsaW5lYXItZ3JhZGllbnQtMikiLz48L3N2Zz4=', 
+   'AllAccessible', 
+   'AllAccessible', 
+   'manage_options', 
+   'allaccessible', 
+   'allaccessible_settings', 
+   'data:image/svg+xml;base64,PHN2ZyBpZD0iTGF5ZXJfMSIgZGF0YS1uYW1lPSJMYXllciAxIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHhtbG5zOnhsaW5rPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5L3hsaW5rIiB2aWV3Qm94PSIwIDAgMzE3LjkgMzE3Ljg5Ij48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImxpbmVhci1ncmFkaWVudCIgeDE9IjE4My4yOSIgeTE9IjIxOC4yMiIgeDI9IjE4My4yOSIgeTI9IjQxLjI0IiBncmFkaWVudFVuaXRzPSJ1c2VyU3BhY2VPblVzZSI+PHN0b3Agb2Zmc2V0PSIwIiBzdG9wLWNvbG9yPSIjMGY4Y2ZhIi8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjNTRiOGZmIi8+PC9saW5lYXJHcmFkaWVudD48bGluZWFyR3JhZGllbnQgaWQ9ImxpbmVhci1ncmFkaWVudC0yIiB4MT0iMTU4Ljk0IiB5MT0iMzA5LjQ3IiB4Mj0iMTU4Ljk2IiB5Mj0iMjMuMDgiIGdyYWRpZW50VW5pdHM9InVzZXJTcGFjZU9uVXNlIj48c3RvcCBvZmZzZXQ9IjAiIHN0b3AtY29sb3I9IiMwOTU3YjAiLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiMyMTc5ZWIiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cGF0aCBkPSJNMjU2LjYyLDU3Ljg4bC05Ny45LDk3LjlMMTEwLDEwN2MtMTcuOTMtMTcuOTMtNDUsOS4xOC0yNy4xMSwyNy4xMWw2Mi4yLDYyLjJhMTkuMDgsMTkuMDgsMCwwLDAsMTMuMzUsNS41OWguNjdhMTkuMTQsMTkuMTQsMCwwLDAsMTMuMzUtNS41OUwyODMuNzMsODVDMzAxLjY3LDY3LjA2LDI3NC41NSw0MCwyNTYuNjIsNTcuODhaIiBzdHlsZT0iZmlsbC1ydWxlOmV2ZW5vZGQ7ZmlsbDp1cmwoI2xpbmVhci1ncmFkaWVudCkiLz48cGF0aCBkPSJNMTU5LDYwLjMxYTI3Ljg2LDI3Ljg2LDAsMSwxLTI3Ljg2LDI3Ljg1QTI3Ljg1LDI3Ljg1LDAsMCwxLDE1OSw2MC4zMVpNMTU5LDBhMTU4Ljg4LDE1OC44OCwwLDEsMCwxMzguOSw4MS42MiwzMC40OCwzMC40OCwwLDAsMS03LDEwLjU0TDI3OC4yNiwxMDQuOGExMzEuMTEsMTMxLjExLDAsMCwxLTI1Ljc1LDE0NS44MmwtNDcuMzUtNDcuMzVjLTE3LjkzLTE3LjkzLTQ1LDkuMTgtMjcuMTEsMjcuMTFMMjIxLjY2LDI3NEExMzEuMjEsMTMxLjIxLDAsMCwxLDk2LDI3My44M2w0My42LTQzLjZjMTcuOTQtMTcuOTQtOS4xOS00NS0yNy4xMS0yNy4xMUw2NS4xNiwyNTAuNEExMzEsMTMxLDAsMCwxLDI0Mi4yOSw1Ny44OGw3LjE3LTcuMTZhMjkuMzMsMjkuMzMsMCwwLDEsMTcuMTktOC42N0ExNTguNDEsMTU4LjQxLDAsMCwwLDE1OSwwWiIgc3R5bGU9ImZpbGwtcnVsZTpldmVub2RkO2ZpbGw6dXJsKCNsaW5lYXItZ3JhZGllbnQtMikiLz48L3N2Zz4=', 
     25
   );
 }
@@ -214,13 +214,13 @@ function AllAccessible_integration() {
  */
 function AllAccessible_activation() {
   global $wpdb;
-  $options = get_option( 'aacb_options' );
+  $options = get_option('aacb_options');
 
   if ( ( $options['aacb_installed'] != 1 ) || ( ! is_array( $options ) ) ) {
     $opt = array(
-      'aacb_installed'           => 1,
+     'aacb_installed'          => 1,
     );
-    update_option( 'aacb_options', $opt );
+    update_option('aacb_options', $opt );
   }
 
 }
@@ -235,7 +235,7 @@ function AllAccessible_save_settings() {
   $update = update_option($opt_name, $opt_value);
   
 }
-add_action('wp_ajax_AllAccessible_save_settings', 'AllAccessible_save_settings');
+add_action('wp_ajax_AllAccessible_save_settings','AllAccessible_save_settings');
 
 /**
  * AllAccessible Deactivation
