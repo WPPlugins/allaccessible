@@ -107,7 +107,7 @@ if(get_option('aacb_accountID')) {
                         <div class="aacb-card-body aacb-col-12">
                         <?php if(!get_option('aacb_accountID')){ ?>
                             <h3><?php _e( 'Unlock the Power of AllAccessible Premium', 'allaccessible' ); ?></h3>
-                            <p class="lead"><?php printf( __( 'Unlock all the benefits of our Ai accessibility automation with a free trial by connecting your AllAccessible account to your email below. Already using the free version? No problem! We\'ll set you up with a free 7-day trial of our premium version. After the trial period, upgrade to the premium version for just $10 a month and enjoy a more accessible digital experience.', 'allaccessible' ), get_bloginfo( 'name' ) ); ?>.</p>
+                            <p class="lead"><?php printf( __( 'Unlock all the benefits of our Ai accessibility automation with a free trial by connecting your AllAccessible account to your email below. Already using the free version? No problem! We\'ll set you up with a free 7-day trial of our premium version. After the trial period, upgrade to the premium version starting at $10 a month and enjoy a more accessible digital experience.', 'allaccessible' ), get_bloginfo( 'name' ) ); ?>.</p>
                             <div class="aacb-row" style="min-height:250px;">
                                 <div class="aacb-col-6">
                                     <p><?php _e( 'Below are some additional features unlocked with AllAccessible Premium. All for Only $10/mo.', 'allaccessible' ); ?><br />

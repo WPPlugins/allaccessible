@@ -2,10 +2,10 @@
 Author: AllAccessible
 Author URI: https://www.allaccessible.org/
 Contributors: allaccessible
-Tags: accessibility, wcag, ada, section 508, accessible, wp accessibility
+Tags: accessibility, wcag, ada, section 508, accessible, wp accessibility, eaa, wcag compliance, ada compliance, accessibility widget
 Requires at least: 5.0
-Tested up to: 6.7.1
-Stable tag: 1.3.6
+Tested up to: 6.8.2
+Stable tag: 1.3.7
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -16,6 +16,21 @@ Unlock true digital accessibility with AllAccessible - a comprehensive plugin dr
 AllAccessible is a powerful WordPress accessibility plugin engineered to augment your website's accessibility for all users. The free version is a breeze to install and offers a fully customizable accessibility widget, enabling content, orientation, and design control to all visitors. We ensure the plugin's compatibility with the latest WordPress versions and regularly introduce new features to stay abreast of evolving accessibility standards.
 
 Boost your website's accessibility with AllAccessible's extensive features:
+
+== Compliance Standards ==
+
+AllAccessible helps your website meet international accessibility standards including:
+
+• ADA (Americans with Disabilities Act)
+• WCAG 2.0, 2.1, & 2.2 (Level AA/AAA)
+• Section 508 (U.S. Federal Standard)
+• European Accessibility Act (EAA EN 301 549)
+• Ontario AODA & Canada ACA
+• UK Equality Act
+• Australian DDA
+• California Unruh Act
+
+By implementing AllAccessible, you're not only enhancing user experience but also reducing the risk of accessibility-related legal issues.
 
 == ♿ Accessibility Widget ♿ ==
 Empower all visitors to personalize their browsing experience on your website, with our dynamic Accessibility Widget that includes:
@@ -46,7 +61,7 @@ Unveil enhanced capabilities with AllAccessible Premium:
 *   Accessibility Accommodation Requests
 
 == 🤖 AI-Powered Accessibility Remediation 🤖 ==
-AllAccessible Premium employs advanced AI technology to continuously scan your website for accessibility gaps, dynamically applying non-invasive adjustments in real-time.
+AllAccessible Premium employs advanced Artificial Intelligence (Ai) technology to continuously scan your website for accessibility gaps, dynamically applying non-invasive adjustments in real-time.
 
 Our AI does the heavy lifting for you, including:
 
@@ -79,7 +94,7 @@ AllAccessible provides dedicated support, to help answer any questions you may h
 == 🤝 Partner Program 🤝 ==
 AllAccessible offers a profitable, flexible, and simple partner program to help digital agencies build their own branded solutions powered by AllAccessible. These solutions provide your clients with competitive accessibility solutions while generating new sources of revenue for you!
 
-Partners can leverage AllAccessible’s technology to create differentiated services across a wide range of website accessibility use cases such as:
+Partners can leverage AllAccessible's technology to create differentiated services across a wide range of website accessibility use cases such as:
 
 *	White Label and Resell
 *	Implementation & Configuration
@@ -103,11 +118,13 @@ Partners receive additional benefits including:
 
 = Is AllAccessible Free? =
 
-AllAccessible for WordPress included a basic widget that is free. The widget include contrast, color, sizing, and other minor adjustments. We do offer a more comprehensive premium solution that can be activated from within the plugin settings.
+Yes! AllAccessible for WordPress includes a free accessibility widget with essential features like contrast controls, color adjustments, text sizing, and spacing modifications. The free version is perfect for basic accessibility needs. 
+
+For comprehensive compliance, we offer AllAccessible Premium at $10/month which includes AI-powered remediation, compliance scanning, detailed reports, and advanced widget features. Non-profit organizations can apply for a free premium license.
 
 = Do I need to change any code on my site? =
 
-No! This plugin will connect the accessibility widget to your WordPress wesbite with no coding required.
+No! This plugin will connect the accessibility widget to your WordPress website with no coding required.
 
 = Can I damage my site with this plugin? =
 
@@ -120,7 +137,7 @@ We allow for unlimited subdomains, so one license can be applied to all of your 
 == Screenshots ==
 
 1. Frontend accessibility widget allows users to modify their view of the website.
-2. The widget is customizable in the WP Admin area.
+2. The widget is customizable in the WordPress Admin area.
 3. Access to complete website accessibility audits in the AllAccessible dashboard.
 4. Widget and Accessibility engagement stats available in the AllAccessible dashboard.
 5. Manage Ai Remediation elements in the AllAccessible dashboard.
@@ -140,7 +157,7 @@ Our goal is to simplify content management between both platforms. Please share 
 
 2. Activate the plugin through the 'Plugins' menu in WordPress. Verify the free version plugin is working on the homepage of the website.
 
-3. To enable AllAccessible premium, click the AllAccessible menu item in the WP Admin to get to the settings page. The settings page make an API call to our service to retrieve plugin settings. The API call is only made when visiting the settings page.
+3. To enable AllAccessible premium, click the AllAccessible menu item in the WordPress Admin to get to the settings page. The settings page make an API call to our service to retrieve plugin settings. The API call is only made when visiting the settings page.
 
 4. Under the AllAccessible Account Authorization area you'll have two options: If you have an existing account with AllAccessible, please add the account id in the field. If you do not have an account, simply verify your email address and click create account.
 
@@ -150,6 +167,14 @@ Our goal is to simplify content management between both platforms. Please share 
 
 == Changelog ==
 
+
+
+= 1.3.7 =
+* Improved version management system
+* Added proper uninstall procedure
+* Enhanced code organization with centralized constants
+* Improved upgrade routines for smoother updates
+
 = 1.3.6 =
 * Improved Efficiency.
 
@@ -157,10 +182,10 @@ Our goal is to simplify content management between both platforms. Please share 
 * Security: Added authorization checks and nonce verification to settings updates. Thanks to 1337_Wannabe for the responsible security disclosure.
 * Security: Restricted option updates to specific plugin settings only.
 * Improved efficiency of settings handling.
-* Tested compatibility with WP 6.7.1
+* Tested compatibility with WordPress 6.7.1
 
 = 1.3.4 =
-* Tested compatibility with WP 6.6.1
+* Tested compatibility with WordPress 6.6.1
 
 = 1.3.3 =
 * Added Polish Translation
@@ -189,7 +214,7 @@ Our goal is to simplify content management between both platforms. Please share 
 * Translation hotfixes and additional languages
 
 = 1.2.6 =
-* Begin translations of WP plugin
+* Begin translations of WordPress plugin
 
 = 1.2.5 =
 * Delete Settings on Plugin Deactivation and improve compatibility with Divi
@@ -210,7 +235,7 @@ Our goal is to simplify content management between both platforms. Please share 
 * Improved Load Time
 
 = 1.1.6 =
-* WP 6.0 Compatibility
+* WordPress 6.0 Compatibility
 
 = 1.1.5 =
 * Improved Security
