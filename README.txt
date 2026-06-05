@@ -5,7 +5,7 @@ Contributors: allaccessible
 Tags: accessibility, wcag, ada, section 508, accessible, wp accessibility, eaa, wcag compliance, ada compliance, accessibility widget
 Requires at least: 5.0
 Tested up to: 6.8.2
-Stable tag: 2.0.2
+Stable tag: 2.0.3
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -166,6 +166,9 @@ Our goal is to simplify content management between both platforms. Please share 
 6. Verify the plugin is working on the homepage of the website.
 
 == Changelog ==
+
+= 2.0.3 = 
+* Added plugin setting reset without having to remove the plugin.
 
 = 2.0.2 =
 * Bug Fixes

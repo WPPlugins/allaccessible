@@ -619,6 +619,59 @@ class AllAccessible_SettingsPage {
                             </a>
                         </div>
 
+                        <div class="aacx-mt-6 aacx-pt-6 aacx-border-t aacx-border-aacx-gray-200">
+                            <h2 class="aacx-text-xl aacx-font-bold aacx-text-aacx-slate-900 aacx-mb-4">
+                                <?php _e('Reset Plugin Data', 'allaccessible'); ?>
+                            </h2>
+                            <p class="aacx-text-aacx-slate-600 aacx-mb-4">
+                                <?php _e('This will clear all plugin settings and data, allowing you to start fresh without deleting the plugin. Your site will revert to the free version.', 'allaccessible'); ?>
+                            </p>
+                            <button type="button"
+                                    id="aacb-reset-plugin-btn"
+                                    class="aacx-px-6 aacx-py-3 aacx-bg-red-600 aacx-text-white aacx-rounded-lg aacx-font-semibold hover:aacx-bg-red-700 aacx-transition-colors">
+                                <?php _e('Reset Plugin Data', 'allaccessible'); ?>
+                            </button>
+                            <div id="aacb-reset-message" class="aacx-mt-4"></div>
+                        </div>
+
+                        <script>
+                        jQuery(document).ready(function($) {
+                            $('#aacb-reset-plugin-btn').on('click', function() {
+                                if (!confirm('<?php echo esc_js(__('Are you sure you want to reset all plugin data? This action cannot be undone and will disconnect your account.', 'allaccessible')); ?>')) {
+                                    return;
+                                }
+
+                                var $btn = $(this).prop('disabled', true);
+                                var originalText = $btn.text();
+                                $btn.text('<?php echo esc_js(__('Resetting...', 'allaccessible')); ?>');
+
+                                $.ajax({
+                                    url: ajaxurl,
+                                    type: 'POST',
+                                    data: {
+                                        action: 'aacb_reset_plugin_data',
+                                        _wpnonce: '<?php echo wp_create_nonce('aacb_reset_plugin'); ?>'
+                                    },
+                                    success: function(response) {
+                                        if (response.success) {
+                                            $('#aacb-reset-message').html('<div class="aacx-p-4 aacx-bg-aacx-secondary-100 aacx-text-aacx-secondary-800 aacx-rounded-lg"><?php echo esc_js(__('Plugin data has been reset. Reloading...', 'allaccessible')); ?></div>');
+                                            setTimeout(function() {
+                                                window.location.href = '<?php echo admin_url('admin.php?page=allaccessible-wizard'); ?>';
+                                            }, 1500);
+                                        } else {
+                                            $('#aacb-reset-message').html('<div class="aacx-p-4 aacx-bg-red-100 aacx-text-red-800 aacx-rounded-lg">' + (response.data || '<?php echo esc_js(__('Failed to reset plugin data.', 'allaccessible')); ?>') + '</div>');
+                                            $btn.prop('disabled', false).text(originalText);
+                                        }
+                                    },
+                                    error: function() {
+                                        $('#aacb-reset-message').html('<div class="aacx-p-4 aacx-bg-red-100 aacx-text-red-800 aacx-rounded-lg"><?php echo esc_js(__('Failed to reset plugin data. Please try again.', 'allaccessible')); ?></div>');
+                                        $btn.prop('disabled', false).text(originalText);
+                                    }
+                                });
+                            });
+                        });
+                        </script>
+
                     </div>
                     <?php else: ?>
                     <!-- No Account -->

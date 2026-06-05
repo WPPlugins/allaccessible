@@ -3,7 +3,7 @@
 Plugin Name: AllAccessible
 Plugin URI: https://www.allaccessible.org/platform/wordpress/
 Description: Unlock true digital accessibility with AllAccessible - a comprehensive WordPress plugin driving your website towards WCAG/ADA compliance. Empower your users with a fully customizable accessibility widget, and enhance their experience with our premium AI-powered features.
-Version: 2.0.2
+Version: 2.0.3
 Requires PHP: 7
 Author: AllAccessible Team
 Author URI: https://www.allaccessible.org/
@@ -142,3 +142,39 @@ function aacb_clear_cache_ajax() {
     wp_send_json_success();
 }
 add_action('wp_ajax_aacb_clear_cache', 'aacb_clear_cache_ajax');
+
+/**
+ * AJAX handler to reset all plugin data
+ * Allows users to start fresh without deleting the plugin
+ *
+ * @since 2.0.3
+ */
+function aacb_reset_plugin_data() {
+    check_ajax_referer('aacb_reset_plugin', '_wpnonce');
+
+    if (!current_user_can('manage_options')) {
+        wp_send_json_error(__('Unauthorized access', 'allaccessible'));
+    }
+
+    // Delete all plugin options
+    delete_option('aacb_options');
+    delete_option('aacb_installed');
+    delete_option('aacb_siteID');
+    delete_option('aacb_accountID');
+    delete_option('aacb_hide_premium_notice');
+    delete_option('aacb_version');
+    delete_option('aacb_wizard_completed');
+
+    // Clear all transients
+    delete_transient('aacb_site_options_cache');
+    delete_transient('aacb_validation_cache');
+
+    // Re-initialize with default options
+    $opt = array('aacb_installed' => 1);
+    update_option('aacb_options', $opt);
+
+    wp_send_json_success(array(
+        'message' => __('Plugin data has been reset successfully', 'allaccessible')
+    ));
+}
+add_action('wp_ajax_aacb_reset_plugin_data', 'aacb_reset_plugin_data');
