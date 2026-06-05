@@ -1,15 +1,15 @@
-=== WordPress Accessibility, WCAG, and Section 508 Ai Compliance by AllAccessible ===
+=== WP Accessibility by AllAccessible ===
 Author: AllAccessible
 Author URI: https://www.allaccessible.org/
 Contributors: allaccessible
 Tags: accessibility, wcag, ada, section 508, blind users, deaf users, 
 Requires at least: 5.0
 Tested up to: 5.9
-Stable tag: 1.1.1
+Stable tag: 1.1.2
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
-Digital Accessibility for All
+The most affordable ($10/mo with 7-day Trial) and innovative Digital Accessibility component for WordPress websites. WCAG 2.1 Level AA, and Section 508 Ai Compliance.
 
 == Description ==
 
@@ -57,6 +57,9 @@ Our goal is to simplify content management between both platforms. Please share 
 5. Verify the plugin is working on the homepage of the website. 
 
 == Changelog ==
+
+= 1.1.2 =
+* Admin UI Updates
 
 = 1.1.1 =
 * Added widget positioning option.

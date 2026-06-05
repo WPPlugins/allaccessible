@@ -3,7 +3,7 @@
 Plugin Name: AllAccessible
 Plugin URI: https://www.allaccessible.org/platform/wordpress/
 Description: AllAccessible Accessibility Plugin
-Version: 1.1.1
+Version: 1.1.2
 Author: AllAccessible Team
 Author URI: https://www.allaccessible.org/
 Text Domain: allaccessible
@@ -28,8 +28,8 @@ Text Domain: allaccessible
 
 /**
  * @package     AllAccessible
- * @version     1.1.1
- * @since       1.1.1
+ * @version     1.1.2
+ * @since       1.0
  * @author      AllAccessible Team
  * @copyright   Copyright (c) 2022 AllAccessible
  * @link        https://www.allaccessible.org/
@@ -48,7 +48,7 @@ if ( !defined( 'AACB_NAME' ) ) {
 }
 //Set Current Plugin Version
 if ( !defined( 'AACB_VERSION' ) ) {
-    define( 'AACB_VERSION', '1.1.1' );
+    define( 'AACB_VERSION', '1.1.2' );
 }
 //Set Minimum WordPress version for compatibility
 if( !defined( 'AACB_WP_MIN_VERSION' ) ){

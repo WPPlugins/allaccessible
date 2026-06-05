@@ -33,23 +33,27 @@
                             </form>
                         <?php } else { ?>
                             <p><?php echo get_bloginfo('wpurl'); ?> is connected to AllAccessible under account <?php echo esc_attr(get_option('aacb_accountID')); ?></p>
-
-                            <form class="aacb-form" id="AACB_optionsForm">
-                                <div class="form-group">
-                                    <label for="buttonPosition">Select a default position for the Accessibility widget.</label>
-                                    <select id="buttonPosition" name="buttonPosition">
-                                        <option value="bottom-right" <?php if($GLOBALS['aacb_siteOptions']->buttonPosition == 'bottom-right'){?>selected<?php } ?>>Bottom Right</option>
-                                        <option value="right-center" <?php if($GLOBALS['aacb_siteOptions']->buttonPosition == 'right-center'){?>selected<?php } ?>>Middle Right</option>
-                                        <option value="top-right" <?php if($GLOBALS['aacb_siteOptions']->buttonPosition == 'top-right'){?>selected<?php } ?>>Top Right</option>
-                                        <option value="bottom-center" <?php if($GLOBALS['aacb_siteOptions']->buttonPosition == 'bottom-center'){?>selected<?php } ?>>Bottom Center</option>
-                                        <option value="bottom-left" <?php if($GLOBALS['aacb_siteOptions']->buttonPosition == 'bottom-left'){?>selected<?php } ?>>Bottom Left</option>
-                                        <option value="left-center" <?php if($GLOBALS['aacb_siteOptions']->buttonPosition == 'left-center'){?>selected<?php } ?>>Middle Left</option>
-                                        <option value="top-left" <?php if($GLOBALS['aacb_siteOptions']->buttonPosition == 'top-left'){?>selected<?php } ?>>Top Left</option>
-                                    </select><br />
-                                    <small>This setting allows you to position the widget in a spot that best fits your site's design. Individual users will still have the ability to override position with their own preference.</small>
-                                </div>
-                            </form>
-                            <div class="aacb_message" id="aacb_message"></div>
+                            <?php if($GLOBALS['aacb_siteOptions']){ ?>
+                                <form class="aacb-form" id="AACB_optionsForm">
+                                    <div class="form-group">
+                                        <label for="buttonPosition">Select a default position for the Accessibility widget.</label>
+                                        <select id="buttonPosition" name="buttonPosition">
+                                            <option value="bottom-right" <?php if($GLOBALS['aacb_siteOptions']->buttonPosition == 'bottom-right'){?>selected<?php } ?>>Bottom Right</option>
+                                            <option value="right-center" <?php if($GLOBALS['aacb_siteOptions']->buttonPosition == 'right-center'){?>selected<?php } ?>>Middle Right</option>
+                                            <option value="top-right" <?php if($GLOBALS['aacb_siteOptions']->buttonPosition == 'top-right'){?>selected<?php } ?>>Top Right</option>
+                                            <option value="bottom-center" <?php if($GLOBALS['aacb_siteOptions']->buttonPosition == 'bottom-center'){?>selected<?php } ?>>Bottom Center</option>
+                                            <option value="bottom-left" <?php if($GLOBALS['aacb_siteOptions']->buttonPosition == 'bottom-left'){?>selected<?php } ?>>Bottom Left</option>
+                                            <option value="left-center" <?php if($GLOBALS['aacb_siteOptions']->buttonPosition == 'left-center'){?>selected<?php } ?>>Middle Left</option>
+                                            <option value="top-left" <?php if($GLOBALS['aacb_siteOptions']->buttonPosition == 'top-left'){?>selected<?php } ?>>Top Left</option>
+                                        </select><br />
+                                        <small>This setting allows you to position the widget in a spot that best fits your site's design. Individual users will still have the ability to override position with their own preference.</small>
+                                    </div>
+                                </form>
+                                <div class="aacb_message" id="aacb_message"></div>
+                            <?php } else { ?>
+                                <p>You may need to reload this page if your widget options are not visible</p>
+                            <?php } ?>
+                            
                         <?php } ?>
                     </div>
                     <p style="padding-top:40px;"><strong><?php echo AACB_NAME; ?></strong> <i>Version <?php echo AACB_VERSION; ?></i><br />
