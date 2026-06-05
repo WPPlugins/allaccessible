@@ -26,7 +26,7 @@
 <!--                                <p>Create a free 7 day trial for --><?php //echo get_bloginfo( 'name' ); ?><!--. All you need to do is verify your email below and hit submit. If you don't have an account, we'll automatically create one for you and email you a confirmation. If you already have an account, we'll add this site to your dashboard. We'll create a 7-day trial for your site.</p>-->
                                 <div class="form-group">
                                     <label for="aacb_email">Your Email (Used to manage your AllAccessible account)</label>
-                                    <input type="text" class="form-control" id="aacb_email" name="aacb_email" value="<?php echo $user_info->user_email; ?>">
+                                    <input type="text" class="form-control" id="aacb_email" name="aacb_email" value="<?php echo esc_attr($user_info->user_email); ?>">
                                     <input type="hidden" name="aacb_url" id="aacb_url" value="<?php echo get_bloginfo('wpurl'); ?>">
                                 </div>
                                 <input class="btn btn-primary" type="submit" id="aacb-trial-btn" value="Connect">

@@ -5,17 +5,19 @@ Contributors: allaccessible
 Tags: accessibility, wcag, ada, section 508, blind users, deaf users, 
 Requires at least: 5.0
 Tested up to: 5.9.2
-Stable tag: 1.1.3
+Stable tag: 1.1.4
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
-The most affordable ($10/mo with 7-day Trial) and innovative Digital Accessibility component for WordPress websites. WCAG 2.1 Level AA, and Section 508 Ai Compliance.
+A complete Accessibility platform to improve your website’s accessibility and support WCAG compliance
 
 == Description ==
 
-AllAccessible gives your users instant access to an array of tools and Ai auto-remediation library to adjust their browsing experience and make content more accessible to their needs. No coding is required, and our tool constantly checks your site to ensure all current content, new content, content changes, images, links, and page elements are always accessible through our always-on accessibility auditing and Ai remediation. 
+AllAccessible gives your users instant access to an array of accessibility tools and Ai auto-remediation library to adjust their browsing experience and make content more accessible to their needs. No coding is required, and our tool constantly checks your site to ensure all current content, new content, content changes, images, links, and page elements are always accessible through our always-on accessibility auditing and Ai remediation. 
 
 AllAccessible follows Web Content Accessibility Guidelines (WCAG) 2.1 success criteria which is the standard accepted by major international web accessibility legislation including the Americans with Disabilities Act (ADA), the European Accessibility Act (EAA), the Accessibility Canada Act (ACA), the UK Equality Act 2010, and more. AllAccessible increases the usability of your website, shows your organization’s commitment to digital inclusion, and helps protect you from potential lawsuits.
+
+[youtube https://www.youtube.com/watch?v=2AzLSsY0kFE]
 
 
 = Features =
@@ -31,8 +33,9 @@ AllAccessible currently includes the following features:
 * Design Control features include: Dark Contrast, Invert Colors, Light Contrast, Monochrome, High Contrast, High Saturation, Low Saturation, Adjust Text Colors, Adjust Title Colors, and Adjust Background Colors
 * Orientation Control features include: Mute Sounds, Hide Images, Virtual Keyboard, Reading Guide, Stop Animations, Reading Mask, Highlight Hover, Highlight Focus, Large Cursor, Text to Speech, Navigation Keys
 * 24/7 accessibility auditing with automatic machine learning adjustments: Img description creation, link description creation, landmark identification and creation, role setting for elements, page structure optimization, page structure and link tree collection for easy navigation.
-* World’s first instant remediation dashboard. Make remediation adjustments to your site in just a few clicks. No coding required!
-Supports compliance with the following legislative measures: Australia Disability Discrimination Act 1992 (DDA); Australia Procurement Standard Guidance; Canadian Human Rights Act; Canada Policy on Communications and Federal Identity; China Law on the Protection of Persons with Disabilities 1990; China Voluntary Web Accessibility Standard; Denmark Agreement on the use of open standards for software in the public sector; European Union Web and Mobile Accessibility Directive; European Union European Accessibility Act; Finland Act on Electronic Services and Communication in the Public Sector; France Law N° 2005-102 Article 47; France Order of 29 April 2015 on the general accessibility framework for public administrations; France Law N° 2016-1321 Article 106; Germany	Act on Equal Opportunities for Disabled Persons of 2002; Germany Federal Ordinance on Barrier-Free Information Technology; Hong Kong Special Administrative Region of the People's Republic of China Guidelines on Dissemination of Information through Government Websites; India	Rights of Persons with Disabilities Act, 2016 (RPD); India Guidelines for Indian Government Websites; Ireland	The Disability Act, 2005; Ireland Equal Status Acts 2000 to 2004; Ireland Employment Equality Acts 1998 and 2004; Israel Equal Rights of Persons with Disabilities Act, as amended; Italy Law 9 January 2004, n. 4 "Provisions to support the access of disabled people to IT tools" (Stanca Law); Japan	Basic Act on the Formation of an Advanced Information and Telecommunications Network Society; Netherlands Procurement Law 2012; Netherlands	Policy in the Netherlands; New Zealand Human Rights Act 1993; New Zealand Online Practice Guidelines; Norway Regulations on universal design of ICT; Republic of Korea Act on Welfare of Persons with Disabilities; Sweden Discrimination Act (2008:567); Switzerland	Federal Law on the Elimination of Inequalities for Persons with Disabilities; Taiwan Web Accessibility Guidelines 2.0; United Kingdom Equality Act 2010; United States Section 508 of the US Rehabilitation Act of 1973; United States Americans with Disabilities Act of 1990 (ADA); United States	Section 255 of the Telecommunications Act of 1996; United States	Air Carrier Access Act of 1986; United States 21st Century Communications and Video Accessibility Act of 2010 (CVAA)
+* World’s first instant remediation dashboard. Make remediation adjustments to your site in just a few clicks. 
+* No coding required!
+* Supports compliance with the following legislative measures: Australia Disability Discrimination Act 1992 (DDA); Australia Procurement Standard Guidance; Canadian Human Rights Act; Canada Policy on Communications and Federal Identity; China Law on the Protection of Persons with Disabilities 1990; China Voluntary Web Accessibility Standard; Denmark Agreement on the use of open standards for software in the public sector; European Union Web and Mobile Accessibility Directive; European Union European Accessibility Act; Finland Act on Electronic Services and Communication in the Public Sector; France Law N° 2005-102 Article 47; France Order of 29 April 2015 on the general accessibility framework for public administrations; France Law N° 2016-1321 Article 106; Germany	Act on Equal Opportunities for Disabled Persons of 2002; Germany Federal Ordinance on Barrier-Free Information Technology; Hong Kong Special Administrative Region of the People's Republic of China Guidelines on Dissemination of Information through Government Websites; India	Rights of Persons with Disabilities Act, 2016 (RPD); India Guidelines for Indian Government Websites; Ireland	The Disability Act, 2005; Ireland Equal Status Acts 2000 to 2004; Ireland Employment Equality Acts 1998 and 2004; Israel Equal Rights of Persons with Disabilities Act, as amended; Italy Law 9 January 2004, n. 4 "Provisions to support the access of disabled people to IT tools" (Stanca Law); Japan	Basic Act on the Formation of an Advanced Information and Telecommunications Network Society; Netherlands Procurement Law 2012; Netherlands	Policy in the Netherlands; New Zealand Human Rights Act 1993; New Zealand Online Practice Guidelines; Norway Regulations on universal design of ICT; Republic of Korea Act on Welfare of Persons with Disabilities; Sweden Discrimination Act (2008:567); Switzerland	Federal Law on the Elimination of Inequalities for Persons with Disabilities; Taiwan Web Accessibility Guidelines 2.0; United Kingdom Equality Act 2010; United States Section 508 of the US Rehabilitation Act of 1973; United States Americans with Disabilities Act of 1990 (ADA); United States	Section 255 of the Telecommunications Act of 1996; United States	Air Carrier Access Act of 1986; United States 21st Century Communications and Video Accessibility Act of 2010 (CVAA)
 
 == Screenshots ==
 
@@ -57,6 +60,9 @@ Our goal is to simplify content management between both platforms. Please share 
 5. Verify the plugin is working on the homepage of the website. 
 
 == Changelog ==
+
+= 1.1.4 =
+* Improved Compatibility
 
 = 1.1.3 =
 * Improved Compatibility

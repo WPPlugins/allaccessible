@@ -3,7 +3,7 @@
 Plugin Name: AllAccessible
 Plugin URI: https://www.allaccessible.org/platform/wordpress/
 Description: AllAccessible Accessibility Plugin
-Version: 1.1.3
+Version: 1.1.4
 Author: AllAccessible Team
 Author URI: https://www.allaccessible.org/
 Text Domain: allaccessible
@@ -28,7 +28,7 @@ Text Domain: allaccessible
 
 /**
  * @package     AllAccessible
- * @version     1.1.3
+ * @version     1.1.4
  * @since       1.0
  * @author      AllAccessible Team
  * @copyright   Copyright (c) 2022 AllAccessible
@@ -48,7 +48,7 @@ if ( !defined('AACB_NAME') ) {
 }
 //Set Current Plugin Version
 if ( !defined('AACB_VERSION') ) {
-    define('AACB_VERSION','1.1.3');
+    define('AACB_VERSION','1.1.4');
 }
 //Set Minimum WordPress version for compatibility
 if( !defined('AACB_WP_MIN_VERSION') ){
@@ -158,7 +158,7 @@ function AllAccessible_settings() {
 
 if(get_option('aacb_accountID')){
     function AllAccessible_loadWidget() { ?>
-        <script data-accessible-account-id="<?php echo get_option('aacb_accountID'); ?>" id="allAccessibleWidget" src="https://app.allaccessible.org/api/<?php echo get_option('aacb_accountID'); ?>.js"></script>
+        <script data-accessible-account-id="<?php echo esc_attr(get_option('aacb_accountID')); ?>" id="allAccessibleWidget" src="https://app.allaccessible.org/api/<?php echo esc_attr(get_option('aacb_accountID')); ?>.js"></script>
     <?php }
     add_action('wp_head','AllAccessible_loadWidget');
 }
