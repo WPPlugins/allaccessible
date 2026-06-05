@@ -2,49 +2,62 @@
 Author: AllAccessible
 Author URI: https://www.allaccessible.org/
 Contributors: allaccessible
-Tags: accessibility, wcag, ada, section 508, blind users, deaf users, 
+Tags: accessibility, wcag, ada, section 508, accessible, wp accessibility
 Requires at least: 5.0
 Requires PHP: 6
 Tested up to: 6.2
-Stable tag: 1.2.9
+Stable tag: 1.2.10
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
-A complete Accessibility platform to improve your website’s accessibility and support WCAG compliance
+A complete Accessibility platform is designed to make your website more accessible on a path to WCAG/ADA Compliance.
 
 == Description ==
 
-AllAccessible is a powerful WordPress plugin that enhances the accessibility of your website. This plugin provides a suite of features to make your website more user-friendly for people with disabilities, including those who are visually impaired, deaf or hard of hearing, or have mobility impairments. AllAccessible follows WCAG, Section 508, ADA, and ACT compliance rules and best practices. With AllAccessible, you can improve your website's accessibility while minimizing your legal risk, enhancing your brand, extending your organization's reach, and driving innovation.
+AllAccessible is an advanced WordPress plugin designed to improve your website's accessibility for all users. The free version is easy to install and comes with a customizable accessibility widget that offers content, orientation, and design controls for each visitor. We regularly update the plugin to ensure compatibility with the latest WordPress versions and to introduce new features as they become available.
 
-AllAccessible is easy to install and use, with a user-friendly interface that allows you to quickly configure the plugin to meet your needs. The plugin is also regularly updated to ensure compatibility with the latest versions of WordPress, and to add new features as they become available.
+Enhance your website's accessibility with AllAccessible's wide range of features:
+
+== ♿ Accessibility Widget ♿ ==
+Empower your visitors to customize their experience on your website, regardless of their abilities. The Accessibility Widget includes:
+
+Content Control Features
+Design Control Features
+Orientation Control Features
+
+== Unlock more with AllAccessible Premium ==
+
+The AllAccessible Premium subscription provides a suite of features to make your website more user-friendly for people with disabilities, including those who are visually impaired, deaf or hard of hearing, or have mobility impairments. AllAccessible follows WCAG, Section 508, ADA, and ACT compliance rules and best practices. With AllAccessible Premium, you can improve your website's accessibility while minimizing your legal risk, enhancing your brand, extending your organization's reach, and driving innovation.
+
+A user-friendly interface that allows you to quickly configure the plugin to meet your needs.
 
 [youtube https://www.youtube.com/watch?v=Y7RxL_iM1Tc]
 
-This free plugin connects to AllAccessible’s platform to streamline installation and configuration of the tool. Try our service with a free 7-day trial, no credit card required. Our service is $10/mo. Non-Profit organizations can apply for a free license here: https://www.allaccessible.org/get-allaccessible-for-free/
-AllAccessible offers a wide range of features to improve website accessibility. Some of these features include:
+Try AllAccessible Premium with a free 7-day trial, no credit card required. Our service is $10/mo. Non-Profit organizations can apply for a free license here: https://www.allaccessible.org/get-allaccessible-for-free/
 
-== ♿ Accessibility Widget ♿ ==
-Allows your visitors to define their own experience on your website, giving them the freedom to adjust it to their preferences regardless of their abilities. It Includes:
+AllAccessible Premium includes:
 
-* Pre-Set Accessibility Profiles
-*	Content Control Features
-*	Design Control Features 
-*	Orientation Control Features
+== ♿ Enhanced Accessibility Widget ♿ ==
 
-Your visitors can also request accommodations, view your accessibility statement, access an online dictionary, or utilize a page link tree all directly from the widget using their native language.
+*	Online Dictionary
+*	Preset User Profiles
+*   Text to Speech
+*   Accessibility Statement
+*   Page Link Tree
+*   Accessibility Accommodation Requests
 
 == 🤖 Ai Remediation Capabilities 🤖 ==
-AllAccessible uses Ai technology to constantly scan your website and identify deficiencies and applies non-invasive adjustments to the client’s experience dynamically and in real-time.
+AllAccessible Premium uses Ai technology to constantly scan your website and identify deficiencies and applies non-invasive adjustments to the client’s experience dynamically and in real-time.
 
 Our advanced Ai technology does a lot of the heavy lifting so you don't have to, including:
 
 *	Automatically adding missing image alt text descriptions
-*	Validating Page  Structure and Role definitions
+*	Validating Page Structure and Role definitions
 *	Validating and correcting Link Names
 *	Creating Aria Labels for Screen Reader Optimization
 
 == ✅ Accessibility Scans and Reports ✅ ==
-Run unlimited accessibility scans and receive a corresponding report. AllAccessible's Accessibility reports provide comprehensive and categorized details including:
+Run unlimited accessibility scans and receive a corresponding report. AllAccessible Premium's Accessibility reports provide comprehensive and categorized details including:
 
 *	A Summary of the issues and highlighting the code where any issues occurred
 *	The severity of any issues, including best practices
@@ -110,9 +123,9 @@ Our goal is to simplify content management between both platforms. Please share 
 
 1. In the Plugins admin area, click add new and search for AllAccessible OR Download and upload the entire `allaccessible` folder to the `/wp-content/plugins/` directory.
 
-2. Activate the plugin through the 'Plugins' menu in WordPress. You will find 'AllAccessible' menu in your WordPress admin panel. 
+2. Activate the plugin through the 'Plugins' menu in WordPress. Verify the free version plugin is working on the homepage of the website.
 
-3. Click this menu item to get to the settings page. The settings page make an API call to our service to retrieve plugin settings. The API call is only made when visiting the settings page.
+3. To enable AllAccessible premium, click the AllAccessible menu item in the WP Admin to get to the settings page. The settings page make an API call to our service to retrieve plugin settings. The API call is only made when visiting the settings page.
 
 4. Under the AllAccessible Account Authorization area you'll have two options: If you have an existing account with AllAccessible, please add the account id in the field. If you do not have an account, simply verify your email address and click create account.
 
@@ -121,6 +134,9 @@ Our goal is to simplify content management between both platforms. Please share 
 6. Verify the plugin is working on the homepage of the website. 
 
 == Changelog ==
+
+= 1.2.10 =
+* Release of free version widget
 
 = 1.2.9 =
 * Additional Installation Improvements

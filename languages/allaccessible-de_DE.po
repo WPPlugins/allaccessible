@@ -1,8 +1,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: AllAccessible\n"
-"POT-Creation-Date: 2023-03-06 19:17-0500\n"
-"PO-Revision-Date: 2023-03-06 19:18-0500\n"
+"POT-Creation-Date: 2023-04-22 08:03-0400\n"
+"PO-Revision-Date: 2023-04-22 08:04-0400\n"
 "Last-Translator: \n"
 "Language-Team: \n"
 "Language: de\n"
@@ -114,7 +114,7 @@ msgstr "Andere"
 msgid "Can you describe the issue?"
 msgstr "Können Sie das Problem beschreiben?"
 
-#: inc/AllAccessibleSettings.php:15 inc/AllAccessibleSettings.php:21
+#: inc/AllAccessibleSettings.php:15
 msgid "Plugin Configuration"
 msgstr "Erweiterungskonfiguration"
 
@@ -122,120 +122,168 @@ msgstr "Erweiterungskonfiguration"
 msgid "Let's make this WordPress Site Accessible"
 msgstr "Lassen Sie uns diese WordPress-Site zugänglich machen"
 
+#: inc/AllAccessibleSettings.php:21
+msgid "Free Version"
+msgstr "Kostenlose Version"
+
 #: inc/AllAccessibleSettings.php:22
 #, php-format
 msgid "Let's make this WordPress Site %s"
 msgstr "Erstellen wir diese WordPress-Site %s"
 
 #: inc/AllAccessibleSettings.php:29
-#, php-format
 msgid ""
-"Connect your account with your email in the form below. If you do not have "
-"an existing account, we will create a free 7 day trial for %s."
+"Unlock all the benefits of our Ai accessibility automation with a free trial "
+"by connecting your AllAccessible account to your email below. Already using "
+"the free version? No problem! We'll set you up with a free 7-day trial of "
+"our premium version. After the trial period, upgrade to the premium version "
+"for just $10 a month and enjoy a more accessible digital experience."
 msgstr ""
-"Verbinden Sie Ihr Konto mit Ihrer E-Mail in dem unten stehenden Formular. "
-"Wenn Sie kein bestehendes Konto haben, erstellen wir einen kostenlosen 7-"
-"Tage-Test für %s."
+"Schalten Sie alle Vorteile unserer Ai-Automatisierung für Barrierefreiheit "
+"mit einer kostenlosen Testversion frei, indem Sie Ihr AllAccessible-Konto "
+"mit Ihrer E-Mail unten verbinden. Sie benutzen bereits die kostenlose "
+"Version? Kein Problem! Wir stellen Ihnen eine kostenlose 7-Tage-Testversion "
+"unserer Premium-Version zur Verfügung. Nach dem Testzeitraum können Sie für "
+"nur 10 $ pro Monat auf die Premium-Version upgraden und eine zugänglichere "
+"digitale Erfahrung genießen."
 
-#: inc/AllAccessibleSettings.php:33
+#: inc/AllAccessibleSettings.php:31
+msgid "Below are some additional features unlocked with AllAccessible Premium."
+msgstr ""
+"Nachfolgend finden Sie einige zusätzliche Funktionen, die mit AllAccessible "
+"Premium freigeschaltet werden."
+
+#: inc/AllAccessibleSettings.php:34
+msgid "User Control Panel"
+msgstr "Benutzer-Kontrollpanel"
+
+#: inc/AllAccessibleSettings.php:35
+msgid "Accessibility Statement"
+msgstr "Barrierefreiheitserklärung"
+
+#: inc/AllAccessibleSettings.php:36
+msgid "Widget Customization (Color, Shape, Placement, etc.)"
+msgstr "Widget-Anpassung (Farbe, Form, Platzierung, etc.)"
+
+#: inc/AllAccessibleSettings.php:37
+msgid "Ai Accessibility Fixes"
+msgstr "Ai Accessibility Fixes"
+
+#: inc/AllAccessibleSettings.php:38
+msgid "Image Alt Text Generation"
+msgstr "Bild-Alt-Text-Generierung"
+
+#: inc/AllAccessibleSettings.php:39
+msgid "Monthly Accessibility Audits"
+msgstr "Monatliche Zugänglichkeitsprüfungen"
+
+#: inc/AllAccessibleSettings.php:40
+msgid "Accessibility Accommodation Requests"
+msgstr "Zugänglichkeit Anträge auf Unterkunft"
+
+#: inc/AllAccessibleSettings.php:42
+msgid "To learn more, visit: https://www.allaccessible.org"
+msgstr "Weitere Informationen finden Sie unter: https://www.allaccessible.org"
+
+#: inc/AllAccessibleSettings.php:47
 msgid "Your Email"
 msgstr "Ihre E-Mail"
 
-#: inc/AllAccessibleSettings.php:33
+#: inc/AllAccessibleSettings.php:47
 #, php-format
 msgid "(Used to manage your Account on %s)"
 msgstr "(Für die Verwaltung Ihres Kontos auf %s)"
 
-#: inc/AllAccessibleSettings.php:37
+#: inc/AllAccessibleSettings.php:51
 msgid "Connect"
 msgstr "Verbinden"
 
-#: inc/AllAccessibleSettings.php:40
+#: inc/AllAccessibleSettings.php:54
 #, php-format
 msgid "%1$s is connected to %2$s with account ID %3$s"
 msgstr "%1$s ist mit %2$s mit der Konto-ID %3$s verbunden"
 
-#: inc/AllAccessibleSettings.php:61
+#: inc/AllAccessibleSettings.php:75
 msgid "Choose Widget Color"
 msgstr "Widget-Farbe auswählen"
 
-#: inc/AllAccessibleSettings.php:67
+#: inc/AllAccessibleSettings.php:81
 msgid "Choose Icon"
 msgstr "Icon auswählen"
 
-#: inc/AllAccessibleSettings.php:89 inc/AllAccessibleSettings.php:90
+#: inc/AllAccessibleSettings.php:103 inc/AllAccessibleSettings.php:104
 msgid "Choose Widget Size"
 msgstr "Widget-Größe auswählen"
 
-#: inc/AllAccessibleSettings.php:92
+#: inc/AllAccessibleSettings.php:106
 msgid "Small"
 msgstr "Klein"
 
-#: inc/AllAccessibleSettings.php:93
+#: inc/AllAccessibleSettings.php:107
 msgid "Medium (Default)"
 msgstr "Mittel (Standard)"
 
-#: inc/AllAccessibleSettings.php:94
+#: inc/AllAccessibleSettings.php:108
 msgid "Large"
 msgstr "Groß"
 
-#: inc/AllAccessibleSettings.php:102
+#: inc/AllAccessibleSettings.php:116
 msgid "Choose Widget Position"
 msgstr "Widget-Position auswählen"
 
-#: inc/AllAccessibleSettings.php:104
+#: inc/AllAccessibleSettings.php:118
 msgid "Bottom Right"
 msgstr "Unten rechts"
 
-#: inc/AllAccessibleSettings.php:105 inc/AllAccessibleSettings.php:106
+#: inc/AllAccessibleSettings.php:119 inc/AllAccessibleSettings.php:120
 msgid "Middle Right"
 msgstr "Mitte rechts"
 
-#: inc/AllAccessibleSettings.php:107
+#: inc/AllAccessibleSettings.php:121
 msgid "Bottom Center"
 msgstr "Unten zentriert"
 
-#: inc/AllAccessibleSettings.php:108
+#: inc/AllAccessibleSettings.php:122
 msgid "Bottom Left"
 msgstr "Unten links"
 
-#: inc/AllAccessibleSettings.php:109
+#: inc/AllAccessibleSettings.php:123
 msgid "Middle Left"
 msgstr "Mitte links"
 
-#: inc/AllAccessibleSettings.php:110
+#: inc/AllAccessibleSettings.php:124
 msgid "Top Left"
 msgstr "Oben links"
 
-#: inc/AllAccessibleSettings.php:116 inc/AllAccessibleSettings.php:117
+#: inc/AllAccessibleSettings.php:130 inc/AllAccessibleSettings.php:131
 msgid "Choose Widget Shape"
 msgstr "Widget-Form auswählen"
 
-#: inc/AllAccessibleSettings.php:120
+#: inc/AllAccessibleSettings.php:134
 msgid "Circle"
 msgstr "Kreis"
 
-#: inc/AllAccessibleSettings.php:121
+#: inc/AllAccessibleSettings.php:135
 msgid "Square"
 msgstr "Quadrat"
 
-#: inc/AllAccessibleSettings.php:134
+#: inc/AllAccessibleSettings.php:148
 msgid "Hide AllAccessible Branding"
 msgstr "Alles ausblendenAccessible Branding"
 
-#: inc/AllAccessibleSettings.php:135
+#: inc/AllAccessibleSettings.php:149
 msgid "Remove Branding"
 msgstr "Branding entfernen"
 
-#: inc/AllAccessibleSettings.php:137
+#: inc/AllAccessibleSettings.php:151
 msgid "Branding Visible"
 msgstr "Branding sichtbar"
 
-#: inc/AllAccessibleSettings.php:138
+#: inc/AllAccessibleSettings.php:152
 msgid "Branding Removed"
 msgstr "Branding entfernt"
 
-#: inc/AllAccessibleSettings.php:141
+#: inc/AllAccessibleSettings.php:155
 msgid ""
 "Note: Hiding the branding will remove the \"Powered by AllAccessible\" text "
 "and logo from the widget."
@@ -243,25 +291,25 @@ msgstr ""
 "Hinweis: Wenn Sie das Branding ausblenden, werden der Text \"Powered by "
 "AllAccessible\" und das Logo aus dem Widget entfernt."
 
-#: inc/AllAccessibleSettings.php:146
+#: inc/AllAccessibleSettings.php:160
 msgid "Save Settings"
 msgstr "Einstellungen speichern"
 
-#: inc/AllAccessibleSettings.php:151
+#: inc/AllAccessibleSettings.php:165
 msgid "You may need to reload this page if your widget options are not visible"
 msgstr ""
 "Möglicherweise müssen Sie diese Seite neu laden, wenn Ihre Widget-Optionen "
 "nicht sichtbar sind"
 
-#: inc/AllAccessibleSettings.php:157
+#: inc/AllAccessibleSettings.php:171
 msgid "Version"
 msgstr "Version"
 
-#: inc/AllAccessibleSettings.php:158
+#: inc/AllAccessibleSettings.php:172
 msgid "Need Help"
 msgstr "Hilfe benötigt"
 
-#: inc/AllAccessibleSettings.php:158
+#: inc/AllAccessibleSettings.php:172
 msgid "Contact Us"
 msgstr "Kontaktieren Sie uns"
 
@@ -284,6 +332,15 @@ msgstr "AllAccessible Mannschaft"
 #. Author URI of the plugin/theme
 msgid "https://www.allaccessible.org/"
 msgstr "https://www.allaccessible.org/"
+
+#, php-format
+#~ msgid ""
+#~ "Connect your account with your email in the form below. If you do not "
+#~ "have an existing account, we will create a free 7 day trial for %s."
+#~ msgstr ""
+#~ "Verbinden Sie Ihr Konto mit Ihrer E-Mail in dem unten stehenden Formular. "
+#~ "Wenn Sie kein bestehendes Konto haben, erstellen wir einen kostenlosen 7-"
+#~ "Tage-Test für %s."
 
 #~ msgid ""
 #~ "Are you enjoying the AllAccessible Accessibility Plugin for WordPress?"

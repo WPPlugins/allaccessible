@@ -224,3 +224,8 @@ input[type=submit]:disabled{
     white-space: nowrap;
     color: #a1a5b7;
 }
+.aacb-features-list {
+    list-style-type: disc;
+    margin-left: 20px;
+    padding-left: 0;
+}

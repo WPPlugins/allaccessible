@@ -133,4 +133,14 @@ jQuery(document).ready(function ($) {
         event.preventDefault();
     });
 
+    $('#aacb-premium-notice .notice-dismiss').on('click', function () {
+        var data = {
+            'action': 'aacb_dismiss_notice'
+        };
+
+        $.post(ajax_object.ajax_url, data, function (response) {
+            console.log('Notice dismissed: ' + response);
+        });
+    });
+
 });

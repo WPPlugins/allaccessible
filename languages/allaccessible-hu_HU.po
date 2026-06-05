@@ -1,8 +1,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: AllAccessible\n"
-"POT-Creation-Date: 2023-03-06 19:17-0500\n"
-"PO-Revision-Date: 2023-03-06 19:19-0500\n"
+"POT-Creation-Date: 2023-04-22 08:02-0400\n"
+"PO-Revision-Date: 2023-04-22 08:03-0400\n"
 "Last-Translator: \n"
 "Language-Team: \n"
 "Language: hu\n"
@@ -26,10 +26,8 @@ msgid "Accessibility"
 msgstr "Hozzáférés"
 
 #: inc/AllAccessibleDeactivationForm.php:29
-#, fuzzy
-#| msgid "AllAccessible Team"
 msgid "AllAccessible Deactivation"
-msgstr "AllAccessible csapat"
+msgstr "AllAccessible Deaktiválás"
 
 #: inc/AllAccessibleDeactivationForm.php:30
 msgid ""
@@ -114,7 +112,7 @@ msgstr "Egyéb"
 msgid "Can you describe the issue?"
 msgstr "Le tudná írni a problémát?"
 
-#: inc/AllAccessibleSettings.php:15 inc/AllAccessibleSettings.php:21
+#: inc/AllAccessibleSettings.php:15
 msgid "Plugin Configuration"
 msgstr "Bővítmény beállításai"
 
@@ -122,119 +120,169 @@ msgstr "Bővítmény beállításai"
 msgid "Let's make this WordPress Site Accessible"
 msgstr "Tegyük hozzáférhetővé ezt a WordPress webhelyet"
 
+#: inc/AllAccessibleSettings.php:21
+msgid "Free Version"
+msgstr "Ingyenes verzió"
+
 #: inc/AllAccessibleSettings.php:22
 #, php-format
 msgid "Let's make this WordPress Site %s"
 msgstr "Legyen ez a WordPress oldal %s"
 
 #: inc/AllAccessibleSettings.php:29
-#, php-format
 msgid ""
-"Connect your account with your email in the form below. If you do not have "
-"an existing account, we will create a free 7 day trial for %s."
+"Unlock all the benefits of our Ai accessibility automation with a free trial "
+"by connecting your AllAccessible account to your email below. Already using "
+"the free version? No problem! We'll set you up with a free 7-day trial of "
+"our premium version. After the trial period, upgrade to the premium version "
+"for just $10 a month and enjoy a more accessible digital experience."
 msgstr ""
-"Csatlakoztassa fiókját az alábbi űrlapon az e-mail címéhez. Ha nincs meglévő "
-"fiókja, létrehozunk egy ingyenes 7 napos próbaverziót %s."
+"Az AllAccessible fiókjának az alábbiakban megadott e-mail címhez való "
+"csatlakoztatásával ingyenes próbaidőszakban használhatja ki az Ai "
+"akadálymentesítés automatizálásának minden előnyét. Már használja az "
+"ingyenes verziót? Semmi gond! Beállítjuk Önnek a prémium verzió ingyenes 7 "
+"napos próbaverzióját. A próbaidőszak után frissítsen a prémium verzióra "
+"mindössze havi 10 $-ért, és élvezze az akadálymentesebb digitális élményt."
 
-#: inc/AllAccessibleSettings.php:33
+#: inc/AllAccessibleSettings.php:31
+msgid "Below are some additional features unlocked with AllAccessible Premium."
+msgstr ""
+"Az alábbiakban néhány további, az AllAccessible Premiummal elérhető funkciót "
+"mutatunk be."
+
+#: inc/AllAccessibleSettings.php:34
+msgid "User Control Panel"
+msgstr "Felhasználói vezérlőpanel"
+
+#: inc/AllAccessibleSettings.php:35
+msgid "Accessibility Statement"
+msgstr "Nyilatkozat"
+
+#: inc/AllAccessibleSettings.php:36
+msgid "Widget Customization (Color, Shape, Placement, etc.)"
+msgstr "Widget testreszabás (szín, forma, elhelyezés stb.)"
+
+#: inc/AllAccessibleSettings.php:37
+msgid "Ai Accessibility Fixes"
+msgstr "Ai akadálymentesítés javítások"
+
+#: inc/AllAccessibleSettings.php:38
+msgid "Image Alt Text Generation"
+msgstr "Kép Alt szöveg generálása"
+
+#: inc/AllAccessibleSettings.php:39
+msgid "Monthly Accessibility Audits"
+msgstr "Havi akadálymentesítési ellenőrzések"
+
+#: inc/AllAccessibleSettings.php:40
+msgid "Accessibility Accommodation Requests"
+msgstr "Hozzáférhetőségi szálláskérelmek"
+
+#: inc/AllAccessibleSettings.php:42
+msgid "To learn more, visit: https://www.allaccessible.org"
+msgstr ""
+"Ha többet szeretne megtudni, látogasson el a következő weboldalra: https://"
+"www.allaccessible.org"
+
+#: inc/AllAccessibleSettings.php:47
 msgid "Your Email"
 msgstr "Email címed"
 
-#: inc/AllAccessibleSettings.php:33
+#: inc/AllAccessibleSettings.php:47
 #, php-format
 msgid "(Used to manage your Account on %s)"
 msgstr "(Számlája kezelésére szolgál a %s oldalon)"
 
-#: inc/AllAccessibleSettings.php:37
+#: inc/AllAccessibleSettings.php:51
 msgid "Connect"
 msgstr "Csatlakozás"
 
-#: inc/AllAccessibleSettings.php:40
+#: inc/AllAccessibleSettings.php:54
 #, php-format
 msgid "%1$s is connected to %2$s with account ID %3$s"
 msgstr "%1$s kapcsolódik %2$s-hez %3$s számlaazonosítóval"
 
-#: inc/AllAccessibleSettings.php:61
+#: inc/AllAccessibleSettings.php:75
 msgid "Choose Widget Color"
 msgstr "Válassza ki a Widget színét"
 
-#: inc/AllAccessibleSettings.php:67
+#: inc/AllAccessibleSettings.php:81
 msgid "Choose Icon"
 msgstr "Válasszon ikont"
 
-#: inc/AllAccessibleSettings.php:89 inc/AllAccessibleSettings.php:90
+#: inc/AllAccessibleSettings.php:103 inc/AllAccessibleSettings.php:104
 msgid "Choose Widget Size"
 msgstr "Válassza ki a widget méretét"
 
-#: inc/AllAccessibleSettings.php:92
+#: inc/AllAccessibleSettings.php:106
 msgid "Small"
 msgstr "Kicsi"
 
-#: inc/AllAccessibleSettings.php:93
+#: inc/AllAccessibleSettings.php:107
 msgid "Medium (Default)"
 msgstr "Közepes (alapértelmezett)"
 
-#: inc/AllAccessibleSettings.php:94
+#: inc/AllAccessibleSettings.php:108
 msgid "Large"
 msgstr "Nagy"
 
-#: inc/AllAccessibleSettings.php:102
+#: inc/AllAccessibleSettings.php:116
 msgid "Choose Widget Position"
 msgstr "Válassza ki a Widget pozíciót"
 
-#: inc/AllAccessibleSettings.php:104
+#: inc/AllAccessibleSettings.php:118
 msgid "Bottom Right"
 msgstr "Jobb alul"
 
-#: inc/AllAccessibleSettings.php:105 inc/AllAccessibleSettings.php:106
+#: inc/AllAccessibleSettings.php:119 inc/AllAccessibleSettings.php:120
 msgid "Middle Right"
 msgstr "Jobb középső"
 
-#: inc/AllAccessibleSettings.php:107
+#: inc/AllAccessibleSettings.php:121
 msgid "Bottom Center"
 msgstr "Alul Középen"
 
-#: inc/AllAccessibleSettings.php:108
+#: inc/AllAccessibleSettings.php:122
 msgid "Bottom Left"
 msgstr "Bal alul"
 
-#: inc/AllAccessibleSettings.php:109
+#: inc/AllAccessibleSettings.php:123
 msgid "Middle Left"
 msgstr "Bal közép"
 
-#: inc/AllAccessibleSettings.php:110
+#: inc/AllAccessibleSettings.php:124
 msgid "Top Left"
 msgstr "Balra fent"
 
-#: inc/AllAccessibleSettings.php:116 inc/AllAccessibleSettings.php:117
+#: inc/AllAccessibleSettings.php:130 inc/AllAccessibleSettings.php:131
 msgid "Choose Widget Shape"
 msgstr "Válassza a Widget alakzat lehetőséget"
 
-#: inc/AllAccessibleSettings.php:120
+#: inc/AllAccessibleSettings.php:134
 msgid "Circle"
 msgstr "Kör"
 
-#: inc/AllAccessibleSettings.php:121
+#: inc/AllAccessibleSettings.php:135
 msgid "Square"
 msgstr "Négyzet"
 
-#: inc/AllAccessibleSettings.php:134
+#: inc/AllAccessibleSettings.php:148
 msgid "Hide AllAccessible Branding"
 msgstr "Elrejteni AllAccessible Branding"
 
-#: inc/AllAccessibleSettings.php:135
+#: inc/AllAccessibleSettings.php:149
 msgid "Remove Branding"
 msgstr "Távolítsa el a márkajelzést"
 
-#: inc/AllAccessibleSettings.php:137
+#: inc/AllAccessibleSettings.php:151
 msgid "Branding Visible"
 msgstr "A márkajelzés látható"
 
-#: inc/AllAccessibleSettings.php:138
+#: inc/AllAccessibleSettings.php:152
 msgid "Branding Removed"
 msgstr "Márkajelzés eltávolítva"
 
-#: inc/AllAccessibleSettings.php:141
+#: inc/AllAccessibleSettings.php:155
 msgid ""
 "Note: Hiding the branding will remove the \"Powered by AllAccessible\" text "
 "and logo from the widget."
@@ -242,25 +290,25 @@ msgstr ""
 "Megjegyzés: A márkajelzés elrejtése eltávolítja a \"Powered by "
 "AllAccessible\" szöveget és logót a widgetről."
 
-#: inc/AllAccessibleSettings.php:146
+#: inc/AllAccessibleSettings.php:160
 msgid "Save Settings"
 msgstr "Beállítások mentése"
 
-#: inc/AllAccessibleSettings.php:151
+#: inc/AllAccessibleSettings.php:165
 msgid "You may need to reload this page if your widget options are not visible"
 msgstr ""
 "Előfordulhat, hogy újra be kell töltenie ezt az oldalt, ha a widget "
 "beállításai nem láthatók"
 
-#: inc/AllAccessibleSettings.php:157
+#: inc/AllAccessibleSettings.php:171
 msgid "Version"
 msgstr "Verzió"
 
-#: inc/AllAccessibleSettings.php:158
+#: inc/AllAccessibleSettings.php:172
 msgid "Need Help"
 msgstr "Segítségre van szüksége"
 
-#: inc/AllAccessibleSettings.php:158
+#: inc/AllAccessibleSettings.php:172
 msgid "Contact Us"
 msgstr "Kapcsolatfelvétel"
 
@@ -283,6 +331,14 @@ msgstr "AllAccessible csapat"
 #. Author URI of the plugin/theme
 msgid "https://www.allaccessible.org/"
 msgstr "https://www.allaccessible.org/"
+
+#, php-format
+#~ msgid ""
+#~ "Connect your account with your email in the form below. If you do not "
+#~ "have an existing account, we will create a free 7 day trial for %s."
+#~ msgstr ""
+#~ "Csatlakoztassa fiókját az alábbi űrlapon az e-mail címéhez. Ha nincs "
+#~ "meglévő fiókja, létrehozunk egy ingyenes 7 napos próbaverziót %s."
 
 #~ msgid ""
 #~ "Are you enjoying the AllAccessible Accessibility Plugin for WordPress?"

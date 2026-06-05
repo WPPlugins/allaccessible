@@ -18,7 +18,7 @@
                         <object style="max-width:250px;height:auto;margin:0 auto;" data="<?php echo AACB_IMG;?>logo.svg" type="image/svg+xml">
                             <img style="max-width:250px;height:auto;;margin:0 auto;" src="<?php echo AACB_IMG;?>logo.png" />
                         </object>
-                        <h1><?php echo AACB_NAME; ?> <small><?php _e( 'Plugin Configuration', 'allaccessible' ); ?></small></h1>
+                        <h1><?php echo AACB_NAME; ?></h1>
                         <p class="lead"><?php printf( __( 'Let\'s make this WordPress Site %s', 'allaccessible' ), AACB_NAME ); ?></p>
                     <?php } ?>
                 </div>
@@ -26,7 +26,18 @@
                 <div class="aacb-col-12">
                     <div class="aacb_row">
                         <?php if(!get_option('aacb_accountID')){ ?>
-                            <p class="lead"><?php printf( __( 'Connect your account with your email in the form below. If you do not have an existing account, we will create a free 7 day trial for %s.', 'allaccessible' ), get_bloginfo( 'name' ) ); ?>.</p>
+                            <p class="lead"><?php printf( __( 'Unlock all the benefits of our Ai accessibility automation with a free trial by connecting your AllAccessible account to your email below. Already using the free version? No problem! We\'ll set you up with a free 7-day trial of our premium version. After the trial period, upgrade to the premium version for just $10 a month and enjoy a more accessible digital experience.', 'allaccessible' ), get_bloginfo( 'name' ) ); ?>.</p>
+                            <p><?php _e( 'Below are some additional features unlocked with AllAccessible Premium.', 'allaccessible' ); ?><br />
+                                ✅ <?php _e( 'User Control Panel', 'allaccessible' ); ?><br />
+                                ✅ <?php _e( 'Accessibility Statement', 'allaccessible' ); ?><br />
+                                ✅ <?php _e( 'Widget Customization (Color, Shape, Placement, etc.)', 'allaccessible' ); ?><br />
+                                ✅ <?php _e( 'Ai Accessibility Fixes', 'allaccessible' ); ?><br />
+                                ✅ <?php _e( 'Image Alt Text Generation', 'allaccessible' ); ?><br />
+                                ✅ <?php _e( 'Monthly Accessibility Audits', 'allaccessible' ); ?><br />
+                                ✅ <?php _e( 'Accessibility Accommodation Requests', 'allaccessible' ); ?><br />
+                            </p>
+
+                            <p><?php _e( 'To learn more, visit: https://www.allaccessible.org', 'allaccessible' ); ?></p>
                             <form class="aacb-form" id="AACB_trialForm">
                                 <!--                                <p>Create a free 7 day trial for --><?php //echo get_bloginfo( 'name' ); ?><!--. All you need to do is verify your email below and hit submit. If you don't have an account, we'll automatically create one for you and email you a confirmation. If you already have an account, we'll add this site to your dashboard. We'll create a 7-day trial for your site.</p>-->
                                 <div class="form-group">
@@ -34,7 +45,7 @@
                                     <input type="text" class="form-control" id="aacb_email" name="aacb_email" value="<?php echo esc_attr($user_info->user_email); ?>">
                                     <input type="hidden" name="aacb_url" id="aacb_url" value="<?php echo get_bloginfo('wpurl'); ?>">
                                 </div>
-                                <input class="btn btn-primary" type="submit" id="aacb-trial-btn" value="<?php esc_attr_e( __( 'Connect', 'allaccessible' ) ); ?>">
+                                <input class="btn btn-primary" type="submit" id="aacb-trial-btn" value="<?php esc_attr_e( __( 'Upgrade to Premium', 'allaccessible' ) ); ?>">
                             </form>
                         <?php } else { ?>
                             <p><?php printf( __( '%1$s is connected to %2$s with account ID %3$s', 'allaccessible' ), get_bloginfo('wpurl'), AACB_NAME, esc_attr(get_option('aacb_accountID')) ); ?></p>

@@ -3,7 +3,7 @@
 Plugin Name: AllAccessible
 Plugin URI: https://www.allaccessible.org/platform/wordpress/
 Description: AllAccessible Accessibility Plugin
-Version: 1.2.9
+Version: 1.2.10
 Author: AllAccessible Team
 Author URI: https://www.allaccessible.org/
 Text Domain: allaccessible
@@ -29,7 +29,7 @@ Domain Path: /languages
 
 /**
  * @package     AllAccessible
- * @version     1.2.9
+ * @version     1.2.10
  * @since       1.0
  * @author      AllAccessible Team
  * @copyright   Copyright (c) 2022 AllAccessible
@@ -56,7 +56,7 @@ if ( !defined('AACB_NAME') ) {
 }
 //Set Current Plugin Version
 if ( !defined('AACB_VERSION') ) {
-    define('AACB_VERSION','1.2.9');
+    define('AACB_VERSION','1.2.10');
 }
 //Set Minimum WordPress version for compatibility
 if( !defined('AACB_WP_MIN_VERSION') ){
@@ -164,16 +164,17 @@ function AllAccessible_settings() {
 // Add Script to Header
 //=========================
 
-if(get_option('aacb_accountID')){
-    function AllAccessible_loadWidget() {
-        if(!is_admin() && empty($_GET['et_fb'])){
-            ?>
-            <script data-accessible-account-id="<?php echo esc_attr(get_option('aacb_accountID')); ?>" id="allAccessibleWidget" src="https://app.allaccessible.org/api/<?php echo esc_attr(get_option('aacb_accountID')); ?>.js" defer></script>
-            <?php
-        }
+function AllAccessible_loadWidget() {
+    if (!is_admin() && empty($_GET['et_fb'])) {
+        $account_id = get_option('aacb_accountID') ? esc_attr(get_option('aacb_accountID')) : 'wp_vFtGhKjLm';
+        $script_src = "https://app.allaccessible.org/api/{$account_id}.js";
+        ?>
+        <script data-accessible-account-id="<?php echo $account_id; ?>" id="allAccessibleWidget" src="<?php echo $script_src; ?>" defer></script>
+        <?php
     }
-    add_action('wp_head','AllAccessible_loadWidget');
 }
+
+add_action('wp_head', 'AllAccessible_loadWidget');
 
 register_activation_hook( __FILE__ ,'AllAccessible_Activation');
 register_deactivation_hook( __FILE__ ,'AllAccessible_Deactivation');
@@ -190,6 +191,13 @@ function AllAccessible_LoadScript($hook){
 
     if ('toplevel_page_allaccessible'!= $hook ) {
         wp_enqueue_style('allaccessible-style', AACB_CSS .'allaccessible-style.css',array(),AACB_VERSION);
+        wp_register_script('allaccessible-custom', AACB_JS .'allaccessible-custom.js',array(),AACB_VERSION);
+        $ajax_data = array(
+            'ajax_url' => admin_url('admin-ajax.php')
+        );
+        wp_localize_script('allaccessible-custom', 'ajax_object', $ajax_data);
+
+        wp_enqueue_script('allaccessible-custom');
         return;
     } else {
         wp_enqueue_style('allaccessible-spectrum-style', 'https://app.allaccessible.org/assets/plugins/custom/spectrum-2.0.8/dist/spectrum.min.css',array(),AACB_VERSION);
@@ -197,12 +205,23 @@ function AllAccessible_LoadScript($hook){
         wp_enqueue_style('allaccessible-select2', 'https://cdn.jsdelivr.net/npm/select2@4.1.0-rc.0/dist/css/select2.min.css',array(),AACB_VERSION);
         wp_enqueue_script('allaccessible-select2-script', 'https://cdn.jsdelivr.net/npm/select2@4.1.0-rc.0/dist/js/select2.min.js',array(),AACB_VERSION);
         wp_enqueue_style('allaccessible-admin-style', AACB_CSS .'allaccessible-style.css',array(),AACB_VERSION);
-        wp_enqueue_script('allaccessible-custom', AACB_JS .'allaccessible-custom.js',array(),AACB_VERSION);
+        wp_register_script('allaccessible-custom', AACB_JS .'allaccessible-custom.js',array(),AACB_VERSION);
+        $ajax_data = array(
+            'ajax_url' => admin_url('admin-ajax.php')
+        );
+        wp_localize_script('allaccessible-custom', 'ajax_object', $ajax_data);
 
+        wp_enqueue_script('allaccessible-custom');
     }
 }
 add_action('admin_enqueue_scripts','AllAccessible_LoadScript');
 
+function aacb_dismiss_notice() {
+    update_option('aacb_hide_premium_notice', true);
+    echo 'success';
+    wp_die();
+}
+add_action('wp_ajax_aacb_dismiss_notice', 'aacb_dismiss_notice');
 
 // ===================================================
 // Setup Core AllAccessible Admin Options and Settings
@@ -246,11 +265,13 @@ function AllAccessible_activation() {
  */
 function aacb_activated_notice() {
     $options = get_option('aacb_options');
-    if ($options['aacb_installed'] && !get_option('aacb_accountID')) {
+    $hide_notice = get_option('aacb_hide_premium_notice');
+
+    if ($options['aacb_installed'] && !get_option('aacb_accountID') && !$hide_notice) {
         $settings_url = admin_url('options-general.php?page=allaccessible');
         ?>
-        <div class="notice notice-success is-dismissible">
-            <p>AllAccessible needs additional configuration. <a href="<?php echo $settings_url; ?>">Click here</a> to configure the plugin settings.</p>
+        <div id="aacb-premium-notice" class="notice notice-success is-dismissible">
+            <p><?php _e( 'Activate AllAccessible Premium to Unlock Ai Accessibility Features.', 'allaccessible' ); ?> <a href="<?php echo $settings_url; ?>"><?php _e( 'Click Here', 'allaccessible' ); ?></a></p>
         </div>
         <?php
     }
