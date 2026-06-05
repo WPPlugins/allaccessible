@@ -2,7 +2,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: AllAccessible\n"
-"POT-Creation-Date: 2023-05-11 15:21-0400\n"
+"POT-Creation-Date: 2023-07-24 14:54-0400\n"
 "PO-Revision-Date: 2023-02-28 21:34-0500\n"
 "Last-Translator: \n"
 "Language-Team: \n"
@@ -21,94 +21,94 @@ msgstr ""
 "X-Poedit-SearchPath-0: .\n"
 "X-Poedit-SearchPathExcluded-0: *.min.js\n"
 
-#: allaccessible.php:52
+#: allaccessible.php:49
 msgid "Accessibility"
 msgstr ""
 
-#: allaccessible.php:291
+#: allaccessible.php:238
 msgid "Activate AllAccessible Premium to Unlock Ai Accessibility Features."
 msgstr ""
 
-#: allaccessible.php:291
+#: allaccessible.php:238
 msgid "Click Here"
 msgstr ""
 
-#: inc/AllAccessibleDeactivationForm.php:29
+#: inc/AllAccessibleDeactivationForm.php:47
 msgid "AllAccessible Deactivation"
 msgstr ""
 
-#: inc/AllAccessibleDeactivationForm.php:30
+#: inc/AllAccessibleDeactivationForm.php:48
 msgid ""
 "If you have a moment, please let us know why you are deactivating "
 "AllAccessible. All submissions are anonymous and we only use this feedback "
 "to improve this plugin."
 msgstr ""
 
-#: inc/AllAccessibleDeactivationForm.php:31
+#: inc/AllAccessibleDeactivationForm.php:49
 msgid "Do not send my e-mail address with this feedback"
 msgstr ""
 
-#: inc/AllAccessibleDeactivationForm.php:33
+#: inc/AllAccessibleDeactivationForm.php:51
 msgid "Please give us any feedback that could help us improve"
 msgstr ""
 
-#: inc/AllAccessibleDeactivationForm.php:35
+#: inc/AllAccessibleDeactivationForm.php:53
 msgid "Cancel"
 msgstr ""
 
-#: inc/AllAccessibleDeactivationForm.php:36
+#: inc/AllAccessibleDeactivationForm.php:54
 msgid "Skip &amp; Deactivate"
 msgstr ""
 
-#: inc/AllAccessibleDeactivationForm.php:37
+#: inc/AllAccessibleDeactivationForm.php:55
 msgid "Submit &amp; Deactivate"
 msgstr ""
 
-#: inc/AllAccessibleDeactivationForm.php:38
+#: inc/AllAccessibleDeactivationForm.php:56
 msgid "Please wait"
 msgstr ""
 
-#: inc/AllAccessibleDeactivationForm.php:39
+#: inc/AllAccessibleDeactivationForm.php:57
 msgid "Thank you!"
 msgstr ""
 
-#: inc/AllAccessibleDeactivationForm.php:48
+#: inc/AllAccessibleDeactivationForm.php:64
 msgid "The plugin suddenly stopped working"
 msgstr ""
 
-#: inc/AllAccessibleDeactivationForm.php:51
-#: inc/AllAccessibleDeactivationForm.php:58
+#: inc/AllAccessibleDeactivationForm.php:67
+#: inc/AllAccessibleDeactivationForm.php:74
 msgid ""
 "We're sorry to hear that, check <a href=\"https://support.allaccessible."
 "org\" target=\"_blank\">AllAccessible Support</a>. Can you describe the "
 "issue?"
 msgstr ""
 
-#: inc/AllAccessibleDeactivationForm.php:55
+#: inc/AllAccessibleDeactivationForm.php:71
 msgid "The plugin broke my site"
 msgstr ""
 
-#: inc/AllAccessibleDeactivationForm.php:62
+#: inc/AllAccessibleDeactivationForm.php:78
 msgid "I don't need this plugin any more"
 msgstr ""
 
-#: inc/AllAccessibleDeactivationForm.php:66
+#: inc/AllAccessibleDeactivationForm.php:82
 msgid "I found a better plugin"
 msgstr ""
 
-#: inc/AllAccessibleDeactivationForm.php:69
+#: inc/AllAccessibleDeactivationForm.php:85
 msgid "Can you please share the name of the other plugin?"
 msgstr ""
 
-#: inc/AllAccessibleDeactivationForm.php:73
+#: inc/AllAccessibleDeactivationForm.php:89
 msgid "It's a temporary deactivation, I'm troubleshooting"
 msgstr ""
 
-#: inc/AllAccessibleDeactivationForm.php:77
+#: inc/AllAccessibleDeactivationForm.php:93
 msgid "Other"
 msgstr ""
 
-#: inc/AllAccessibleDeactivationForm.php:80
+#: inc/AllAccessibleDeactivationForm.php:96
 msgid "Can you describe the issue?"
 msgstr ""
 
