@@ -97,30 +97,90 @@ class AllAccessible_OnboardingWizard {
 
                     <!-- Step 1: Welcome -->
                     <div id="wizard-step-1" class="wizard-step aacx-bg-white aacx-rounded-2xl aacx-shadow-2xl aacx-p-12 aacx-text-center">
-                        <div class="aacx-mb-8">
-                            <img src="<?php echo esc_url(AACB_IMG . 'bug.svg'); ?>" alt="AllAccessible" style="width: 100px; height: 100px;" class="aacx-mx-auto">
+                        <div class="aacx-mb-6">
+                            <img src="<?php echo esc_url(AACB_IMG . 'bug.svg'); ?>" alt="AllAccessible" style="width: 80px; height: 80px;" class="aacx-mx-auto">
                         </div>
 
-                        <h1 class="aacx-text-5xl aacx-font-black aacx-text-aacx-slate-900 aacx-mb-4">
+                        <h1 class="aacx-text-4xl aacx-font-black aacx-text-aacx-slate-900 aacx-mb-3">
                             <?php _e('Welcome to AllAccessible!', 'allaccessible'); ?>
                         </h1>
 
-                        <p class="aacx-text-xl aacx-text-aacx-slate-600 aacx-mb-10 aacx-max-w-2xl aacx-mx-auto">
-                            <?php _e('Make your WordPress site accessible to everyone with our AI-powered accessibility solution. Let\'s get you set up in under 2 minutes.', 'allaccessible'); ?>
+                        <p class="aacx-text-lg aacx-text-aacx-slate-600 aacx-mb-10 aacx-max-w-xl aacx-mx-auto">
+                            <?php _e('Make your WordPress site accessible to everyone. Choose how you\'d like to get started:', 'allaccessible'); ?>
                         </p>
 
-                        <div class="aacx-flex aacx-justify-center aacx-gap-4">
-                            <button
-                                onclick="aacbWizardNext(2)"
-                                class="aacx-px-8 aacx-py-4 aacx-bg-aacx-primary-600 aacx-text-white aacx-rounded-xl aacx-font-bold aacx-text-lg aacx-shadow-xl hover:aacx-bg-aacx-primary-700 hover:aacx-shadow-2xl hover:-aacx-translate-y-1 aacx-transition-all aacx-duration-200">
-                                <?php _e('Get Started', 'allaccessible'); ?> →
-                            </button>
+                        <!-- Three Option Cards -->
+                        <div class="aacx-grid aacx-grid-cols-1 md:aacx-grid-cols-3 aacx-gap-4 aacx-max-w-4xl aacx-mx-auto">
 
-                            <button
+                            <!-- Option 1: Create Account (Recommended) -->
+                            <div
+                                onclick="aacbWizardNext(2)"
+                                class="aacx-relative aacx-border-2 aacx-border-aacx-primary-500 aacx-rounded-xl aacx-p-6 aacx-cursor-pointer hover:aacx-shadow-lg hover:-aacx-translate-y-1 aacx-transition-all aacx-duration-200 aacx-bg-aacx-primary-50">
+                                <div class="aacx-absolute aacx-top-0 aacx-right-0 aacx-bg-aacx-secondary-600 aacx-text-white aacx-px-3 aacx-py-1 aacx-rounded-bl-lg aacx-rounded-tr-xl aacx-text-xs aacx-font-bold">
+                                    <?php _e('Recommended', 'allaccessible'); ?>
+                                </div>
+                                <div class="aacx-mb-4 aacx-mt-2">
+                                    <div class="aacx-w-12 aacx-h-12 aacx-bg-aacx-primary-600 aacx-rounded-full aacx-flex aacx-items-center aacx-justify-center aacx-mx-auto">
+                                        <svg class="aacx-w-6 aacx-h-6 aacx-text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6v6m0 0v6m0-6h6m-6 0H6"/>
+                                        </svg>
+                                    </div>
+                                </div>
+                                <h3 class="aacx-text-lg aacx-font-bold aacx-text-aacx-slate-900 aacx-mb-2">
+                                    <?php _e('Create Account', 'allaccessible'); ?>
+                                </h3>
+                                <p class="aacx-text-sm aacx-text-aacx-slate-600 aacx-mb-4">
+                                    <?php _e('Set up a new AllAccessible account with access to all features, dashboard, and AI tools.', 'allaccessible'); ?>
+                                </p>
+                                <span class="aacx-inline-flex aacx-items-center aacx-text-aacx-primary-600 aacx-font-semibold aacx-text-sm">
+                                    <?php _e('Get Started', 'allaccessible'); ?> →
+                                </span>
+                            </div>
+
+                            <!-- Option 2: Connect Existing Account -->
+                            <div
+                                onclick="aacbWizardNext(4)"
+                                class="aacx-border-2 aacx-border-aacx-slate-200 aacx-rounded-xl aacx-p-6 aacx-cursor-pointer hover:aacx-border-aacx-primary-300 hover:aacx-shadow-lg hover:-aacx-translate-y-1 aacx-transition-all aacx-duration-200">
+                                <div class="aacx-mb-4">
+                                    <div class="aacx-w-12 aacx-h-12 aacx-bg-aacx-slate-100 aacx-rounded-full aacx-flex aacx-items-center aacx-justify-center aacx-mx-auto">
+                                        <svg class="aacx-w-6 aacx-h-6 aacx-text-aacx-slate-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13.828 10.172a4 4 0 00-5.656 0l-4 4a4 4 0 105.656 5.656l1.102-1.101m-.758-4.899a4 4 0 005.656 0l4-4a4 4 0 00-5.656-5.656l-1.1 1.1"/>
+                                        </svg>
+                                    </div>
+                                </div>
+                                <h3 class="aacx-text-lg aacx-font-bold aacx-text-aacx-slate-900 aacx-mb-2">
+                                    <?php _e('Connect Account', 'allaccessible'); ?>
+                                </h3>
+                                <p class="aacx-text-sm aacx-text-aacx-slate-600 aacx-mb-4">
+                                    <?php _e('Already have an AllAccessible account? Link this site to your existing account.', 'allaccessible'); ?>
+                                </p>
+                                <span class="aacx-inline-flex aacx-items-center aacx-text-aacx-primary-600 aacx-font-semibold aacx-text-sm">
+                                    <?php _e('Link Account', 'allaccessible'); ?> →
+                                </span>
+                            </div>
+
+                            <!-- Option 3: Skip (Limited Free Widget) -->
+                            <div
                                 onclick="aacbWizardSkip()"
-                                class="aacx-px-6 aacx-py-4 aacx-border-2 aacx-border-aacx-gray-300 aacx-text-aacx-slate-600 aacx-rounded-xl aacx-font-semibold hover:aacx-bg-aacx-gray-50 hover:aacx-text-aacx-slate-900 aacx-transition-all">
-                                <?php _e('Skip for now', 'allaccessible'); ?>
-                            </button>
+                                class="aacx-border-2 aacx-border-aacx-slate-200 aacx-rounded-xl aacx-p-6 aacx-cursor-pointer hover:aacx-border-aacx-slate-300 hover:aacx-shadow-md aacx-transition-all aacx-duration-200 aacx-bg-aacx-slate-50">
+                                <div class="aacx-mb-4">
+                                    <div class="aacx-w-12 aacx-h-12 aacx-bg-aacx-slate-200 aacx-rounded-full aacx-flex aacx-items-center aacx-justify-center aacx-mx-auto">
+                                        <svg class="aacx-w-6 aacx-h-6 aacx-text-aacx-slate-500" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 9l3 3m0 0l-3 3m3-3H8m13 0a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                                        </svg>
+                                    </div>
+                                </div>
+                                <h3 class="aacx-text-lg aacx-font-bold aacx-text-aacx-slate-700 aacx-mb-2">
+                                    <?php _e('Skip for Now', 'allaccessible'); ?>
+                                </h3>
+                                <p class="aacx-text-sm aacx-text-aacx-slate-500 aacx-mb-4">
+                                    <?php _e('Use a basic widget without an account. Very limited features, no dashboard access.', 'allaccessible'); ?>
+                                </p>
+                                <span class="aacx-inline-flex aacx-items-center aacx-text-aacx-slate-500 aacx-font-semibold aacx-text-sm">
+                                    <?php _e('Skip Setup', 'allaccessible'); ?> →
+                                </span>
+                            </div>
+
                         </div>
                     </div>
 

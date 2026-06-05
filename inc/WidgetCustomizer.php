@@ -24,6 +24,9 @@ function aacb_render_widget_customizer($site_options, $widget_settings_url) {
         return;
     }
 
+    // Get correct subdomain ID from validate response
+    $subdomain_id = $site_options->subID ?? get_option('aacb_siteID');
+
     // Extract current values
     $color = $site_options->triggerBtnBg ?? '#2b446d';
 
@@ -96,7 +99,7 @@ function aacb_render_widget_customizer($site_options, $widget_settings_url) {
             <div class="md:aacx-col-span-1">
                 <form id="aacb-widget-settings-form">
                     <input type="hidden" name="accountID" value="<?php echo esc_attr(get_option('aacb_accountID')); ?>">
-                    <input type="hidden" name="siteID" value="<?php echo esc_attr(get_option('aacb_siteID')); ?>">
+                    <input type="hidden" name="subdomainID" value="<?php echo esc_attr($subdomain_id); ?>">
 
                     <div class="aacx-space-y-8">
 
@@ -427,9 +430,19 @@ function aacb_render_widget_customizer($site_options, $widget_settings_url) {
         $('#aacb-widget-settings-form').on('submit', function(e) {
             e.preventDefault();
 
+            const subdomainID = $('input[name="subdomainID"]').val();
+
+            if (!subdomainID) {
+                console.error('❌ Cannot save - no subdomain ID found');
+                $('#save-status').addClass('aacx-hidden');
+                $('#save-error').removeClass('aacx-hidden').text('Error: Missing subdomain ID. Please refresh and try again.');
+                $('#save-widget-settings').prop('disabled', false);
+                return;
+            }
+
             const formData = {
                 accountID: $('input[name="accountID"]').val(),
-                siteID: $('input[name="siteID"]').val(),
+                subdomainID: subdomainID,
                 triggerBtnBg: $('input[name="triggerBtnBg"]').val(),
                 buttonPosition: $('select[name="buttonPosition"]').val(),
                 triggerBtnSize: $('select[name="triggerBtnSize"]').val(),
@@ -445,9 +458,9 @@ function aacb_render_widget_customizer($site_options, $widget_settings_url) {
             $('#save-success').addClass('aacx-hidden');
             $('#save-error').addClass('aacx-hidden');
 
-            // Call save-site-options API
+            // Call save-site-options API with subdomain ID
             $.ajax({
-                url: 'https://api.allaccessible.org/save-site-options',
+                url: 'https://api.allaccessible.org/save-site-options/' + subdomainID,
                 method: 'POST',
                 contentType: 'application/json',
                 data: JSON.stringify(formData),
