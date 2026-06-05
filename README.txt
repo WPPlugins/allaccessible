@@ -6,7 +6,7 @@ Tags: accessibility, wcag, ada, section 508, blind users, deaf users,
 Requires at least: 5.0
 Requires PHP: 6
 Tested up to: 6.1.1
-Stable tag: 1.2.5
+Stable tag: 1.2.6
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -115,6 +115,9 @@ Our goal is to simplify content management between both platforms. Please share 
 6. Verify the plugin is working on the homepage of the website. 
 
 == Changelog ==
+
+= 1.2.6 =
+* Begin translations of WP plugin
 
 = 1.2.5 =
 * Delete Settings on Plugin Deactivation and improve compatibility with Divi

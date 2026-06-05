@@ -12,32 +12,32 @@
             <div class="aacb_settings" style="width:100%;" id="siteDetails" data-siteid="<?php echo esc_attr(get_option('aacb_siteID')); ?>">
                 <div class="page-header">
                     <?php if(isset($GLOBALS['aacb_siteOptions']->isWhitelabel) && $GLOBALS['aacb_siteOptions']->isWhitelabel){?>
-                        <h1>Accessibility <small>Plugin Configuration</small></h1>
-                        <p class="lead">Let's make this WordPress website accessible.</p>
+                        <h1><?php _e( 'Accessibility', 'white-label-name' ); ?> <small><?php _e( 'Plugin Configuration', 'allaccessible' ); ?></small></h1>
+                        <p class="lead"><?php _e( 'Let\'s make this WordPress Site Accessible', 'allaccessible' ); ?></p>
                     <?php } else { ?>
                         <object style="max-width:250px;height:auto;margin:0 auto;" data="<?php echo AACB_IMG;?>logo.svg" type="image/svg+xml">
                             <img style="max-width:250px;height:auto;;margin:0 auto;" src="<?php echo AACB_IMG;?>logo.png" />
                         </object>
-                        <h1><?php echo AACB_NAME; ?> <small>Plugin Configuration</small></h1>
-                        <p class="lead">Let's make this WordPress website AllAccessible</p>
+                        <h1><?php echo AACB_NAME; ?> <small><?php _e( 'Plugin Configuration', 'allaccessible' ); ?></small></h1>
+                        <p class="lead"><?php _e( 'Let\'s make this WordPress Site AllAccessible', 'allaccessible' ); ?></p>
                     <?php } ?>
                 </div>
 
                 <div class="aacb-col-12">
                     <div class="aacb_row">
                         <?php if(!get_option('aacb_accountID')){ ?>
-                            <p class="lead">Connect you <?php echo AACB_NAME; ?> account with your email in the form below. If you do not have an existing account, we will create a free 7 day trial for <?php echo get_bloginfo( 'name' ); ?>.</p>
+                            <p class="lead"><?php _e( 'Connect your account with your email in the form below. If you do not have an existing account, we will create a free 7 day trial for', 'allaccessible' ); ?> <?php echo get_bloginfo( 'name' ); ?>.</p>
                             <form class="aacb-form" id="AACB_trialForm">
                                 <!--                                <p>Create a free 7 day trial for --><?php //echo get_bloginfo( 'name' ); ?><!--. All you need to do is verify your email below and hit submit. If you don't have an account, we'll automatically create one for you and email you a confirmation. If you already have an account, we'll add this site to your dashboard. We'll create a 7-day trial for your site.</p>-->
                                 <div class="form-group">
-                                    <label for="aacb_email">Your Email (Used to manage your <?php echo AACB_NAME; ?> account)</label>
+                                    <label for="aacb_email"><?php _e( 'Your Email', 'allaccessible' ); ?> <?php _e( '(Used to manage your Account on ', 'allaccessible' ); ?>AllAccessible)</label>
                                     <input type="text" class="form-control" id="aacb_email" name="aacb_email" value="<?php echo esc_attr($user_info->user_email); ?>">
                                     <input type="hidden" name="aacb_url" id="aacb_url" value="<?php echo get_bloginfo('wpurl'); ?>">
                                 </div>
-                                <input class="btn btn-primary" type="submit" id="aacb-trial-btn" value="Connect">
+                                <input class="btn btn-primary" type="submit" id="aacb-trial-btn" value="<?php _e( 'Connect', 'allaccessible' ); ?>">
                             </form>
                         <?php } else { ?>
-                            <p><?php echo get_bloginfo('wpurl'); ?> is connected to <?php echo AACB_NAME; ?> under account <?php echo esc_attr(get_option('aacb_accountID')); ?></p>
+                            <p><?php echo get_bloginfo('wpurl'); ?> <?php _e( 'is connected to', 'allaccessible' ); ?> <?php echo AACB_NAME; ?> <?php _e( 'with account ID', 'allaccessible' ); ?> <?php echo esc_attr(get_option('aacb_accountID')); ?></p>
                             <?php if($GLOBALS['aacb_siteOptions']){ ?>
                                 <div class="aacb-col-6">
                                     <div class="">
@@ -52,13 +52,13 @@
                                         <div class="aacb_row form-group">
                                             <div class="aacb-col-6">
                                                 <label for="colorPicker" class="aacb_form-label">
-                                                    Choose Widget Color <?php if(isset($GLOBALS['aacb_siteOptions']->triggerBtnBg)){ echo $GLOBALS['aacb_siteOptions']->triggerBtnBg; } else { echo "#2b446d"; } ?>
+                                                    <?php _e( 'Choose Widget Color', 'allaccessible' ); ?> <?php if(isset($GLOBALS['aacb_siteOptions']->triggerBtnBg)){ echo $GLOBALS['aacb_siteOptions']->triggerBtnBg; } else { echo "#2b446d"; } ?>
                                                 </label>
                                                 <input type="text" id="colorPicker" class="aacb_form-control aacb_h-60px" name="triggerBtnBg" value="<?php if(isset($GLOBALS['aacb_siteOptions']->triggerBtnBg)){ echo $GLOBALS['aacb_siteOptions']->triggerBtnBg; } else { echo "#2b446d"; } ?>" placeholder=""/>
                                             </div>
 
                                             <div class="aacb-col-6">
-                                                <label for="kt_docs_select2_icon" class="mb-2">Choose Icon</label>
+                                                <label for="kt_docs_select2_icon" class="mb-2"><?php _e( 'Choose Icon', 'allaccessible' ); ?></label>
                                                 <select class="form-select form-select-transparent aacb_h-60px" name="triggerSVG" id="kt_docs_select2_icon" >
                                                     <option <?php if($GLOBALS['aacb_siteOptions']->triggerSVG == 'Default'){?>selected<?php } ?> value="Default" data-kt-select2-icon="Default"></option>
                                                     <option <?php if($GLOBALS['aacb_siteOptions']->triggerSVG == 'Alt'){?>selected<?php } ?> value="Alt" data-kt-select2-icon="Alt"></option>
@@ -80,58 +80,58 @@
 
                                         <div class="aacb_row form-group">
                                             <div class="aacb-col-6">
-                                                <label class="mb-2" >Choose Widget Size</label>
-                                                <select class="form-select" id="sizeSelect" data-control="select2" name="triggerBtnSize" data-hide-search="true" data-placeholder="Choose Widget Size">
-                                                    <option <?php if($GLOBALS['aacb_siteOptions']->triggerBtnSize == '40'){?>selected<?php } ?> value="40">Small</option>
-                                                    <option <?php if($GLOBALS['aacb_siteOptions']->triggerBtnSize == '55'){?>selected<?php } elseif (!isset($GLOBALS['aacb_siteOptions']->triggerBtnSize)) { ?>selected<?php } ?> value="55" >Medium (Default)</option>
-                                                    <option <?php if($GLOBALS['aacb_siteOptions']->triggerBtnSize == '80'){?>selected<?php } ?> value="80">Large</option>
+                                                <label class="mb-2" ><?php _e( 'Choose Widget Size', 'allaccessible' ); ?></label>
+                                                <select class="form-select" id="sizeSelect" data-control="select2" name="triggerBtnSize" data-hide-search="true" data-placeholder="<?php _e( 'Choose Widget Size', 'allaccessible' ); ?>">
+                                                    <option <?php if($GLOBALS['aacb_siteOptions']->triggerBtnSize == '40'){?>selected<?php } ?> value="40"><?php _e( 'Small', 'allaccessible' ); ?></option>
+                                                    <option <?php if($GLOBALS['aacb_siteOptions']->triggerBtnSize == '55'){?>selected<?php } elseif (!isset($GLOBALS['aacb_siteOptions']->triggerBtnSize)) { ?>selected<?php } ?> value="55" ><?php _e( 'Medium (Default)', 'allaccessible' ); ?></option>
+                                                    <option <?php if($GLOBALS['aacb_siteOptions']->triggerBtnSize == '80'){?>selected<?php } ?> value="80"><?php _e( 'Large', 'allaccessible' ); ?></option>
                                                 </select>
                                             </div>
                                             <div class="aacb-col-6">
-                                                <label for="buttonPosition">Choose Widget Position</label>
+                                                <label for="buttonPosition"><?php _e( 'Choose Widget Position', 'widget-position' ); ?></label>
                                                 <select id="buttonPosition" name="buttonPosition">
-                                                    <option value="bottom-right" <?php if($GLOBALS['aacb_siteOptions']->buttonPosition == 'bottom-right'){?>selected<?php } ?>>Bottom Right</option>
-                                                    <option value="right-center" <?php if($GLOBALS['aacb_siteOptions']->buttonPosition == 'right-center'){?>selected<?php } ?>>Middle Right</option>
-                                                    <option value="top-right" <?php if($GLOBALS['aacb_siteOptions']->buttonPosition == 'top-right'){?>selected<?php } ?>>Top Right</option>
-                                                    <option value="bottom-center" <?php if($GLOBALS['aacb_siteOptions']->buttonPosition == 'bottom-center'){?>selected<?php } ?>>Bottom Center</option>
-                                                    <option value="bottom-left" <?php if($GLOBALS['aacb_siteOptions']->buttonPosition == 'bottom-left'){?>selected<?php } ?>>Bottom Left</option>
-                                                    <option value="left-center" <?php if($GLOBALS['aacb_siteOptions']->buttonPosition == 'left-center'){?>selected<?php } ?>>Middle Left</option>
-                                                    <option value="top-left" <?php if($GLOBALS['aacb_siteOptions']->buttonPosition == 'top-left'){?>selected<?php } ?>>Top Left</option>
+                                                    <option value="bottom-right" <?php if($GLOBALS['aacb_siteOptions']->buttonPosition == 'bottom-right'){?>selected<?php } ?>><?php _e( 'Bottom Right', 'allaccessible' ); ?></option>
+                                                    <option value="right-center" <?php if($GLOBALS['aacb_siteOptions']->buttonPosition == 'right-center'){?>selected<?php } ?>><?php _e( 'Middle Right', 'allaccessible' ); ?></option>
+                                                    <option value="top-right" <?php if($GLOBALS['aacb_siteOptions']->buttonPosition == 'top-right'){?>selected<?php } ?>><?php _e( 'Middle Right', 'allaccessible' ); ?></option>
+                                                    <option value="bottom-center" <?php if($GLOBALS['aacb_siteOptions']->buttonPosition == 'bottom-center'){?>selected<?php } ?>><?php _e( 'Bottom Center', 'allaccessible' ); ?></option>
+                                                    <option value="bottom-left" <?php if($GLOBALS['aacb_siteOptions']->buttonPosition == 'bottom-left'){?>selected<?php } ?>><?php _e( 'Bottom Left', 'allaccessible' ); ?></option>
+                                                    <option value="left-center" <?php if($GLOBALS['aacb_siteOptions']->buttonPosition == 'left-center'){?>selected<?php } ?>><?php _e( 'Middle Left', 'allaccessible' ); ?></option>
+                                                    <option value="top-left" <?php if($GLOBALS['aacb_siteOptions']->buttonPosition == 'top-left'){?>selected<?php } ?>><?php _e( 'Top Left', 'allaccessible' ); ?></option>
                                                 </select><br />
                                             </div>
                                         </div>
                                         <div class="aacb_row form-group">
                                             <div class="aacb-col-6">
-                                                <label class="mb-2" >Choose Widget Shape</label>
-                                                <select class="form-select" id="shapeSelect" data-control="select2" name="triggerBtnRadius" data-hide-search="true" data-placeholder="Choose Widget Shape">
-                                                    <option <?php if($GLOBALS['aacb_siteOptions']->triggerBtnRadius == '50'){?>selected<?php } elseif (!isset($GLOBALS['aacb_siteOptions']->triggerBtnRadius)) { ?>selected<?php } ?> value="50" >Circle</option>
-                                                    <option <?php if($GLOBALS['aacb_siteOptions']->triggerBtnRadius == '0'){?>selected<?php } ?> value="0">Square</option>
+                                                <label class="mb-2" ><?php _e( 'Choose Widget Shape', 'allaccessible' ); ?></label>
+                                                <select class="form-select" id="shapeSelect" data-control="select2" name="triggerBtnRadius" data-hide-search="true" data-placeholder="<?php _e( 'Choose Widget Shape', 'allaccessible' ); ?>">
+                                                    <option <?php if($GLOBALS['aacb_siteOptions']->triggerBtnRadius == '50'){?>selected<?php } elseif (!isset($GLOBALS['aacb_siteOptions']->triggerBtnRadius)) { ?>selected<?php } ?> value="50" ><?php _e( 'Circle', 'allaccessible' ); ?></option>
+                                                    <option <?php if($GLOBALS['aacb_siteOptions']->triggerBtnRadius == '0'){?>selected<?php } ?> value="0"><?php _e( 'Square', 'allaccessible' ); ?></option>
                                                 </select>
                                             </div>
                                             <div class="aacb-col-6">
-                                                <label for="buttonPosition">Choose Widget Position</label>
-                                                <label class="mb-2" >Remove AllAccessible Branding</label>
-                                                <select class="form-select" data-control="select2" name="isWhitelabel" id="isWhitelabel" data-hide-search="true" data-placeholder="Remove Branding" >
+                                                <label for="buttonPosition"><?php _e( 'Choose Widget Position', 'allaccessible' ); ?></label>
+                                                <label class="mb-2" ><?php _e( 'Remove Branding', 'allaccessible' ); ?></label>
+                                                <select class="form-select" data-control="select2" name="isWhitelabel" id="isWhitelabel" data-hide-search="true" data-placeholder="<?php _e( 'Remove Branding', 'allaccessible' ); ?>" >
                                                     <option value=""></option>
-                                                    <option value="false" <?php if(!$GLOBALS['aacb_siteOptions']->isWhitelabel){?>selected<?php } elseif(!isset($GLOBALS['aacb_siteOptions']->isWhitelabel)){?>selected<?php } ?>>Branding Visible</option>
-                                                    <option value="true" <?php if($GLOBALS['aacb_siteOptions']->isWhitelabel){?>selected<?php } ?>>Branding Removed</option>
+                                                    <option value="false" <?php if(!$GLOBALS['aacb_siteOptions']->isWhitelabel){?>selected<?php } elseif(!isset($GLOBALS['aacb_siteOptions']->isWhitelabel)){?>selected<?php } ?>><?php _e( 'Branding Visible', 'allaccessible' ); ?></option>
+                                                    <option value="true" <?php if($GLOBALS['aacb_siteOptions']->isWhitelabel){?>selected<?php } ?>><?php _e( 'Branding Removed', 'allaccessible' ); ?></option>
                                                 </select>
                                                 <br />
                                             </div>
                                         </div>
-                                        <input class="btn btn-primary" id="aacb-save-opt-btn" type="submit" value="Save Settings">
+                                        <input class="btn btn-primary" id="aacb-save-opt-btn" type="submit" value="<?php _e( 'Save Settings', 'allaccessible' ); ?>">
                                     </form>
                                     <div class="aacb_message" id="aacb_message"></div>
                                 </div>
                             <?php } else { ?>
-                                <p>You may need to reload this page if your widget options are not visible</p>
+                                <p><?php _e( 'You may need to reload this page if your widget options are not visible', 'allaccessible' ); ?></p>
                             <?php } ?>
 
                         <?php } ?>
                     </div>
                     <div class="aacb_row">
-                        <p style="padding-top:40px;"><strong><?php echo AACB_NAME; ?></strong> <i>Version <?php echo AACB_VERSION; ?></i><br />
-                            Need Help? <a href="<?php echo AACB_SUPPORT; ?>" target="_blank">Contact Us</a></p>
+                        <p style="padding-top:40px;"><strong><?php echo AACB_NAME; ?></strong> <i><?php _e( 'Version', 'allaccessible' ); ?> <?php echo AACB_VERSION; ?></i><br />
+                            <?php _e( 'Need Help', 'allaccessible' ); ?>? <a href="<?php echo AACB_SUPPORT; ?>" target="_blank"><?php _e( 'Contact Us', 'allaccessible' ); ?></a></p>
                     </div>
                 </div>
                 <script>

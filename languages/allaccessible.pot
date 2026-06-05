@@ -1,0 +1,219 @@
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: AllAccessible\n"
+"POT-Creation-Date: 2023-02-28 21:34-0500\n"
+"PO-Revision-Date: 2023-02-28 21:34-0500\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=INTEGER; plural=EXPRESSION;\n"
+"X-Generator: Poedit 3.2.2\n"
+"X-Poedit-Basepath: ..\n"
+"X-Poedit-Flags-xgettext: --add-comments=translators:\n"
+"X-Poedit-WPHeader: allaccessible.php\n"
+"X-Poedit-SourceCharset: UTF-8\n"
+"X-Poedit-KeywordsList: __;_e;_n:1,2;_x:1,2c;_ex:1,2c;_nx:4c,1,2;esc_attr__;"
+"esc_attr_e;esc_attr_x:1,2c;esc_html__;esc_html_e;esc_html_x:1,2c;_n_noop:1,2;"
+"_nx_noop:3c,1,2;__ngettext_noop:1,2\n"
+"X-Poedit-SearchPath-0: .\n"
+"X-Poedit-SearchPathExcluded-0: *.min.js\n"
+
+#: allaccessible.php:52 inc/AllAccessibleSettings.php:15
+msgid "Accessibility"
+msgstr ""
+
+#: allaccessible.php:167
+msgid "Are you enjoying the AllAccessible Accessibility Plugin for WordPress?"
+msgstr ""
+
+#: allaccessible.php:176
+msgid "Yes"
+msgstr ""
+
+#: allaccessible.php:177
+msgid "No"
+msgstr ""
+
+#: allaccessible.php:180 allaccessible.php:204 allaccessible.php:206
+msgid "Dismiss this notice"
+msgstr ""
+
+#: allaccessible.php:204
+msgid "Would you like to provide more feedback about our plugin?"
+msgstr ""
+
+#: allaccessible.php:204
+msgid "Yes, I would like to provide feedback"
+msgstr ""
+
+#: allaccessible.php:206
+msgid ""
+"Glad to hear you are enjoying it. Would you consider leaving a positive "
+"review?"
+msgstr ""
+
+#: allaccessible.php:206
+msgid ""
+"It really helps to support the plugin and help others to discover it too!"
+msgstr ""
+
+#: allaccessible.php:206
+msgid "Yes, I will write a positive review."
+msgstr ""
+
+#: inc/AllAccessibleSettings.php:15 inc/AllAccessibleSettings.php:21
+msgid "Plugin Configuration"
+msgstr ""
+
+#: inc/AllAccessibleSettings.php:16
+msgid "Let's make this WordPress Site Accessible"
+msgstr ""
+
+#: inc/AllAccessibleSettings.php:22
+msgid "Let's make this WordPress Site AllAccessible"
+msgstr ""
+
+#: inc/AllAccessibleSettings.php:29
+msgid ""
+"Connect your account with your email in the form below. If you do not have "
+"an existing account, we will create a free 7 day trial for"
+msgstr ""
+
+#: inc/AllAccessibleSettings.php:33
+msgid "Your Email"
+msgstr ""
+
+#: inc/AllAccessibleSettings.php:33
+msgid "(Used to manage your Account on "
+msgstr ""
+
+#: inc/AllAccessibleSettings.php:37
+msgid "Connect"
+msgstr ""
+
+#: inc/AllAccessibleSettings.php:40
+msgid "is connected to"
+msgstr ""
+
+#: inc/AllAccessibleSettings.php:40
+msgid "with account ID"
+msgstr ""
+
+#: inc/AllAccessibleSettings.php:55
+msgid "Choose Widget Color"
+msgstr ""
+
+#: inc/AllAccessibleSettings.php:61
+msgid "Choose Icon"
+msgstr ""
+
+#: inc/AllAccessibleSettings.php:83 inc/AllAccessibleSettings.php:84
+msgid "Choose Widget Size"
+msgstr ""
+
+#: inc/AllAccessibleSettings.php:85
+msgid "Small"
+msgstr ""
+
+#: inc/AllAccessibleSettings.php:86
+msgid "Medium (Default)"
+msgstr ""
+
+#: inc/AllAccessibleSettings.php:87
+msgid "Large"
+msgstr ""
+
+#: inc/AllAccessibleSettings.php:91 inc/AllAccessibleSettings.php:112
+msgid "Choose Widget Position"
+msgstr ""
+
+#: inc/AllAccessibleSettings.php:93
+msgid "Bottom Right"
+msgstr ""
+
+#: inc/AllAccessibleSettings.php:94 inc/AllAccessibleSettings.php:95
+msgid "Middle Right"
+msgstr ""
+
+#: inc/AllAccessibleSettings.php:96
+msgid "Bottom Center"
+msgstr ""
+
+#: inc/AllAccessibleSettings.php:97
+msgid "Bottom Left"
+msgstr ""
+
+#: inc/AllAccessibleSettings.php:98
+msgid "Middle Left"
+msgstr ""
+
+#: inc/AllAccessibleSettings.php:99
+msgid "Top Left"
+msgstr ""
+
+#: inc/AllAccessibleSettings.php:105 inc/AllAccessibleSettings.php:106
+msgid "Choose Widget Shape"
+msgstr ""
+
+#: inc/AllAccessibleSettings.php:107
+msgid "Circle"
+msgstr ""
+
+#: inc/AllAccessibleSettings.php:108
+msgid "Square"
+msgstr ""
+
+#: inc/AllAccessibleSettings.php:113 inc/AllAccessibleSettings.php:114
+msgid "Remove Branding"
+msgstr ""
+
+#: inc/AllAccessibleSettings.php:116
+msgid "Branding Visible"
+msgstr ""
+
+#: inc/AllAccessibleSettings.php:117
+msgid "Branding Removed"
+msgstr ""
+
+#: inc/AllAccessibleSettings.php:122
+msgid "Save Settings"
+msgstr ""
+
+#: inc/AllAccessibleSettings.php:127
+msgid "You may need to reload this page if your widget options are not visible"
+msgstr ""
+
+#: inc/AllAccessibleSettings.php:133
+msgid "Version"
+msgstr ""
+
+#: inc/AllAccessibleSettings.php:134
+msgid "Need Help"
+msgstr ""
+
+#: inc/AllAccessibleSettings.php:134
+msgid "Contact Us"
+msgstr ""
+
+#. Plugin Name of the plugin/theme
+msgid "AllAccessible"
+msgstr ""
+
+#. Plugin URI of the plugin/theme
+msgid "https://www.allaccessible.org/platform/wordpress/"
+msgstr ""
+
+#. Description of the plugin/theme
+msgid "AllAccessible Accessibility Plugin"
+msgstr ""
+
+#. Author of the plugin/theme
+msgid "AllAccessible Team"
+msgstr ""
+
+#. Author URI of the plugin/theme
+msgid "https://www.allaccessible.org/"
+msgstr ""

@@ -3,10 +3,11 @@
 Plugin Name: AllAccessible
 Plugin URI: https://www.allaccessible.org/platform/wordpress/
 Description: AllAccessible Accessibility Plugin
-Version: 1.2.5
+Version: 1.2.6
 Author: AllAccessible Team
 Author URI: https://www.allaccessible.org/
 Text Domain: allaccessible
+Domain Path: /languages
  */
 
 /**
@@ -28,7 +29,7 @@ Text Domain: allaccessible
 
 /**
  * @package     AllAccessible
- * @version     1.2.5
+ * @version     1.2.6
  * @since       1.0
  * @author      AllAccessible Team
  * @copyright   Copyright (c) 2022 AllAccessible
@@ -39,20 +40,23 @@ Text Domain: allaccessible
 if(!defined('ABSPATH')) {
     die('You are not allowed to call this page directly.');
 }
-
+function aacb_load_textdomain() {
+    load_plugin_textdomain( 'allaccessible', false, basename( dirname( __FILE__ ) ) . '/languages/' );
+}
+add_action( 'init', 'aacb_load_textdomain' );
 // =============================================
 // Define Global Constants
 // =============================================
 if ( !defined('AACB_NAME') ) {
     if (isset($GLOBALS['aacb_siteOptions']->isWhitelabel) && $GLOBALS['aacb_siteOptions']->isWhitelabel) {
-        define('AACB_NAME', 'Accessibility');
+        define('AACB_NAME', _e( "Accessibility", 'allaccessible' ));
     } else {
         define('AACB_NAME', 'AllAccessible');
     }
 }
 //Set Current Plugin Version
 if ( !defined('AACB_VERSION') ) {
-    define('AACB_VERSION','1.2.5');
+    define('AACB_VERSION','1.2.6');
 }
 //Set Minimum WordPress version for compatibility
 if( !defined('AACB_WP_MIN_VERSION') ){
@@ -60,11 +64,7 @@ if( !defined('AACB_WP_MIN_VERSION') ){
 }
 
 if ( !defined('AACB_TEXT') ) {
-    if (isset($GLOBALS['aacb_siteOptions']->isWhitelabel) && $GLOBALS['aacb_siteOptions']->isWhitelabel) {
-        define('AACB_TEXT','allaccessible');
-    } else {
-        define('AACB_TEXT','accessibility');
-    }
+    define('AACB_TEXT','allaccessible');
 }
 
 if ( !defined('AACB_DIR') ) {
@@ -163,55 +163,55 @@ function AllAccessible_settings() {
 //=========================
 //Notification Request
 //=========================
-function aacb_feedback_notification() {
-    $notification_text = 'Are you enjoying the AllAccessible Accessibility Plugin for WordPress?';
-    $dismissed = get_user_meta(get_current_user_id(), 'aacb_feedback_dismissed');
-    $aacb_feedback = get_user_meta(get_current_user_id(), 'aacb_feedback');
-
-    if (!$aacb_feedback && !$dismissed) {
-        add_action('admin_notices', function () use ($notification_text) {
-            echo '<div data-dismissible="disable-done-notice-forever" class="notice aacb-feedback-notice notice-info is-dismissible">
-                <div class"aacb-feedback-content">
-                    <p>'.$notification_text.'</p>
-                    <p><a href="#" class="aacb-feedback" data-value="yes">Yes</a> | 
-                    <a href="#" class="aacb-feedback" data-value="no">No</a></p>
-                </div>
-                <button type="button" class="notice-dismiss">
-                    <span class="screen-reader-text">Dismiss this notice.</span>
-                </button>
-            </div>';
-        });
-
-        add_action('admin_print_footer_scripts', function() {
-            echo '<script>
-                jQuery(".notice-info").on("click",".notice-dismiss, .aacb-closeout",function() {
-                    console.log(this);
-                    jQuery(".aacb-feedback-notice ").hide();
-                    jQuery.post(ajaxurl, {
-                        action: "dismiss_aacb_feedback_notification"
-                    });
-                });
-
-                jQuery(".notice-info").on("click",".aacb-feedback",function(e) {
-                    e.preventDefault();
-                    var feedback = jQuery(this).data("value");
-                    jQuery.post(ajaxurl, {
-                        action: "update_aacb_feedback",
-                        aacb_feedback: feedback
-                    }, function(response) {
-                        console.log(feedback);
-                        if(feedback == "no"){
-                            jQuery(".notice-info").html("<p>Would you like to provide more feedback about our plugin?</p><p><a class=\"aacb-closeout\" href=\"https://www.allaccessible.org/feedback?utm_source=wordpress&utm_medium=plugin&utm_id=wp-plugin-feedback\" target=\"_blank\">Yes, I would like to provide feedback</a><button type=\"button\" class=\"notice-dismiss\"><span class=\"screen-reader-text\">Dismiss this notice.</span></button></p>");
-                        } else {
-                            console.log(jQuery(".notice-info").html("<p>Glad to hear you are enjoying it. Would you consider leaving a positive review?</p><p>It really helps to support the plugin and help others to discover it too!</p><p><a class=\"aacb-closeout\" href=\"https://wordpress.org/support/plugin/allaccessible/reviews/#new-post\" target=\"_blank\">Yes, I will write a positive review</a><button type=\"button\" class=\"notice-dismiss\"><span class=\"screen-reader-text\">Dismiss this notice.</span></button></p>"));
-                        }
-                });
-            });
-            </script>';
-        });
-    }
-}
-add_action('admin_enqueue_scripts', 'aacb_feedback_notification', 10);
+//function aacb_feedback_notification() {
+//    $notification_text = __( 'Are you enjoying the AllAccessible Accessibility Plugin for WordPress?', 'allaccessible' );
+//    $dismissed = get_user_meta(get_current_user_id(), 'aacb_feedback_dismissed');
+//    $aacb_feedback = get_user_meta(get_current_user_id(), 'aacb_feedback');
+//
+//    if (!$aacb_feedback && !$dismissed) {
+//        add_action('admin_notices', function () use ($notification_text) {
+//            echo '<div data-dismissible="disable-done-notice-forever" class="notice aacb-feedback-notice notice-info is-dismissible">
+//                <div class"aacb-feedback-content">
+//                    <p>'.$notification_text.'</p>
+//                    <p><a href="#" class="aacb-feedback" data-value="yes">'._e( 'Yes', 'allaccessible' ).'</a> |
+//                    <a href="#" class="aacb-feedback" data-value="no">'._e( 'No', 'allaccessible' ).'</a></p>
+//                </div>
+//                <button type="button" class="notice-dismiss">
+//                    <span class="screen-reader-text">'._e( 'Dismiss this notice', 'allaccessible' ).'.</span>
+//                </button>
+//            </div>';
+//        });
+//
+//        add_action('admin_print_footer_scripts', function() {
+//            echo '<script>
+//                jQuery(".notice-info").on("click",".notice-dismiss, .aacb-closeout",function() {
+//                    console.log(this);
+//                    jQuery(".aacb-feedback-notice ").hide();
+//                    jQuery.post(ajaxurl, {
+//                        action: "dismiss_aacb_feedback_notification"
+//                    });
+//                });
+//
+//                jQuery(".notice-info").on("click",".aacb-feedback",function(e) {
+//                    e.preventDefault();
+//                    var feedback = jQuery(this).data("value");
+//                    jQuery.post(ajaxurl, {
+//                        action: "update_aacb_feedback",
+//                        aacb_feedback: feedback
+//                    }, function(response) {
+//                        console.log(feedback);
+//                        if(feedback == "no"){
+//                            jQuery(".notice-info").html("<p>'._e( 'Would you like to provide more feedback about our plugin?', 'allaccessible' ).'</p><p><a class=\"aacb-closeout\" href=\"https://www.allaccessible.org/feedback?utm_source=wordpress&utm_medium=plugin&utm_id=wp-plugin-feedback\" target=\"_blank\">'._e( 'Yes, I would like to provide feedback', 'allaccessible' ).'</a><button type=\"button\" class=\"notice-dismiss\"><span class=\"screen-reader-text\">'._e( 'Dismiss this notice', 'allaccessible' ).'.</span></button></p>");
+//                        } else {
+//                            console.log(jQuery(".notice-info").html("<p>'._e( 'Glad to hear you are enjoying it. Would you consider leaving a positive review?', 'allaccessible' ).'</p><p>'._e( 'It really helps to support the plugin and help others to discover it too!', 'allaccessible' ).'</p><p><a class=\"aacb-closeout\" href=\"https://wordpress.org/support/plugin/allaccessible/reviews/#new-post\" target=\"_blank\">'._e( 'Yes, I will write a positive review.', 'allaccessible' ).'</a><button type=\"button\" class=\"notice-dismiss\"><span class=\"screen-reader-text\">'._e( 'Dismiss this notice', 'allaccessible' ).'.</span></button></p>"));
+//                        }
+//                });
+//            });
+//            </script>';
+//        });
+//    }
+//}
+//add_action('admin_enqueue_scripts', 'aacb_feedback_notification', 10);
 
 add_action('wp_ajax_dismiss_aacb_feedback_notification', function () {
     update_user_meta(get_current_user_id(), 'aacb_feedback_dismissed', time());
@@ -302,6 +302,9 @@ function AllAccessible_activation() {
         update_option('aacb_options', $opt );
     }
 
+//    wp_redirect(admin_url('options-general.php?page=allaccessible'));
+//    exit;
+
 }
 
 /**
@@ -319,12 +322,12 @@ add_action('wp_ajax_AllAccessible_save_settings','AllAccessible_save_settings');
 /**
  * AllAccessible Deactivation
  */
- function AllAccessible_Deactivation() {
-     delete_option( 'aacb_options' );
-     delete_option( 'aacb_installed' );
-     delete_option( 'aacb_siteID' );
-     delete_option( 'aacb_accountID');
- }
+function AllAccessible_Deactivation() {
+    delete_option( 'aacb_options' );
+    delete_option( 'aacb_installed' );
+    delete_option( 'aacb_siteID' );
+    delete_option( 'aacb_accountID');
+}
 
 /**
  * Logs a debug statement to /wp-content/debug.log

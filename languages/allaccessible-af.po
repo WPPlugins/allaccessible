@@ -1,0 +1,227 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: AllAccessible\n"
+"POT-Creation-Date: 2023-02-28 21:34-0500\n"
+"PO-Revision-Date: 2023-03-01 11:10-0500\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: af\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Poedit 3.2.2\n"
+"X-Poedit-Basepath: ..\n"
+"X-Poedit-Flags-xgettext: --add-comments=translators:\n"
+"X-Poedit-WPHeader: allaccessible.php\n"
+"X-Poedit-SourceCharset: UTF-8\n"
+"X-Poedit-KeywordsList: __;_e;_n:1,2;_x:1,2c;_ex:1,2c;_nx:4c,1,2;esc_attr__;"
+"esc_attr_e;esc_attr_x:1,2c;esc_html__;esc_html_e;esc_html_x:1,2c;_n_noop:1,2;"
+"_nx_noop:3c,1,2;__ngettext_noop:1,2\n"
+"X-Poedit-SearchPath-0: .\n"
+"X-Poedit-SearchPathExcluded-0: *.min.js\n"
+
+#: allaccessible.php:52 inc/AllAccessibleSettings.php:15
+msgid "Accessibility"
+msgstr "Toeganklikheid"
+
+#: allaccessible.php:167
+msgid "Are you enjoying the AllAccessible Accessibility Plugin for WordPress?"
+msgstr "Geniet jy die AllAccessible Accessibility Plugin vir WordPress?"
+
+#: allaccessible.php:176
+msgid "Yes"
+msgstr "JA"
+
+#: allaccessible.php:177
+msgid "No"
+msgstr "Nee"
+
+#: allaccessible.php:180 allaccessible.php:204 allaccessible.php:206
+msgid "Dismiss this notice"
+msgstr "Vat hierdie boodskap weg"
+
+#: allaccessible.php:204
+msgid "Would you like to provide more feedback about our plugin?"
+msgstr "Wil jy meer terugvoer gee oor ons inprop?"
+
+#: allaccessible.php:204
+msgid "Yes, I would like to provide feedback"
+msgstr "Ja, ek wil graag terugvoer gee"
+
+#: allaccessible.php:206
+msgid ""
+"Glad to hear you are enjoying it. Would you consider leaving a positive "
+"review?"
+msgstr ""
+"Bly om te hoor jy geniet dit. Sal jy dit oorweeg om 'n positiewe resensie te "
+"gee?"
+
+#: allaccessible.php:206
+msgid ""
+"It really helps to support the plugin and help others to discover it too!"
+msgstr ""
+"Dit help regtig om die inprop te ondersteun en ander te help om dit ook te "
+"ontdek!"
+
+#: allaccessible.php:206
+msgid "Yes, I will write a positive review."
+msgstr "Ja, ek sal 'n positiewe resensie skryf."
+
+#: inc/AllAccessibleSettings.php:15 inc/AllAccessibleSettings.php:21
+msgid "Plugin Configuration"
+msgstr "Inpropkonfigurasie"
+
+#: inc/AllAccessibleSettings.php:16
+msgid "Let's make this WordPress Site Accessible"
+msgstr "Kom ons maak hierdie WordPress-werf toeganklik"
+
+#: inc/AllAccessibleSettings.php:22
+msgid "Let's make this WordPress Site AllAccessible"
+msgstr "Kom ons maak hierdie WordPress-werf AllAccessible"
+
+#: inc/AllAccessibleSettings.php:29
+msgid ""
+"Connect your account with your email in the form below. If you do not have "
+"an existing account, we will create a free 7 day trial for"
+msgstr ""
+"Koppel jou rekening met jou e-pos in die vorm hieronder. As jy nie 'n "
+"bestaande rekening het nie, sal ons 'n gratis proeftydperk van 7 dae vir skep"
+
+#: inc/AllAccessibleSettings.php:33
+msgid "Your Email"
+msgstr "Jou eposadres"
+
+#: inc/AllAccessibleSettings.php:33
+msgid "(Used to manage your Account on "
+msgstr "(Gebruik om jou rekening te bestuur op "
+
+#: inc/AllAccessibleSettings.php:37
+msgid "Connect"
+msgstr "Koppel"
+
+#: inc/AllAccessibleSettings.php:40
+msgid "is connected to"
+msgstr "gekoppel is aan"
+
+#: inc/AllAccessibleSettings.php:40
+msgid "with account ID"
+msgstr "met rekening ID"
+
+#: inc/AllAccessibleSettings.php:55
+msgid "Choose Widget Color"
+msgstr "Kies Widget Kleur"
+
+#: inc/AllAccessibleSettings.php:61
+msgid "Choose Icon"
+msgstr "Kies ikoon"
+
+#: inc/AllAccessibleSettings.php:83 inc/AllAccessibleSettings.php:84
+msgid "Choose Widget Size"
+msgstr "Kies Widget-grootte"
+
+#: inc/AllAccessibleSettings.php:85
+msgid "Small"
+msgstr "Klein"
+
+#: inc/AllAccessibleSettings.php:86
+msgid "Medium (Default)"
+msgstr "Medium (verstek)"
+
+#: inc/AllAccessibleSettings.php:87
+msgid "Large"
+msgstr "Groot"
+
+#: inc/AllAccessibleSettings.php:91 inc/AllAccessibleSettings.php:112
+msgid "Choose Widget Position"
+msgstr "Kies Widget Posisie"
+
+#: inc/AllAccessibleSettings.php:93
+msgid "Bottom Right"
+msgstr "Onder Regs"
+
+#: inc/AllAccessibleSettings.php:94 inc/AllAccessibleSettings.php:95
+msgid "Middle Right"
+msgstr "Middel regs"
+
+#: inc/AllAccessibleSettings.php:96
+msgid "Bottom Center"
+msgstr "Onderste middel"
+
+#: inc/AllAccessibleSettings.php:97
+msgid "Bottom Left"
+msgstr "Onder Links"
+
+#: inc/AllAccessibleSettings.php:98
+msgid "Middle Left"
+msgstr "Middel links"
+
+#: inc/AllAccessibleSettings.php:99
+msgid "Top Left"
+msgstr "Bo Links"
+
+#: inc/AllAccessibleSettings.php:105 inc/AllAccessibleSettings.php:106
+msgid "Choose Widget Shape"
+msgstr "Kies Widget Shape"
+
+#: inc/AllAccessibleSettings.php:107
+msgid "Circle"
+msgstr "Sirkel"
+
+#: inc/AllAccessibleSettings.php:108
+msgid "Square"
+msgstr "Reghoekig"
+
+#: inc/AllAccessibleSettings.php:113 inc/AllAccessibleSettings.php:114
+msgid "Remove Branding"
+msgstr "Verwyder handelsmerk"
+
+#: inc/AllAccessibleSettings.php:116
+msgid "Branding Visible"
+msgstr "Handelsmerk sigbaar"
+
+#: inc/AllAccessibleSettings.php:117
+msgid "Branding Removed"
+msgstr "Handelsmerk verwyder"
+
+#: inc/AllAccessibleSettings.php:122
+msgid "Save Settings"
+msgstr "Stoor Instellings"
+
+#: inc/AllAccessibleSettings.php:127
+msgid "You may need to reload this page if your widget options are not visible"
+msgstr ""
+"Jy sal dalk hierdie bladsy moet herlaai as jou legstukopsies nie sigbaar is "
+"nie"
+
+#: inc/AllAccessibleSettings.php:133
+msgid "Version"
+msgstr "Weergawe"
+
+#: inc/AllAccessibleSettings.php:134
+msgid "Need Help"
+msgstr "Benodig hulp"
+
+#: inc/AllAccessibleSettings.php:134
+msgid "Contact Us"
+msgstr "Kontak Ons"
+
+#. Plugin Name of the plugin/theme
+msgid "AllAccessible"
+msgstr "AllAccessible"
+
+#. Plugin URI of the plugin/theme
+msgid "https://www.allaccessible.org/platform/wordpress/"
+msgstr "https://www.allaccessible.org/platform/wordpress/"
+
+#. Description of the plugin/theme
+msgid "AllAccessible Accessibility Plugin"
+msgstr "AllAccessible Accessibility Plugin"
+
+#. Author of the plugin/theme
+msgid "AllAccessible Team"
+msgstr "AllAccessible Span"
+
+#. Author URI of the plugin/theme
+msgid "https://www.allaccessible.org/"
+msgstr "https://www.allaccessible.org/"

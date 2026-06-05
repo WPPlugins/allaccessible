@@ -1,0 +1,228 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: AllAccessible\n"
+"POT-Creation-Date: 2023-02-28 21:34-0500\n"
+"PO-Revision-Date: 2023-02-28 21:52-0500\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: sr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && "
+"n%10<=4 && (n%100<12 || n%100>14) ? 1 : 2);\n"
+"X-Generator: Poedit 3.2.2\n"
+"X-Poedit-Basepath: ..\n"
+"X-Poedit-Flags-xgettext: --add-comments=translators:\n"
+"X-Poedit-WPHeader: allaccessible.php\n"
+"X-Poedit-SourceCharset: UTF-8\n"
+"X-Poedit-KeywordsList: __;_e;_n:1,2;_x:1,2c;_ex:1,2c;_nx:4c,1,2;esc_attr__;"
+"esc_attr_e;esc_attr_x:1,2c;esc_html__;esc_html_e;esc_html_x:1,2c;_n_noop:1,2;"
+"_nx_noop:3c,1,2;__ngettext_noop:1,2\n"
+"X-Poedit-SearchPath-0: .\n"
+"X-Poedit-SearchPathExcluded-0: *.min.js\n"
+
+#: allaccessible.php:52 inc/AllAccessibleSettings.php:15
+msgid "Accessibility"
+msgstr "Приступачности"
+
+#: allaccessible.php:167
+msgid "Are you enjoying the AllAccessible Accessibility Plugin for WordPress?"
+msgstr ""
+"Уживате ли у АллАццессибле Додатној компоненти за приступачност за WордПресс?"
+
+#: allaccessible.php:176
+msgid "Yes"
+msgstr "Да"
+
+#: allaccessible.php:177
+msgid "No"
+msgstr "Не"
+
+#: allaccessible.php:180 allaccessible.php:204 allaccessible.php:206
+msgid "Dismiss this notice"
+msgstr "Odbaci obaveštenje"
+
+#: allaccessible.php:204
+msgid "Would you like to provide more feedback about our plugin?"
+msgstr ""
+"Желите ли да пружите више повратних информација о нашој додатној компоненти?"
+
+#: allaccessible.php:204
+msgid "Yes, I would like to provide feedback"
+msgstr "Да , желео бих да пружим повратне информације"
+
+#: allaccessible.php:206
+msgid ""
+"Glad to hear you are enjoying it. Would you consider leaving a positive "
+"review?"
+msgstr ""
+"Драго ми је да иујем да ућивате. Да ли бисте размотрили остављање позитивне "
+"критике?"
+
+#: allaccessible.php:206
+msgid ""
+"It really helps to support the plugin and help others to discover it too!"
+msgstr "Заиста помаже да се подржи плугин и помогне другима да га открију!"
+
+#: allaccessible.php:206
+msgid "Yes, I will write a positive review."
+msgstr "Да , написаћу позитивну критику."
+
+#: inc/AllAccessibleSettings.php:15 inc/AllAccessibleSettings.php:21
+msgid "Plugin Configuration"
+msgstr "Конфигурација додатне компоненте"
+
+#: inc/AllAccessibleSettings.php:16
+msgid "Let's make this WordPress Site Accessible"
+msgstr "Учинимо овај WордПресс сајт приступачним"
+
+#: inc/AllAccessibleSettings.php:22
+msgid "Let's make this WordPress Site AllAccessible"
+msgstr "Учинимо овај WордПресс сајт аллАццессибле"
+
+#: inc/AllAccessibleSettings.php:29
+msgid ""
+"Connect your account with your email in the form below. If you do not have "
+"an existing account, we will create a free 7 day trial for"
+msgstr ""
+"Повежите налог са е-поштом у доле наведеном обрасцу. Ако немате постојећи "
+"налог, креираћемо бесплатну пробну верзију од 7 дана за"
+
+#: inc/AllAccessibleSettings.php:33
+msgid "Your Email"
+msgstr "Ваша е-пошта"
+
+#: inc/AllAccessibleSettings.php:33
+msgid "(Used to manage your Account on "
+msgstr "(Користи се за управљање налогом на "
+
+#: inc/AllAccessibleSettings.php:37
+msgid "Connect"
+msgstr "Повезан"
+
+#: inc/AllAccessibleSettings.php:40
+msgid "is connected to"
+msgstr "је повезан са"
+
+#: inc/AllAccessibleSettings.php:40
+msgid "with account ID"
+msgstr "са ИД-ом налога"
+
+#: inc/AllAccessibleSettings.php:55
+msgid "Choose Widget Color"
+msgstr "Одаберите боју виџета"
+
+#: inc/AllAccessibleSettings.php:61
+msgid "Choose Icon"
+msgstr "Одабери икону"
+
+#: inc/AllAccessibleSettings.php:83 inc/AllAccessibleSettings.php:84
+msgid "Choose Widget Size"
+msgstr "Одаберите величину виџета"
+
+#: inc/AllAccessibleSettings.php:85
+msgid "Small"
+msgstr "Malo"
+
+#: inc/AllAccessibleSettings.php:86
+msgid "Medium (Default)"
+msgstr "Средњи (подразумевани)"
+
+#: inc/AllAccessibleSettings.php:87
+msgid "Large"
+msgstr "Велика"
+
+#: inc/AllAccessibleSettings.php:91 inc/AllAccessibleSettings.php:112
+msgid "Choose Widget Position"
+msgstr "Одаберите позицију виџета"
+
+#: inc/AllAccessibleSettings.php:93
+msgid "Bottom Right"
+msgstr "Dole Desno"
+
+#: inc/AllAccessibleSettings.php:94 inc/AllAccessibleSettings.php:95
+msgid "Middle Right"
+msgstr "Средњи десни"
+
+#: inc/AllAccessibleSettings.php:96
+msgid "Bottom Center"
+msgstr "Доњи центар"
+
+#: inc/AllAccessibleSettings.php:97
+msgid "Bottom Left"
+msgstr "Dole Ljevo"
+
+#: inc/AllAccessibleSettings.php:98
+msgid "Middle Left"
+msgstr "Средња лева"
+
+#: inc/AllAccessibleSettings.php:99
+msgid "Top Left"
+msgstr "Gore Ljevo"
+
+#: inc/AllAccessibleSettings.php:105 inc/AllAccessibleSettings.php:106
+msgid "Choose Widget Shape"
+msgstr "Одабери облик виџета"
+
+#: inc/AllAccessibleSettings.php:107
+msgid "Circle"
+msgstr "Кrug"
+
+#: inc/AllAccessibleSettings.php:108
+msgid "Square"
+msgstr "Коцка"
+
+#: inc/AllAccessibleSettings.php:113 inc/AllAccessibleSettings.php:114
+msgid "Remove Branding"
+msgstr "Уклони брендирање"
+
+#: inc/AllAccessibleSettings.php:116
+msgid "Branding Visible"
+msgstr "Брендирање видљиво"
+
+#: inc/AllAccessibleSettings.php:117
+msgid "Branding Removed"
+msgstr "Брендирање је уклоњено"
+
+#: inc/AllAccessibleSettings.php:122
+msgid "Save Settings"
+msgstr "Сачувај подешавања"
+
+#: inc/AllAccessibleSettings.php:127
+msgid "You may need to reload this page if your widget options are not visible"
+msgstr ""
+"Можда ћете морати поново да учитате ову страницу ако опције виџета нису "
+"видљиве"
+
+#: inc/AllAccessibleSettings.php:133
+msgid "Version"
+msgstr "Верзија"
+
+#: inc/AllAccessibleSettings.php:134
+msgid "Need Help"
+msgstr "Потребна помоћ"
+
+#: inc/AllAccessibleSettings.php:134
+msgid "Contact Us"
+msgstr "Контактирај нас"
+
+#. Plugin Name of the plugin/theme
+msgid "AllAccessible"
+msgstr "АллАццессибле"
+
+#. Plugin URI of the plugin/theme
+msgid "https://www.allaccessible.org/platform/wordpress/"
+msgstr "https://www.allaccessible.org/platform/wordpress/"
+
+#. Description of the plugin/theme
+msgid "AllAccessible Accessibility Plugin"
+msgstr "Додатна компонента за приступачност која се може приступити"
+
+#. Author of the plugin/theme
+msgid "AllAccessible Team"
+msgstr "АллАццессибле Теам"
+
+#. Author URI of the plugin/theme
+msgid "https://www.allaccessible.org/"
+msgstr "https://www.allaccessible.org/"

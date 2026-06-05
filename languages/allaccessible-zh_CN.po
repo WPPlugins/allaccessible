@@ -1,0 +1,222 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: AllAccessible\n"
+"POT-Creation-Date: 2023-02-28 21:34-0500\n"
+"PO-Revision-Date: 2023-03-01 06:25-0500\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: zh\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"X-Generator: Poedit 3.2.2\n"
+"X-Poedit-Basepath: ..\n"
+"X-Poedit-Flags-xgettext: --add-comments=translators:\n"
+"X-Poedit-WPHeader: allaccessible.php\n"
+"X-Poedit-SourceCharset: UTF-8\n"
+"X-Poedit-KeywordsList: __;_e;_n:1,2;_x:1,2c;_ex:1,2c;_nx:4c,1,2;esc_attr__;"
+"esc_attr_e;esc_attr_x:1,2c;esc_html__;esc_html_e;esc_html_x:1,2c;_n_noop:1,2;"
+"_nx_noop:3c,1,2;__ngettext_noop:1,2\n"
+"X-Poedit-SearchPath-0: .\n"
+"X-Poedit-SearchPathExcluded-0: *.min.js\n"
+
+#: allaccessible.php:52 inc/AllAccessibleSettings.php:15
+msgid "Accessibility"
+msgstr "辅助功能"
+
+#: allaccessible.php:167
+msgid "Are you enjoying the AllAccessible Accessibility Plugin for WordPress?"
+msgstr "您是否喜欢WordPress的AllAccessible Accessibility Plugin？"
+
+#: allaccessible.php:176
+msgid "Yes"
+msgstr "是"
+
+#: allaccessible.php:177
+#, fuzzy
+msgid "No"
+msgstr "否"
+
+#: allaccessible.php:180 allaccessible.php:204 allaccessible.php:206
+msgid "Dismiss this notice"
+msgstr "关闭此通知"
+
+#: allaccessible.php:204
+msgid "Would you like to provide more feedback about our plugin?"
+msgstr "您想提供有关我们插件的更多反馈吗？"
+
+#: allaccessible.php:204
+msgid "Yes, I would like to provide feedback"
+msgstr "是的，我想提供反馈"
+
+#: allaccessible.php:206
+msgid ""
+"Glad to hear you are enjoying it. Would you consider leaving a positive "
+"review?"
+msgstr "很高兴听到你正在享受它。你会考虑留下正面的评价吗？"
+
+#: allaccessible.php:206
+msgid ""
+"It really helps to support the plugin and help others to discover it too!"
+msgstr "支持插件并帮助其他人发现它真的很有帮助！"
+
+#: allaccessible.php:206
+msgid "Yes, I will write a positive review."
+msgstr "是的，我会写一个积极的评论。"
+
+#: inc/AllAccessibleSettings.php:15 inc/AllAccessibleSettings.php:21
+msgid "Plugin Configuration"
+msgstr "插件配置"
+
+#: inc/AllAccessibleSettings.php:16
+msgid "Let's make this WordPress Site Accessible"
+msgstr "让我们让这个WordPress网站可访问"
+
+#: inc/AllAccessibleSettings.php:22
+msgid "Let's make this WordPress Site AllAccessible"
+msgstr "让我们让这个WordPress网站全部可访问"
+
+#: inc/AllAccessibleSettings.php:29
+msgid ""
+"Connect your account with your email in the form below. If you do not have "
+"an existing account, we will create a free 7 day trial for"
+msgstr ""
+"在下面的表格中将您的帐户与您的电子邮件相关联。如果您没有现有帐户，我们将为"
+
+#: inc/AllAccessibleSettings.php:33
+msgid "Your Email"
+msgstr "你的邮箱"
+
+#: inc/AllAccessibleSettings.php:33
+msgid "(Used to manage your Account on "
+msgstr "（用于管理您的帐户"
+
+#: inc/AllAccessibleSettings.php:37
+msgid "Connect"
+msgstr "连接"
+
+#: inc/AllAccessibleSettings.php:40
+msgid "is connected to"
+msgstr "已连接到"
+
+#: inc/AllAccessibleSettings.php:40
+msgid "with account ID"
+msgstr "使用帐户 ID"
+
+#: inc/AllAccessibleSettings.php:55
+msgid "Choose Widget Color"
+msgstr "选择小部件颜色"
+
+#: inc/AllAccessibleSettings.php:61
+msgid "Choose Icon"
+msgstr "选择图标"
+
+#: inc/AllAccessibleSettings.php:83 inc/AllAccessibleSettings.php:84
+msgid "Choose Widget Size"
+msgstr "选择小部件大小"
+
+#: inc/AllAccessibleSettings.php:85
+msgid "Small"
+msgstr "小"
+
+#: inc/AllAccessibleSettings.php:86
+msgid "Medium (Default)"
+msgstr "中（默认）"
+
+#: inc/AllAccessibleSettings.php:87
+#, fuzzy
+msgid "Large"
+msgstr "大"
+
+#: inc/AllAccessibleSettings.php:91 inc/AllAccessibleSettings.php:112
+msgid "Choose Widget Position"
+msgstr "选择小部件位置"
+
+#: inc/AllAccessibleSettings.php:93
+msgid "Bottom Right"
+msgstr "右下"
+
+#: inc/AllAccessibleSettings.php:94 inc/AllAccessibleSettings.php:95
+msgid "Middle Right"
+msgstr "右中"
+
+#: inc/AllAccessibleSettings.php:96
+msgid "Bottom Center"
+msgstr "底部中心"
+
+#: inc/AllAccessibleSettings.php:97
+msgid "Bottom Left"
+msgstr "左下"
+
+#: inc/AllAccessibleSettings.php:98
+msgid "Middle Left"
+msgstr "左中"
+
+#: inc/AllAccessibleSettings.php:99
+msgid "Top Left"
+msgstr "左上"
+
+#: inc/AllAccessibleSettings.php:105 inc/AllAccessibleSettings.php:106
+msgid "Choose Widget Shape"
+msgstr "选择小部件形状"
+
+#: inc/AllAccessibleSettings.php:107
+msgid "Circle"
+msgstr "圆形"
+
+#: inc/AllAccessibleSettings.php:108
+msgid "Square"
+msgstr "方形"
+
+#: inc/AllAccessibleSettings.php:113 inc/AllAccessibleSettings.php:114
+msgid "Remove Branding"
+msgstr "删除品牌"
+
+#: inc/AllAccessibleSettings.php:116
+msgid "Branding Visible"
+msgstr "品牌可见"
+
+#: inc/AllAccessibleSettings.php:117
+msgid "Branding Removed"
+msgstr "品牌已删除"
+
+#: inc/AllAccessibleSettings.php:122
+msgid "Save Settings"
+msgstr "保存设置"
+
+#: inc/AllAccessibleSettings.php:127
+msgid "You may need to reload this page if your widget options are not visible"
+msgstr "如果您的小部件选项不可见，您可能需要重新加载此页面"
+
+#: inc/AllAccessibleSettings.php:133
+msgid "Version"
+msgstr "版本"
+
+#: inc/AllAccessibleSettings.php:134
+msgid "Need Help"
+msgstr "需要帮助"
+
+#: inc/AllAccessibleSettings.php:134
+msgid "Contact Us"
+msgstr "联系我们"
+
+#. Plugin Name of the plugin/theme
+msgid "AllAccessible"
+msgstr "AllAccessible"
+
+#. Plugin URI of the plugin/theme
+msgid "https://www.allaccessible.org/platform/wordpress/"
+msgstr "https://www.allaccessible.org/platform/wordpress/"
+
+#. Description of the plugin/theme
+msgid "AllAccessible Accessibility Plugin"
+msgstr "所有可访问的辅助功能插件"
+
+#. Author of the plugin/theme
+msgid "AllAccessible Team"
+msgstr "全通团队"
+
+#. Author URI of the plugin/theme
+msgid "https://www.allaccessible.org/"
+msgstr "https://www.allaccessible.org/"
