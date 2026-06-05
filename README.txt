@@ -6,7 +6,7 @@ Tags: accessibility, wcag, ada, section 508, accessible, wp accessibility
 Requires at least: 5.0
 Requires PHP: 6
 Tested up to: 6.2
-Stable tag: 1.3.1
+Stable tag: 1.3.2
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -150,6 +150,9 @@ Our goal is to simplify content management between both platforms. Please share 
 6. Verify the plugin is working on the homepage of the website. 
 
 == Changelog ==
+
+= 1.3.2 =
+* Updated Plugin Status on Settings Page
 
 = 1.3.1 =
 * Improved Efficiency.

@@ -13,7 +13,6 @@ if(get_option('aacb_accountID')) {
                 <div class="aacb-col-4"><a href="https://www.allaccessible.org/" target="_blank"><img src="<?php echo AACB_IMG;?>logo.svg" height="41px" alt="AllAccessible Logo"></a></div>
                 <div class="aacb-col-8">
                     <div class="aacb-card-header-actions">
-                        <div class="aacb-info-widget-content"><span class="aacb-info-widget-title"><?php _e( 'Widget Status', 'allaccessible' ); ?></span><span class="aacb-info-widget-text" style="color: rgb(0, 170, 98);"> <?php _e( 'Active', 'allaccessible' ); ?> </span></div>
                         <div class="aacb-card-row-actions"><a class="aacb-button aacb-button-outline aacb-button-medium" href="<?php get_bloginfo('url'); ?>/?aacb_preview=true" target="_blank"><?php _e( 'Preview Widget', 'allaccessible' ); ?></a></div>
                     </div>
                 </div>
