@@ -12,7 +12,11 @@ jQuery(document).ready(function ($) {
         var obj = {};
         var formData = new FormData($('#AACB_optionsForm')[0]);
         for (var key of formData.keys()) {
-            obj[key] = formData.get(key);
+            if (key === 'isWhiteLabel') {
+                obj[key] = (formData.get(key) === 'true');
+            } else {
+                obj[key] = formData.get(key);
+            }
         }
         var xhr = new XMLHttpRequest();
         xhr.open("POST", 'https://app.allaccessible.org/api/save-site-options/'+id);
