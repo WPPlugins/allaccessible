@@ -6,36 +6,36 @@ Tags: accessibility, wcag, ada, section 508, accessible, wp accessibility
 Requires at least: 5.0
 Requires PHP: 6
 Tested up to: 6.2
-Stable tag: 1.2.10
+Stable tag: 1.3.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
-A complete Accessibility platform is designed to make your website more accessible on a path to WCAG/ADA Compliance.
+Unlock true digital accessibility with AllAccessible - a comprehensive plugin driving your website towards WCAG/ADA compliance.
 
 == Description ==
 
-AllAccessible is an advanced WordPress plugin designed to improve your website's accessibility for all users. The free version is easy to install and comes with a customizable accessibility widget that offers content, orientation, and design controls for each visitor. We regularly update the plugin to ensure compatibility with the latest WordPress versions and to introduce new features as they become available.
+AllAccessible is a powerful WordPress accessibility plugin engineered to augment your website's accessibility for all users. The free version is a breeze to install and offers a fully customizable accessibility widget, enabling content, orientation, and design control to all visitors. We ensure the plugin's compatibility with the latest WordPress versions and regularly introduce new features to stay abreast of evolving accessibility standards.
 
-Enhance your website's accessibility with AllAccessible's wide range of features:
+Boost your website's accessibility with AllAccessible's extensive features:
 
 == ♿ Accessibility Widget ♿ ==
-Empower your visitors to customize their experience on your website, regardless of their abilities. The Accessibility Widget includes:
+Empower all visitors to personalize their browsing experience on your website, with our dynamic Accessibility Widget that includes:
 
 Content Control Features
 Design Control Features
 Orientation Control Features
 
-== Unlock more with AllAccessible Premium ==
+== AllAccessible Premium: Unlock a New Dimension in Accessibility ==
 
-The AllAccessible Premium subscription provides a suite of features to make your website more user-friendly for people with disabilities, including those who are visually impaired, deaf or hard of hearing, or have mobility impairments. AllAccessible follows WCAG, Section 508, ADA, and ACT compliance rules and best practices. With AllAccessible Premium, you can improve your website's accessibility while minimizing your legal risk, enhancing your brand, extending your organization's reach, and driving innovation.
+The AllAccessible Premium subscription unleashes a plethora of additional features to optimize your website for individuals with disabilities, such as visual impairment, hearing loss, or mobility difficulties. AllAccessible strictly adheres to WCAG, Section 508, ADA, and ACT compliance rules and best practices. With AllAccessible Premium, you amplify your website's accessibility, reduce legal risk, enhance your brand image, extend your outreach, and foster innovation.
 
-A user-friendly interface that allows you to quickly configure the plugin to meet your needs.
+Benefit from a user-friendly interface that allows swift plugin configuration to meet your unique needs.
 
 [youtube https://www.youtube.com/watch?v=Y7RxL_iM1Tc]
 
-Try AllAccessible Premium with a free 7-day trial, no credit card required. Our service is $10/mo. Non-Profit organizations can apply for a free license here: https://www.allaccessible.org/get-allaccessible-for-free/
+Experience AllAccessible Premium with a risk-free 7-day trial, no credit card required. Our service is available at just $10/mo. Non-Profit organizations are eligible to apply for a free license here: https://www.allaccessible.org/get-allaccessible-for-free/
 
-AllAccessible Premium includes:
+Unveil enhanced capabilities with AllAccessible Premium:
 
 == ♿ Enhanced Accessibility Widget ♿ ==
 
@@ -46,10 +46,10 @@ AllAccessible Premium includes:
 *   Page Link Tree
 *   Accessibility Accommodation Requests
 
-== 🤖 Ai Remediation Capabilities 🤖 ==
-AllAccessible Premium uses Ai technology to constantly scan your website and identify deficiencies and applies non-invasive adjustments to the client’s experience dynamically and in real-time.
+== 🤖 AI-Powered Accessibility Remediation 🤖 ==
+AllAccessible Premium employs advanced AI technology to continuously scan your website for accessibility gaps, dynamically applying non-invasive adjustments in real-time.
 
-Our advanced Ai technology does a lot of the heavy lifting so you don't have to, including:
+Our AI does the heavy lifting for you, including:
 
 *	Automatically adding missing image alt text descriptions
 *	Validating Page Structure and Role definitions
@@ -100,7 +100,23 @@ Partners receive additional benefits including:
 [youtube https://www.youtube.com/watch?v=0pZCViAKzoE]
 
 
+== Frequently Asked Questions ==
 
+= Is AllAccessible Free? =
+
+AllAccessible for WordPress included a basic widget that is free. The widget include contrast, color, sizing, and other minor adjustments. We do offer a more comprehensive premium solution that can be activated from within the plugin settings.
+
+= Do I need to change any code on my site? =
+
+No! This plugin will connect the accessibility widget to your WordPress wesbite with no coding required.
+
+= Can I damage my site with this plugin? =
+
+No! This plugin will allow your visitors to adjust their viewing experience on their end only. This plugin will not adjust any of your code or make any changes to your database.
+
+= How does this work on WordPress Multisite? =
+
+We allow for unlimited subdomains, so one license can be applied to all of your Multisite websites.
 
 == Screenshots ==
 
@@ -134,6 +150,12 @@ Our goal is to simplify content management between both platforms. Please share 
 6. Verify the plugin is working on the homepage of the website. 
 
 == Changelog ==
+
+= 1.3.1 =
+* Improved Efficiency.
+
+= 1.3 =
+* Updated Plugin Settings page to include additional information about the plugin, plugin preview button, and links to support.
 
 = 1.2.10 =
 * Release of free version widget

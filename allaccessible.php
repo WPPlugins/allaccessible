@@ -2,8 +2,8 @@
 /**
 Plugin Name: AllAccessible
 Plugin URI: https://www.allaccessible.org/platform/wordpress/
-Description: AllAccessible Accessibility Plugin
-Version: 1.2.10
+Description: Unlock true digital accessibility with AllAccessible - a comprehensive WordPress plugin driving your website towards WCAG/ADA compliance. Empower your users with a fully customizable accessibility widget, and enhance their experience with our premium AI-powered features.
+Version: 1.3.1
 Author: AllAccessible Team
 Author URI: https://www.allaccessible.org/
 Text Domain: allaccessible
@@ -29,7 +29,7 @@ Domain Path: /languages
 
 /**
  * @package     AllAccessible
- * @version     1.2.10
+ * @version     1.3.1
  * @since       1.0
  * @author      AllAccessible Team
  * @copyright   Copyright (c) 2022 AllAccessible
@@ -40,71 +40,30 @@ Domain Path: /languages
 if(!defined('ABSPATH')) {
     die('You are not allowed to call this page directly.');
 }
+// =============================================
+// Define Global Constants
+// =============================================
+aacb_define_constants();
+function aacb_define_constants() {
+//    $aacb_siteOptions = aacb_siteOptions();
+    define('AACB_NAME', isset($aacb_siteOptions->isWhitelabel) && $aacb_siteOptions->isWhitelabel ? _e( "Accessibility", 'allaccessible' ) : 'AllAccessible');
+    define('AACB_VERSION','1.3.1');
+    define('AACB_WP_MIN_VERSION','5.0');
+    define('AACB_TEXT','allaccessible');
+    define('AACB_DIR', dirname( plugin_basename( __FILE__ ) ) );
+    define('AACB_URL', plugin_dir_url( __FILE__ ) );
+    define('AACB_PATH', plugin_dir_path( __FILE__ ) );
+    define('AACB_JS', AACB_URL . trailingslashit('assets') );
+    define('AACB_CSS', AACB_URL . trailingslashit('assets') );
+    define('AACB_IMG', AACB_URL . trailingslashit('assets') );
+    define('AACB_INC', AACB_PATH . trailingslashit('inc') );
+    define('AACB_SUPPORT','https://support.allaccessible.org/');
+}
+//add_action('init', 'aacb_define_constants');
 function aacb_load_textdomain() {
     load_plugin_textdomain( 'allaccessible', false, basename( dirname( __FILE__ ) ) . '/languages/' );
 }
 add_action( 'init', 'aacb_load_textdomain' );
-// =============================================
-// Define Global Constants
-// =============================================
-if ( !defined('AACB_NAME') ) {
-    if (isset($GLOBALS['aacb_siteOptions']->isWhitelabel) && $GLOBALS['aacb_siteOptions']->isWhitelabel) {
-        define('AACB_NAME', _e( "Accessibility", 'allaccessible' ));
-    } else {
-        define('AACB_NAME', 'AllAccessible');
-    }
-}
-//Set Current Plugin Version
-if ( !defined('AACB_VERSION') ) {
-    define('AACB_VERSION','1.2.10');
-}
-//Set Minimum WordPress version for compatibility
-if( !defined('AACB_WP_MIN_VERSION') ){
-    define('AACB_WP_MIN_VERSION','5.0');
-}
-
-if ( !defined('AACB_TEXT') ) {
-    define('AACB_TEXT','allaccessible');
-}
-
-if ( !defined('AACB_DIR') ) {
-    define('AACB_DIR', dirname( plugin_basename( __FILE__ ) ) );
-}
-
-// Set constant URI to the plugin URL.
-if ( !defined('AACB_URL') ) {
-    define('AACB_URL', plugin_dir_url( __FILE__ ) );
-}
-
-// Set constant path to the plugin directory.
-if ( !defined('AACB_PATH') ) {
-    define('AACB_PATH', plugin_dir_path( __FILE__ ) );
-}
-
-// Set the constant path to the plugin's javascript directory.
-if( !defined('AACB_JS') ) {
-    define('AACB_JS', AACB_URL . trailingslashit('assets') );
-}
-
-// Set the constant path to the plugin's CSS directory.
-if( !defined('AACB_CSS') ) {
-    define('AACB_CSS', AACB_URL . trailingslashit('assets') );
-}
-
-// Set the constant path to the plugin's images directory.
-if( !defined('AACB_IMG') ) {
-    define('AACB_IMG', AACB_URL . trailingslashit('assets') );
-}
-
-// Set the constant path to the plugin's includes directory.
-if( !defined('AACB_INC') ) {
-    define('AACB_INC', AACB_PATH . trailingslashit('inc') );
-}
-
-// Set the constant path to the plugin's includes directory.
-if( !defined('AACB_SUPPORT') ) {
-    define('AACB_SUPPORT','https://support.allaccessible.org/');
-}
 
 /**
  *  Load AllAccessible options
@@ -130,7 +89,8 @@ function AllAccessible_getSiteOptions() {
  *  Load AllAccessible Settings Page
  */
 function AllAccessible_settings() {
-
+    // Removes all admin notices for this page
+    remove_all_actions( 'admin_notices' );
     //TODO - improve
     $GLOBALS['aacb_accountID'] = get_option('aacb_accountID');
 
@@ -168,9 +128,24 @@ function AllAccessible_loadWidget() {
     if (!is_admin() && empty($_GET['et_fb'])) {
         $account_id = get_option('aacb_accountID') ? esc_attr(get_option('aacb_accountID')) : 'wp_vFtGhKjLm';
         $script_src = "https://app.allaccessible.org/api/{$account_id}.js";
+        $aacbPreview = false;
+        if(isset($_GET['aacb_preview']) && $_GET['aacb_preview']){
+            $aacbPreview = true;
+        }
         ?>
         <script data-accessible-account-id="<?php echo $account_id; ?>" id="allAccessibleWidget" src="<?php echo $script_src; ?>" defer></script>
-        <?php
+        <?php if($aacbPreview) { ?>
+            <script>
+                function previewAllAccessible() {
+                    window.addEventListener('load', (event) => {
+                        var aacbButton = document.getElementById('accessibility-trigger-button');
+                        if (aacbButton) {
+                            aacbButton.click();
+                        }
+                    });
+                }
+            </script>
+        <?php }
     }
 }
 
@@ -188,31 +163,21 @@ register_deactivation_hook( __FILE__ ,'AllAccessible_Deactivation');
  * Add admin scripts
  */
 function AllAccessible_LoadScript($hook){
-
-    if ('toplevel_page_allaccessible'!= $hook ) {
-        wp_enqueue_style('allaccessible-style', AACB_CSS .'allaccessible-style.css',array(),AACB_VERSION);
-        wp_register_script('allaccessible-custom', AACB_JS .'allaccessible-custom.js',array(),AACB_VERSION);
-        $ajax_data = array(
-            'ajax_url' => admin_url('admin-ajax.php')
-        );
-        wp_localize_script('allaccessible-custom', 'ajax_object', $ajax_data);
-
-        wp_enqueue_script('allaccessible-custom');
-        return;
-    } else {
-        wp_enqueue_style('allaccessible-spectrum-style', 'https://app.allaccessible.org/assets/plugins/custom/spectrum-2.0.8/dist/spectrum.min.css',array(),AACB_VERSION);
-        wp_enqueue_script('allaccessible-spectrum', 'https://app.allaccessible.org/assets/plugins/custom/spectrum-2.0.8/dist/spectrum.js',array(),AACB_VERSION);
-        wp_enqueue_style('allaccessible-select2', 'https://cdn.jsdelivr.net/npm/select2@4.1.0-rc.0/dist/css/select2.min.css',array(),AACB_VERSION);
-        wp_enqueue_script('allaccessible-select2-script', 'https://cdn.jsdelivr.net/npm/select2@4.1.0-rc.0/dist/js/select2.min.js',array(),AACB_VERSION);
-        wp_enqueue_style('allaccessible-admin-style', AACB_CSS .'allaccessible-style.css',array(),AACB_VERSION);
-        wp_register_script('allaccessible-custom', AACB_JS .'allaccessible-custom.js',array(),AACB_VERSION);
-        $ajax_data = array(
-            'ajax_url' => admin_url('admin-ajax.php')
-        );
-        wp_localize_script('allaccessible-custom', 'ajax_object', $ajax_data);
-
-        wp_enqueue_script('allaccessible-custom');
+    // Check if we're on the AllAccessible page
+    if ('toplevel_page_allaccessible'== $hook ) {
+        wp_enqueue_style('allaccessible-spectrum-style', AACB_CSS .'spectrum.min.css',array(),AACB_VERSION);
+        wp_enqueue_script('allaccessible-spectrum', AACB_CSS .'spectrum.js',array(),AACB_VERSION);
+        wp_enqueue_style('allaccessible-select2', AACB_CSS .'select2.min.css',array(),AACB_VERSION);
+        wp_enqueue_script('allaccessible-select2-script', AACB_CSS .'select2.min.js',array(),AACB_VERSION);
     }
+
+    wp_enqueue_style('allaccessible-admin-style', AACB_CSS .'allaccessible-style.css',array(),AACB_VERSION);
+    wp_register_script('allaccessible-custom', AACB_JS .'allaccessible-custom.js',array(),AACB_VERSION);
+    $ajax_data = array(
+        'ajax_url' => admin_url('admin-ajax.php')
+    );
+    wp_localize_script('allaccessible-custom', 'ajax_object', $ajax_data);
+    wp_enqueue_script('allaccessible-custom');
 }
 add_action('admin_enqueue_scripts','AllAccessible_LoadScript');
 
@@ -298,9 +263,10 @@ function AllAccessible_Deactivation() {
     delete_option( 'aacb_installed' );
     delete_option( 'aacb_siteID' );
     delete_option( 'aacb_accountID');
+    delete_option('aacb_hide_premium_notice');
 }
 /**
- * Deacivation Survey for Dev purposes.
+ * Deactivation Survey for Dev purposes.
  */
 include ( AACB_INC ."/AllAccessibleDeactivationForm.php" );
 add_filter('allaccessible_deactivate_feedback_form_plugins', function($plugins) {
@@ -329,3 +295,48 @@ function AllAccessible_log_debug( $message ) {
         }
     }
 }
+
+/**
+ * Hide all the unrelated notices from plugin page.
+ *
+ * @since 1.3
+ * @return void
+ */
+function hide_admin_notices() {
+    // Bail if we're not on a AllAccessible screen.
+    if ( empty( $_REQUEST['page'] ) || ! preg_match( '/allaccessible/', esc_html( wp_unslash( $_REQUEST['page'] ) ) ) ) { // phpcs:ignore WordPress.Security.NonceVerification,WordPress.Security.ValidatedSanitizedInput.InputNotSanitized
+        return;
+    }
+    global $wp_filter;
+
+    $notices_type = array(
+        'user_admin_notices',
+        'admin_notices',
+        'all_admin_notices',
+    );
+
+    foreach ( $notices_type as $type ) {
+        if ( empty( $wp_filter[ $type ]->callbacks ) || ! is_array( $wp_filter[ $type ]->callbacks ) ) {
+            continue;
+        }
+
+        foreach ( $wp_filter[ $type ]->callbacks as $priority => $hooks ) {
+            foreach ( $hooks as $name => $arr ) {
+                if ( is_object( $arr['function'] ) && $arr['function'] instanceof \Closure ) {
+                    unset( $wp_filter[ $type ]->callbacks[ $priority ][ $name ] );
+                    continue;
+                }
+                $class = ! empty( $arr['function'][0] ) && is_object( $arr['function'][0] ) ? strtolower( get_class( $arr['function'][0] ) ) : '';
+
+                if ( ! empty( $class ) && preg_match( '/^(?:aacb)/', $class ) ) {
+                    continue;
+                }
+                if ( ! empty( $name ) && ! preg_match( '/^(?:aacb)/', $name ) ) {
+                    unset( $wp_filter[ $type ]->callbacks[ $priority ][ $name ] );
+                }
+            }
+        }
+    }
+}
+// Hide the unrelated admin notices.
+add_action( 'admin_print_scripts', 'hide_admin_notices');

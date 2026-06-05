@@ -1,8 +1,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: AllAccessible\n"
-"POT-Creation-Date: 2023-04-22 08:05-0400\n"
-"PO-Revision-Date: 2023-04-22 08:05-0400\n"
+"POT-Creation-Date: 2023-05-11 15:26-0400\n"
+"PO-Revision-Date: 2023-05-11 15:26-0400\n"
 "Last-Translator: \n"
 "Language-Team: \n"
 "Language: sr\n"
@@ -22,9 +22,19 @@ msgstr ""
 "X-Poedit-SearchPath-0: .\n"
 "X-Poedit-SearchPathExcluded-0: *.min.js\n"
 
-#: allaccessible.php:52 inc/AllAccessibleSettings.php:15
+#: allaccessible.php:52
 msgid "Accessibility"
 msgstr "Приступачности"
+
+#: allaccessible.php:291
+msgid "Activate AllAccessible Premium to Unlock Ai Accessibility Features."
+msgstr ""
+"Активирајте АллАццессибле Премиум да бисте откључали Аи функције "
+"приступачности."
+
+#: allaccessible.php:291
+msgid "Click Here"
+msgstr "Кликни овде"
 
 #: inc/AllAccessibleDeactivationForm.php:29
 msgid "AllAccessible Deactivation"
@@ -112,24 +122,80 @@ msgstr "Остало"
 msgid "Can you describe the issue?"
 msgstr "Можете ли описати проблем?"
 
-#: inc/AllAccessibleSettings.php:15
-msgid "Plugin Configuration"
-msgstr "Конфигурација додатне компоненте"
+#: inc/AllAccessibleSettings.php:16 inc/AllAccessibleSettings.php:42
+msgid "Preview Widget"
+msgstr "Преглед виџета"
 
-#: inc/AllAccessibleSettings.php:16
-msgid "Let's make this WordPress Site Accessible"
-msgstr "Учинимо овај WордПресс сајт приступачним"
+#: inc/AllAccessibleSettings.php:40
+msgid "Widget Status"
+msgstr "Статус виџета"
 
-#: inc/AllAccessibleSettings.php:21
-msgid "Free Version"
-msgstr "Фрее Версион"
+#: inc/AllAccessibleSettings.php:40
+msgid "Active"
+msgstr "Aktivno"
 
-#: inc/AllAccessibleSettings.php:22
+#: inc/AllAccessibleSettings.php:41
 #, php-format
-msgid "Let's make this WordPress Site %s"
-msgstr "Хајде да направимо овај ВордПресс сајт %s"
+msgid "AllAccessible's %s widget is visible on the front end of your site."
+msgstr "АллАццессибле-ов %s виџет је видљив на предњој страни вашег сајта."
 
-#: inc/AllAccessibleSettings.php:29
+#: inc/AllAccessibleSettings.php:59
+msgid "Website Accessibility"
+msgstr "Приступачности"
+
+#: inc/AllAccessibleSettings.php:59
+msgid "Audits & Remediation"
+msgstr "Ревизије и санација"
+
+#: inc/AllAccessibleSettings.php:61
+msgid ""
+"View the results of your website scans, accessibility Remediation and more "
+"with AllAccessibile Premium."
+msgstr ""
+"Погледајте резултате скенирања ваше веб странице, поправку приступачности и "
+"још много тога уз АллАццессибиле Премиум."
+
+#: inc/AllAccessibleSettings.php:62
+msgid "Upgrade Now"
+msgstr "Надоградите сада"
+
+#: inc/AllAccessibleSettings.php:64
+msgid ""
+"View the results of your website scans in your AllAccessibile Account "
+"Dashboard."
+msgstr ""
+"Погледајте резултате скенирања ваше веб странице на контролној табли "
+"АллАццессибиле налога."
+
+#: inc/AllAccessibleSettings.php:65
+msgid "Accessibility Dashboard"
+msgstr "Приступачности"
+
+#: inc/AllAccessibleSettings.php:83
+msgid "Need"
+msgstr "Потребна помоћ"
+
+#: inc/AllAccessibleSettings.php:83
+msgid "Help & Support?"
+msgstr "Помоћ и подршка?"
+
+#: inc/AllAccessibleSettings.php:84
+msgid ""
+"Check our knowledge base for assistance with installation, customization, "
+"and more."
+msgstr ""
+"Проверите нашу базу знања за помоћ при инсталацији, прилагођавању и још "
+"много тога."
+
+#: inc/AllAccessibleSettings.php:85
+msgid "Get Support"
+msgstr "Добити подршку"
+
+#: inc/AllAccessibleSettings.php:109
+msgid "Unlock the Power of AllAccessible Premium"
+msgstr "Откључајте моћ АллАццессибле Премиум"
+
+#: inc/AllAccessibleSettings.php:110
 msgid ""
 "Unlock all the benefits of our Ai accessibility automation with a free trial "
 "by connecting your AllAccessible account to your email below. Already using "
@@ -144,141 +210,147 @@ msgstr ""
 "периода, надоградите на премиум верзију за само 10 УСД месечно и уживајте у "
 "приступачнијем дигиталном искуству."
 
-#: inc/AllAccessibleSettings.php:31
-msgid "Below are some additional features unlocked with AllAccessible Premium."
+#: inc/AllAccessibleSettings.php:113
+msgid ""
+"Below are some additional features unlocked with AllAccessible Premium. All "
+"for Only $10/mo."
 msgstr "Испод су неке додатне функције откључане уз АллАццессибле Премиум."
 
-#: inc/AllAccessibleSettings.php:34
+#: inc/AllAccessibleSettings.php:114
 msgid "User Control Panel"
 msgstr "Корисничка контролна табла"
 
-#: inc/AllAccessibleSettings.php:35
+#: inc/AllAccessibleSettings.php:115
 msgid "Accessibility Statement"
 msgstr "Изјава о приступачности"
 
-#: inc/AllAccessibleSettings.php:36
+#: inc/AllAccessibleSettings.php:116
 msgid "Widget Customization (Color, Shape, Placement, etc.)"
 msgstr "Прилагођавање виџета (боја, облик, положај, итд.)"
 
-#: inc/AllAccessibleSettings.php:37
+#: inc/AllAccessibleSettings.php:117
 msgid "Ai Accessibility Fixes"
 msgstr "Исправке приступачности Аи"
 
-#: inc/AllAccessibleSettings.php:38
+#: inc/AllAccessibleSettings.php:118
 msgid "Image Alt Text Generation"
 msgstr "Генерисање алтернативног текста слике"
 
-#: inc/AllAccessibleSettings.php:39
+#: inc/AllAccessibleSettings.php:119
 msgid "Monthly Accessibility Audits"
 msgstr "Месечне ревизије приступачности"
 
-#: inc/AllAccessibleSettings.php:40
+#: inc/AllAccessibleSettings.php:120
 msgid "Accessibility Accommodation Requests"
 msgstr "Приступачност Захтеви за смештај"
 
-#: inc/AllAccessibleSettings.php:42
+#: inc/AllAccessibleSettings.php:127
 msgid "To learn more, visit: https://www.allaccessible.org"
 msgstr "Да бисте сазнали више, посетите: хттпс://ввв.аллаццессибле.орг"
 
-#: inc/AllAccessibleSettings.php:47
+#: inc/AllAccessibleSettings.php:131
 msgid "Your Email"
 msgstr "Ваша е-пошта"
 
-#: inc/AllAccessibleSettings.php:47
+#: inc/AllAccessibleSettings.php:131
 #, php-format
 msgid "(Used to manage your Account on %s)"
 msgstr "(Користи се за управљање вашим налогом на %s)"
 
-#: inc/AllAccessibleSettings.php:51
-msgid "Connect"
-msgstr "Повезан"
+#: inc/AllAccessibleSettings.php:135
+msgid "Upgrade to Premium"
+msgstr "Унапредите на Премиум"
 
-#: inc/AllAccessibleSettings.php:54
+#: inc/AllAccessibleSettings.php:138
+msgid "Plugin Configuration"
+msgstr "Конфигурација додатне компоненте"
+
+#: inc/AllAccessibleSettings.php:139
 #, php-format
 msgid "%1$s is connected to %2$s with account ID %3$s"
 msgstr "%1$s је повезан са %2$s са ИД-ом налога %3$s"
 
-#: inc/AllAccessibleSettings.php:75
+#: inc/AllAccessibleSettings.php:161
 msgid "Choose Widget Color"
 msgstr "Одаберите боју виџета"
 
-#: inc/AllAccessibleSettings.php:81
+#: inc/AllAccessibleSettings.php:167
 msgid "Choose Icon"
 msgstr "Одабери икону"
 
-#: inc/AllAccessibleSettings.php:103 inc/AllAccessibleSettings.php:104
+#: inc/AllAccessibleSettings.php:189 inc/AllAccessibleSettings.php:190
 msgid "Choose Widget Size"
 msgstr "Одаберите величину виџета"
 
-#: inc/AllAccessibleSettings.php:106
+#: inc/AllAccessibleSettings.php:192
 msgid "Small"
 msgstr "Malo"
 
-#: inc/AllAccessibleSettings.php:107
+#: inc/AllAccessibleSettings.php:193
 msgid "Medium (Default)"
 msgstr "Средњи (подразумевани)"
 
-#: inc/AllAccessibleSettings.php:108
+#: inc/AllAccessibleSettings.php:194
 msgid "Large"
 msgstr "Велика"
 
-#: inc/AllAccessibleSettings.php:116
+#: inc/AllAccessibleSettings.php:202
 msgid "Choose Widget Position"
 msgstr "Одаберите позицију виџета"
 
-#: inc/AllAccessibleSettings.php:118
+#: inc/AllAccessibleSettings.php:204
 msgid "Bottom Right"
 msgstr "Dole Desno"
 
-#: inc/AllAccessibleSettings.php:119 inc/AllAccessibleSettings.php:120
+#: inc/AllAccessibleSettings.php:205 inc/AllAccessibleSettings.php:206
 msgid "Middle Right"
 msgstr "Средњи десни"
 
-#: inc/AllAccessibleSettings.php:121
+#: inc/AllAccessibleSettings.php:207
 msgid "Bottom Center"
 msgstr "Доњи центар"
 
-#: inc/AllAccessibleSettings.php:122
+#: inc/AllAccessibleSettings.php:208
 msgid "Bottom Left"
 msgstr "Dole Ljevo"
 
-#: inc/AllAccessibleSettings.php:123
+#: inc/AllAccessibleSettings.php:209
 msgid "Middle Left"
 msgstr "Средња лева"
 
-#: inc/AllAccessibleSettings.php:124
+#: inc/AllAccessibleSettings.php:210
 msgid "Top Left"
 msgstr "Gore Ljevo"
 
-#: inc/AllAccessibleSettings.php:130 inc/AllAccessibleSettings.php:131
+#: inc/AllAccessibleSettings.php:216 inc/AllAccessibleSettings.php:217
 msgid "Choose Widget Shape"
 msgstr "Одабери облик виџета"
 
-#: inc/AllAccessibleSettings.php:134
+#: inc/AllAccessibleSettings.php:220
 msgid "Circle"
 msgstr "Кrug"
 
-#: inc/AllAccessibleSettings.php:135
+#: inc/AllAccessibleSettings.php:221
 msgid "Square"
 msgstr "Коцка"
 
-#: inc/AllAccessibleSettings.php:148
+#: inc/AllAccessibleSettings.php:234
 msgid "Hide AllAccessible Branding"
 msgstr "Сакриј све доступно брендирање"
 
-#: inc/AllAccessibleSettings.php:149
+#: inc/AllAccessibleSettings.php:235
 msgid "Remove Branding"
 msgstr "Уклони брендирање"
 
-#: inc/AllAccessibleSettings.php:151
+#: inc/AllAccessibleSettings.php:237
 msgid "Branding Visible"
 msgstr "Брендирање видљиво"
 
-#: inc/AllAccessibleSettings.php:152
+#: inc/AllAccessibleSettings.php:238
 msgid "Branding Removed"
 msgstr "Брендирање је уклоњено"
 
-#: inc/AllAccessibleSettings.php:155
+#: inc/AllAccessibleSettings.php:241
 msgid ""
 "Note: Hiding the branding will remove the \"Powered by AllAccessible\" text "
 "and logo from the widget."
@@ -286,25 +358,25 @@ msgstr ""
 "Напомена: Сакривање брендирања ће уклонити текст и логотип „Поверед би "
 "АллАццессибле“ из виџета."
 
-#: inc/AllAccessibleSettings.php:160
+#: inc/AllAccessibleSettings.php:246
 msgid "Save Settings"
 msgstr "Сачувај подешавања"
 
-#: inc/AllAccessibleSettings.php:165
+#: inc/AllAccessibleSettings.php:252
 msgid "You may need to reload this page if your widget options are not visible"
 msgstr ""
 "Можда ћете морати поново да учитате ову страницу ако опције виџета нису "
 "видљиве"
 
-#: inc/AllAccessibleSettings.php:171
+#: inc/AllAccessibleSettings.php:259
 msgid "Version"
 msgstr "Верзија"
 
-#: inc/AllAccessibleSettings.php:172
+#: inc/AllAccessibleSettings.php:260
 msgid "Need Help"
 msgstr "Потребна помоћ"
 
-#: inc/AllAccessibleSettings.php:172
+#: inc/AllAccessibleSettings.php:260
 msgid "Contact Us"
 msgstr "Контактирај нас"
 
@@ -317,8 +389,17 @@ msgid "https://www.allaccessible.org/platform/wordpress/"
 msgstr "https://www.allaccessible.org/platform/wordpress/"
 
 #. Description of the plugin/theme
-msgid "AllAccessible Accessibility Plugin"
-msgstr "Додатна компонента за приступачност која се може приступити"
+msgid ""
+"Unlock true digital accessibility with AllAccessible - a comprehensive "
+"WordPress plugin driving your website towards WCAG/ADA compliance. Empower "
+"your users with a fully customizable accessibility widget, and enhance their "
+"experience with our premium AI-powered features."
+msgstr ""
+"Откључајте праву дигиталну приступачност помоћу АллАццессибле – "
+"свеобухватног ВордПресс додатка који води вашу веб локацију ка ВЦАГ/АДА "
+"усаглашености. Оснажите своје кориснике помоћу потпуно прилагодљивог виџета "
+"за приступачност и побољшајте њихово искуство помоћу наших врхунских "
+"функција које покреће вештачка интелигенција."
 
 #. Author of the plugin/theme
 msgid "AllAccessible Team"
@@ -327,6 +408,22 @@ msgstr "АллАццессибле Теам"
 #. Author URI of the plugin/theme
 msgid "https://www.allaccessible.org/"
 msgstr "https://www.allaccessible.org/"
+
+#~ msgid "Let's make this WordPress Site Accessible"
+#~ msgstr "Учинимо овај WордПресс сајт приступачним"
+
+#~ msgid "Free Version"
+#~ msgstr "Фрее Версион"
+
+#, php-format
+#~ msgid "Let's make this WordPress Site %s"
+#~ msgstr "Хајде да направимо овај ВордПресс сајт %s"
+
+#~ msgid "Connect"
+#~ msgstr "Повезан"
+
+#~ msgid "AllAccessible Accessibility Plugin"
+#~ msgstr "Додатна компонента за приступачност која се може приступити"
 
 #, php-format
 #~ msgid ""

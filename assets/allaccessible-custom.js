@@ -133,13 +133,16 @@ jQuery(document).ready(function ($) {
         event.preventDefault();
     });
 
-    $('#aacb-premium-notice .notice-dismiss').on('click', function () {
+    $(document).on('click', '#aacb-premium-notice .notice-dismiss', function() {
+
+        //console.log('dismiss clicked');
+
         var data = {
             'action': 'aacb_dismiss_notice'
         };
 
         $.post(ajax_object.ajax_url, data, function (response) {
-            console.log('Notice dismissed: ' + response);
+            //console.log('Notice dismissed: ' + response);
         });
     });
 

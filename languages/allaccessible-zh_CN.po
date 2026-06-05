@@ -1,8 +1,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: AllAccessible\n"
-"POT-Creation-Date: 2023-04-22 07:59-0400\n"
-"PO-Revision-Date: 2023-04-22 08:00-0400\n"
+"POT-Creation-Date: 2023-05-11 15:21-0400\n"
+"PO-Revision-Date: 2023-05-11 15:22-0400\n"
 "Last-Translator: \n"
 "Language-Team: \n"
 "Language: zh\n"
@@ -21,9 +21,17 @@ msgstr ""
 "X-Poedit-SearchPath-0: .\n"
 "X-Poedit-SearchPathExcluded-0: *.min.js\n"
 
-#: allaccessible.php:52 inc/AllAccessibleSettings.php:15
+#: allaccessible.php:52
 msgid "Accessibility"
 msgstr "辅助功能"
+
+#: allaccessible.php:291
+msgid "Activate AllAccessible Premium to Unlock Ai Accessibility Features."
+msgstr "激活AllAccessible Premium以解锁Ai无障碍功能。"
+
+#: allaccessible.php:291
+msgid "Click Here"
+msgstr "点击这里"
 
 #: inc/AllAccessibleDeactivationForm.php:29
 msgid "AllAccessible Deactivation"
@@ -108,24 +116,74 @@ msgstr "其他"
 msgid "Can you describe the issue?"
 msgstr "你能描述一下这个问题吗？"
 
-#: inc/AllAccessibleSettings.php:15
-msgid "Plugin Configuration"
-msgstr "插件配置"
+#: inc/AllAccessibleSettings.php:16 inc/AllAccessibleSettings.php:42
+msgid "Preview Widget"
+msgstr "预览小工具"
 
-#: inc/AllAccessibleSettings.php:16
-msgid "Let's make this WordPress Site Accessible"
-msgstr "让我们让这个WordPress网站可访问"
+#: inc/AllAccessibleSettings.php:40
+msgid "Widget Status"
+msgstr "小工具状态"
 
-#: inc/AllAccessibleSettings.php:21
-msgid "Free Version"
-msgstr "免费版"
+#: inc/AllAccessibleSettings.php:40
+msgid "Active"
+msgstr "激活"
 
-#: inc/AllAccessibleSettings.php:22
+#: inc/AllAccessibleSettings.php:41
 #, php-format
-msgid "Let's make this WordPress Site %s"
-msgstr "让我们来做这个WordPress网站 %s"
+msgid "AllAccessible's %s widget is visible on the front end of your site."
+msgstr "AllAccessible的%s小部件在你网站的前端是可见的。"
 
-#: inc/AllAccessibleSettings.php:29
+#: inc/AllAccessibleSettings.php:59
+msgid "Website Accessibility"
+msgstr "辅助功能"
+
+#: inc/AllAccessibleSettings.php:59
+msgid "Audits & Remediation"
+msgstr "审计和补救"
+
+#: inc/AllAccessibleSettings.php:61
+msgid ""
+"View the results of your website scans, accessibility Remediation and more "
+"with AllAccessibile Premium."
+msgstr "通过AllAccessibile Premium查看你的网站扫描结果，可访问性补救和更多。"
+
+#: inc/AllAccessibleSettings.php:62
+msgid "Upgrade Now"
+msgstr "现在升级"
+
+#: inc/AllAccessibleSettings.php:64
+msgid ""
+"View the results of your website scans in your AllAccessibile Account "
+"Dashboard."
+msgstr "在您的AllAccessibile账户仪表板上查看您的网站扫描结果。"
+
+#: inc/AllAccessibleSettings.php:65
+msgid "Accessibility Dashboard"
+msgstr "辅助功能"
+
+#: inc/AllAccessibleSettings.php:83
+msgid "Need"
+msgstr "必须"
+
+#: inc/AllAccessibleSettings.php:83
+msgid "Help & Support?"
+msgstr "帮助与支持？"
+
+#: inc/AllAccessibleSettings.php:84
+msgid ""
+"Check our knowledge base for assistance with installation, customization, "
+"and more."
+msgstr "请查看我们的知识库，以获得安装、定制等方面的帮助。"
+
+#: inc/AllAccessibleSettings.php:85
+msgid "Get Support"
+msgstr "获取支持"
+
+#: inc/AllAccessibleSettings.php:109
+msgid "Unlock the Power of AllAccessible Premium"
+msgstr "释放AllAccessible Premium的力量"
+
+#: inc/AllAccessibleSettings.php:110
 msgid ""
 "Unlock all the benefits of our Ai accessibility automation with a free trial "
 "by connecting your AllAccessible account to your email below. Already using "
@@ -138,165 +196,171 @@ msgstr ""
 "试用。试用期结束后，升级到高级版本，每月只需10美元，即可享受更多的无障碍数字"
 "体验。"
 
-#: inc/AllAccessibleSettings.php:31
-msgid "Below are some additional features unlocked with AllAccessible Premium."
+#: inc/AllAccessibleSettings.php:113
+msgid ""
+"Below are some additional features unlocked with AllAccessible Premium. All "
+"for Only $10/mo."
 msgstr "以下是AllAccessible Premium解锁的一些额外功能。"
 
-#: inc/AllAccessibleSettings.php:34
+#: inc/AllAccessibleSettings.php:114
 msgid "User Control Panel"
 msgstr "用户控制面板"
 
-#: inc/AllAccessibleSettings.php:35
+#: inc/AllAccessibleSettings.php:115
 msgid "Accessibility Statement"
 msgstr "辅助功能声明"
 
-#: inc/AllAccessibleSettings.php:36
+#: inc/AllAccessibleSettings.php:116
 msgid "Widget Customization (Color, Shape, Placement, etc.)"
 msgstr "小工具定制（颜色、形状、位置等）。"
 
-#: inc/AllAccessibleSettings.php:37
+#: inc/AllAccessibleSettings.php:117
 msgid "Ai Accessibility Fixes"
 msgstr "无障碍修复的Ai"
 
-#: inc/AllAccessibleSettings.php:38
+#: inc/AllAccessibleSettings.php:118
 msgid "Image Alt Text Generation"
 msgstr "生成图片ALT文本"
 
-#: inc/AllAccessibleSettings.php:39
+#: inc/AllAccessibleSettings.php:119
 msgid "Monthly Accessibility Audits"
 msgstr "月度无障碍审计"
 
-#: inc/AllAccessibleSettings.php:40
+#: inc/AllAccessibleSettings.php:120
 msgid "Accessibility Accommodation Requests"
 msgstr "无障碍设施请求"
 
-#: inc/AllAccessibleSettings.php:42
+#: inc/AllAccessibleSettings.php:127
 msgid "To learn more, visit: https://www.allaccessible.org"
 msgstr "要了解更多，请访问：https://www.allaccessible.org"
 
-#: inc/AllAccessibleSettings.php:47
+#: inc/AllAccessibleSettings.php:131
 msgid "Your Email"
 msgstr "你的邮箱"
 
-#: inc/AllAccessibleSettings.php:47
+#: inc/AllAccessibleSettings.php:131
 #, php-format
 msgid "(Used to manage your Account on %s)"
 msgstr "(用于管理您在%s上的账户)"
 
-#: inc/AllAccessibleSettings.php:51
-msgid "Connect"
-msgstr "连接"
+#: inc/AllAccessibleSettings.php:135
+msgid "Upgrade to Premium"
+msgstr "升级到高级版"
 
-#: inc/AllAccessibleSettings.php:54
+#: inc/AllAccessibleSettings.php:138
+msgid "Plugin Configuration"
+msgstr "插件配置"
+
+#: inc/AllAccessibleSettings.php:139
 #, php-format
 msgid "%1$s is connected to %2$s with account ID %3$s"
 msgstr "%1$s被连接到%2$s，账户ID为%3$s"
 
-#: inc/AllAccessibleSettings.php:75
+#: inc/AllAccessibleSettings.php:161
 msgid "Choose Widget Color"
 msgstr "选择小部件颜色"
 
-#: inc/AllAccessibleSettings.php:81
+#: inc/AllAccessibleSettings.php:167
 msgid "Choose Icon"
 msgstr "选择图标"
 
-#: inc/AllAccessibleSettings.php:103 inc/AllAccessibleSettings.php:104
+#: inc/AllAccessibleSettings.php:189 inc/AllAccessibleSettings.php:190
 msgid "Choose Widget Size"
 msgstr "选择小部件大小"
 
-#: inc/AllAccessibleSettings.php:106
+#: inc/AllAccessibleSettings.php:192
 msgid "Small"
 msgstr "小"
 
-#: inc/AllAccessibleSettings.php:107
+#: inc/AllAccessibleSettings.php:193
 msgid "Medium (Default)"
 msgstr "中（默认）"
 
-#: inc/AllAccessibleSettings.php:108
+#: inc/AllAccessibleSettings.php:194
 #, fuzzy
 msgid "Large"
 msgstr "大"
 
-#: inc/AllAccessibleSettings.php:116
+#: inc/AllAccessibleSettings.php:202
 msgid "Choose Widget Position"
 msgstr "选择小部件位置"
 
-#: inc/AllAccessibleSettings.php:118
+#: inc/AllAccessibleSettings.php:204
 msgid "Bottom Right"
 msgstr "右下"
 
-#: inc/AllAccessibleSettings.php:119 inc/AllAccessibleSettings.php:120
+#: inc/AllAccessibleSettings.php:205 inc/AllAccessibleSettings.php:206
 msgid "Middle Right"
 msgstr "右中"
 
-#: inc/AllAccessibleSettings.php:121
+#: inc/AllAccessibleSettings.php:207
 msgid "Bottom Center"
 msgstr "底部中心"
 
-#: inc/AllAccessibleSettings.php:122
+#: inc/AllAccessibleSettings.php:208
 msgid "Bottom Left"
 msgstr "左下"
 
-#: inc/AllAccessibleSettings.php:123
+#: inc/AllAccessibleSettings.php:209
 msgid "Middle Left"
 msgstr "左中"
 
-#: inc/AllAccessibleSettings.php:124
+#: inc/AllAccessibleSettings.php:210
 msgid "Top Left"
 msgstr "左上"
 
-#: inc/AllAccessibleSettings.php:130 inc/AllAccessibleSettings.php:131
+#: inc/AllAccessibleSettings.php:216 inc/AllAccessibleSettings.php:217
 msgid "Choose Widget Shape"
 msgstr "选择小部件形状"
 
-#: inc/AllAccessibleSettings.php:134
+#: inc/AllAccessibleSettings.php:220
 msgid "Circle"
 msgstr "圆形"
 
-#: inc/AllAccessibleSettings.php:135
+#: inc/AllAccessibleSettings.php:221
 msgid "Square"
 msgstr "方形"
 
-#: inc/AllAccessibleSettings.php:148
+#: inc/AllAccessibleSettings.php:234
 msgid "Hide AllAccessible Branding"
 msgstr "隐藏所有可访问的品牌"
 
-#: inc/AllAccessibleSettings.php:149
+#: inc/AllAccessibleSettings.php:235
 msgid "Remove Branding"
 msgstr "删除品牌"
 
-#: inc/AllAccessibleSettings.php:151
+#: inc/AllAccessibleSettings.php:237
 msgid "Branding Visible"
 msgstr "品牌可见"
 
-#: inc/AllAccessibleSettings.php:152
+#: inc/AllAccessibleSettings.php:238
 msgid "Branding Removed"
 msgstr "品牌已删除"
 
-#: inc/AllAccessibleSettings.php:155
+#: inc/AllAccessibleSettings.php:241
 msgid ""
 "Note: Hiding the branding will remove the \"Powered by AllAccessible\" text "
 "and logo from the widget."
 msgstr ""
 "注意：隐藏品牌将从小组件中移除 \"Powered by AllAccessible \"文本和标识。"
 
-#: inc/AllAccessibleSettings.php:160
+#: inc/AllAccessibleSettings.php:246
 msgid "Save Settings"
 msgstr "保存设置"
 
-#: inc/AllAccessibleSettings.php:165
+#: inc/AllAccessibleSettings.php:252
 msgid "You may need to reload this page if your widget options are not visible"
 msgstr "如果您的小部件选项不可见，您可能需要重新加载此页面"
 
-#: inc/AllAccessibleSettings.php:171
+#: inc/AllAccessibleSettings.php:259
 msgid "Version"
 msgstr "版本"
 
-#: inc/AllAccessibleSettings.php:172
+#: inc/AllAccessibleSettings.php:260
 msgid "Need Help"
 msgstr "需要帮助"
 
-#: inc/AllAccessibleSettings.php:172
+#: inc/AllAccessibleSettings.php:260
 msgid "Contact Us"
 msgstr "联系我们"
 
@@ -309,8 +373,15 @@ msgid "https://www.allaccessible.org/platform/wordpress/"
 msgstr "https://www.allaccessible.org/platform/wordpress/"
 
 #. Description of the plugin/theme
-msgid "AllAccessible Accessibility Plugin"
-msgstr "所有可访问的辅助功能插件"
+msgid ""
+"Unlock true digital accessibility with AllAccessible - a comprehensive "
+"WordPress plugin driving your website towards WCAG/ADA compliance. Empower "
+"your users with a fully customizable accessibility widget, and enhance their "
+"experience with our premium AI-powered features."
+msgstr ""
+"AllAccessible是一个全面的WordPress插件，它使你的网站符合WCAG/ADA标准，开启真"
+"正的数字无障碍。通过一个完全可定制的无障碍小组件赋予你的用户权力，并通过我们"
+"优质的AI功能增强他们的体验。"
 
 #. Author of the plugin/theme
 msgid "AllAccessible Team"
@@ -319,6 +390,22 @@ msgstr "全通团队"
 #. Author URI of the plugin/theme
 msgid "https://www.allaccessible.org/"
 msgstr "https://www.allaccessible.org/"
+
+#~ msgid "Let's make this WordPress Site Accessible"
+#~ msgstr "让我们让这个WordPress网站可访问"
+
+#~ msgid "Free Version"
+#~ msgstr "免费版"
+
+#, php-format
+#~ msgid "Let's make this WordPress Site %s"
+#~ msgstr "让我们来做这个WordPress网站 %s"
+
+#~ msgid "Connect"
+#~ msgstr "连接"
+
+#~ msgid "AllAccessible Accessibility Plugin"
+#~ msgstr "所有可访问的辅助功能插件"
 
 #, php-format
 #~ msgid ""

@@ -1,8 +1,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: AllAccessible\n"
-"POT-Creation-Date: 2023-04-22 08:02-0400\n"
-"PO-Revision-Date: 2023-04-22 08:02-0400\n"
+"POT-Creation-Date: 2023-05-11 15:24-0400\n"
+"PO-Revision-Date: 2023-05-11 15:24-0400\n"
 "Last-Translator: \n"
 "Language-Team: \n"
 "Language: es\n"
@@ -21,9 +21,19 @@ msgstr ""
 "X-Poedit-SearchPath-0: .\n"
 "X-Poedit-SearchPathExcluded-0: *.min.js\n"
 
-#: allaccessible.php:52 inc/AllAccessibleSettings.php:15
+#: allaccessible.php:52
 msgid "Accessibility"
 msgstr "Accesibilidad"
+
+#: allaccessible.php:291
+msgid "Activate AllAccessible Premium to Unlock Ai Accessibility Features."
+msgstr ""
+"Active AllAccessible Premium para desbloquear las funciones de accesibilidad "
+"Ai."
+
+#: allaccessible.php:291
+msgid "Click Here"
+msgstr "Haga clic aquí"
 
 #: inc/AllAccessibleDeactivationForm.php:29
 msgid "AllAccessible Deactivation"
@@ -110,24 +120,81 @@ msgstr "Otro"
 msgid "Can you describe the issue?"
 msgstr "¿Puede describir el problema?"
 
-#: inc/AllAccessibleSettings.php:15
-msgid "Plugin Configuration"
-msgstr "Configuración del plugin"
+#: inc/AllAccessibleSettings.php:16 inc/AllAccessibleSettings.php:42
+msgid "Preview Widget"
+msgstr "Widget de vista previa"
 
-#: inc/AllAccessibleSettings.php:16
-msgid "Let's make this WordPress Site Accessible"
-msgstr "Hagamos que este sitio de WordPress sea accesible"
+#: inc/AllAccessibleSettings.php:40
+msgid "Widget Status"
+msgstr "Estado del widget"
 
-#: inc/AllAccessibleSettings.php:21
-msgid "Free Version"
-msgstr "Versión Gratis"
+#: inc/AllAccessibleSettings.php:40
+msgid "Active"
+msgstr "Activo"
 
-#: inc/AllAccessibleSettings.php:22
+#: inc/AllAccessibleSettings.php:41
 #, php-format
-msgid "Let's make this WordPress Site %s"
-msgstr "Hagamos que este sitio de WordPress sea %s"
+msgid "AllAccessible's %s widget is visible on the front end of your site."
+msgstr ""
+"El widget %s de AllAccessible es visible en la parte frontal de su sitio."
 
-#: inc/AllAccessibleSettings.php:29
+#: inc/AllAccessibleSettings.php:59
+msgid "Website Accessibility"
+msgstr "Accesibilidad"
+
+#: inc/AllAccessibleSettings.php:59
+msgid "Audits & Remediation"
+msgstr "Auditorías y reparación"
+
+#: inc/AllAccessibleSettings.php:61
+msgid ""
+"View the results of your website scans, accessibility Remediation and more "
+"with AllAccessibile Premium."
+msgstr ""
+"Vea los resultados de las exploraciones de su sitio web, la corrección de la "
+"accesibilidad y mucho más con AllAccessibile Premium."
+
+#: inc/AllAccessibleSettings.php:62
+msgid "Upgrade Now"
+msgstr "Actualizar ahora"
+
+#: inc/AllAccessibleSettings.php:64
+msgid ""
+"View the results of your website scans in your AllAccessibile Account "
+"Dashboard."
+msgstr ""
+"Vea los resultados de las exploraciones de su sitio web en el panel de "
+"control de su cuenta AllAccessibile."
+
+#: inc/AllAccessibleSettings.php:65
+msgid "Accessibility Dashboard"
+msgstr "Accesibilidad"
+
+#: inc/AllAccessibleSettings.php:83
+msgid "Need"
+msgstr "Necesidad"
+
+#: inc/AllAccessibleSettings.php:83
+msgid "Help & Support?"
+msgstr "Ayuda y soporte"
+
+#: inc/AllAccessibleSettings.php:84
+msgid ""
+"Check our knowledge base for assistance with installation, customization, "
+"and more."
+msgstr ""
+"Consulte nuestra base de conocimientos para obtener ayuda con la "
+"instalación, personalización y mucho más."
+
+#: inc/AllAccessibleSettings.php:85
+msgid "Get Support"
+msgstr "Obtener Soporte"
+
+#: inc/AllAccessibleSettings.php:109
+msgid "Unlock the Power of AllAccessible Premium"
+msgstr "Desbloquee la potencia de AllAccessible Premium"
+
+#: inc/AllAccessibleSettings.php:110
 msgid ""
 "Unlock all the benefits of our Ai accessibility automation with a free trial "
 "by connecting your AllAccessible account to your email below. Already using "
@@ -142,145 +209,149 @@ msgstr ""
 "Después del periodo de prueba, actualice a la versión premium por sólo 10 $ "
 "al mes y disfrute de una experiencia digital más accesible."
 
-#: inc/AllAccessibleSettings.php:31
-msgid "Below are some additional features unlocked with AllAccessible Premium."
+#: inc/AllAccessibleSettings.php:113
+msgid ""
+"Below are some additional features unlocked with AllAccessible Premium. All "
+"for Only $10/mo."
 msgstr ""
 "A continuación se indican algunas funciones adicionales desbloqueadas con "
 "AllAccessible Premium."
 
-#: inc/AllAccessibleSettings.php:34
+#: inc/AllAccessibleSettings.php:114
 msgid "User Control Panel"
 msgstr "Panel de control del usuario"
 
-#: inc/AllAccessibleSettings.php:35
-#, fuzzy
-#| msgid "Accessibility"
+#: inc/AllAccessibleSettings.php:115
 msgid "Accessibility Statement"
-msgstr "Accesibilidad"
+msgstr "Declaración de Accesibilidad"
 
-#: inc/AllAccessibleSettings.php:36
+#: inc/AllAccessibleSettings.php:116
 msgid "Widget Customization (Color, Shape, Placement, etc.)"
 msgstr "Personalización de widgets (color, forma, colocación, etc.)"
 
-#: inc/AllAccessibleSettings.php:37
+#: inc/AllAccessibleSettings.php:117
 msgid "Ai Accessibility Fixes"
 msgstr "Correcciones de accesibilidad Ai"
 
-#: inc/AllAccessibleSettings.php:38
+#: inc/AllAccessibleSettings.php:118
 msgid "Image Alt Text Generation"
 msgstr "Generación de texto alternativo"
 
-#: inc/AllAccessibleSettings.php:39
+#: inc/AllAccessibleSettings.php:119
 msgid "Monthly Accessibility Audits"
 msgstr "Auditorías mensuales de accesibilidad"
 
-#: inc/AllAccessibleSettings.php:40
+#: inc/AllAccessibleSettings.php:120
 msgid "Accessibility Accommodation Requests"
 msgstr "Solicitudes de accesibilidad"
 
-#: inc/AllAccessibleSettings.php:42
+#: inc/AllAccessibleSettings.php:127
 msgid "To learn more, visit: https://www.allaccessible.org"
 msgstr "Para más información, visite: https://www.allaccessible.org"
 
-#: inc/AllAccessibleSettings.php:47
+#: inc/AllAccessibleSettings.php:131
 msgid "Your Email"
 msgstr "Tu correo electrónico"
 
-#: inc/AllAccessibleSettings.php:47
+#: inc/AllAccessibleSettings.php:131
 #, php-format
 msgid "(Used to manage your Account on %s)"
 msgstr "(Se utiliza para gestionar su cuenta en %s)"
 
-#: inc/AllAccessibleSettings.php:51
-msgid "Connect"
-msgstr "Conectar"
+#: inc/AllAccessibleSettings.php:135
+msgid "Upgrade to Premium"
+msgstr "Mejorar a Premium"
 
-#: inc/AllAccessibleSettings.php:54
+#: inc/AllAccessibleSettings.php:138
+msgid "Plugin Configuration"
+msgstr "Configuración del plugin"
+
+#: inc/AllAccessibleSettings.php:139
 #, php-format
 msgid "%1$s is connected to %2$s with account ID %3$s"
 msgstr "%1$s está conectado a %2$s con ID de cuenta %3$s"
 
-#: inc/AllAccessibleSettings.php:75
+#: inc/AllAccessibleSettings.php:161
 msgid "Choose Widget Color"
 msgstr "Elija el color del widget"
 
-#: inc/AllAccessibleSettings.php:81
+#: inc/AllAccessibleSettings.php:167
 msgid "Choose Icon"
 msgstr "Elegir icono"
 
-#: inc/AllAccessibleSettings.php:103 inc/AllAccessibleSettings.php:104
+#: inc/AllAccessibleSettings.php:189 inc/AllAccessibleSettings.php:190
 msgid "Choose Widget Size"
 msgstr "Elija el tamaño del widget"
 
-#: inc/AllAccessibleSettings.php:106
+#: inc/AllAccessibleSettings.php:192
 msgid "Small"
 msgstr "Pequeño"
 
-#: inc/AllAccessibleSettings.php:107
+#: inc/AllAccessibleSettings.php:193
 msgid "Medium (Default)"
 msgstr "Medio (predeterminado)"
 
-#: inc/AllAccessibleSettings.php:108
+#: inc/AllAccessibleSettings.php:194
 msgid "Large"
 msgstr "Grande"
 
-#: inc/AllAccessibleSettings.php:116
+#: inc/AllAccessibleSettings.php:202
 msgid "Choose Widget Position"
 msgstr "Elija la posición del widget"
 
-#: inc/AllAccessibleSettings.php:118
+#: inc/AllAccessibleSettings.php:204
 msgid "Bottom Right"
 msgstr "Abajo a la derecha"
 
-#: inc/AllAccessibleSettings.php:119 inc/AllAccessibleSettings.php:120
+#: inc/AllAccessibleSettings.php:205 inc/AllAccessibleSettings.php:206
 msgid "Middle Right"
 msgstr "Medio Derecha"
 
-#: inc/AllAccessibleSettings.php:121
+#: inc/AllAccessibleSettings.php:207
 msgid "Bottom Center"
 msgstr "Abajo en el centro"
 
-#: inc/AllAccessibleSettings.php:122
+#: inc/AllAccessibleSettings.php:208
 msgid "Bottom Left"
 msgstr "Abajo a la izquierda"
 
-#: inc/AllAccessibleSettings.php:123
+#: inc/AllAccessibleSettings.php:209
 msgid "Middle Left"
 msgstr "Medio Izquierda"
 
-#: inc/AllAccessibleSettings.php:124
+#: inc/AllAccessibleSettings.php:210
 msgid "Top Left"
 msgstr "Arriba a la izquierda"
 
-#: inc/AllAccessibleSettings.php:130 inc/AllAccessibleSettings.php:131
+#: inc/AllAccessibleSettings.php:216 inc/AllAccessibleSettings.php:217
 msgid "Choose Widget Shape"
 msgstr "Elegir forma de widget"
 
-#: inc/AllAccessibleSettings.php:134
+#: inc/AllAccessibleSettings.php:220
 msgid "Circle"
 msgstr "Círculo"
 
-#: inc/AllAccessibleSettings.php:135
+#: inc/AllAccessibleSettings.php:221
 msgid "Square"
 msgstr "Cuadrado"
 
-#: inc/AllAccessibleSettings.php:148
+#: inc/AllAccessibleSettings.php:234
 msgid "Hide AllAccessible Branding"
 msgstr "Ocultar la marca de AllAccessible"
 
-#: inc/AllAccessibleSettings.php:149
+#: inc/AllAccessibleSettings.php:235
 msgid "Remove Branding"
 msgstr "Eliminar marca"
 
-#: inc/AllAccessibleSettings.php:151
+#: inc/AllAccessibleSettings.php:237
 msgid "Branding Visible"
 msgstr "Mostrar marca"
 
-#: inc/AllAccessibleSettings.php:152
+#: inc/AllAccessibleSettings.php:238
 msgid "Branding Removed"
 msgstr "Marca eliminada"
 
-#: inc/AllAccessibleSettings.php:155
+#: inc/AllAccessibleSettings.php:241
 msgid ""
 "Note: Hiding the branding will remove the \"Powered by AllAccessible\" text "
 "and logo from the widget."
@@ -288,25 +359,25 @@ msgstr ""
 "Nota: al ocultar la marca, se eliminarán el texto y el logotipo \"Powered by "
 "AllAccessible\" del widget."
 
-#: inc/AllAccessibleSettings.php:160
+#: inc/AllAccessibleSettings.php:246
 msgid "Save Settings"
 msgstr "Guardar ajustes"
 
-#: inc/AllAccessibleSettings.php:165
+#: inc/AllAccessibleSettings.php:252
 msgid "You may need to reload this page if your widget options are not visible"
 msgstr ""
 "Es posible que deba volver a cargar esta página si las opciones del widget "
 "no están visibles"
 
-#: inc/AllAccessibleSettings.php:171
+#: inc/AllAccessibleSettings.php:259
 msgid "Version"
 msgstr "Versión"
 
-#: inc/AllAccessibleSettings.php:172
+#: inc/AllAccessibleSettings.php:260
 msgid "Need Help"
 msgstr "Necesitas Ayuda"
 
-#: inc/AllAccessibleSettings.php:172
+#: inc/AllAccessibleSettings.php:260
 msgid "Contact Us"
 msgstr "Contáctenos"
 
@@ -319,8 +390,17 @@ msgid "https://www.allaccessible.org/platform/wordpress/"
 msgstr "https://www.allaccessible.org/platform/wordpress/"
 
 #. Description of the plugin/theme
-msgid "AllAccessible Accessibility Plugin"
-msgstr "Complemento de accesibilidad AllAccessible"
+msgid ""
+"Unlock true digital accessibility with AllAccessible - a comprehensive "
+"WordPress plugin driving your website towards WCAG/ADA compliance. Empower "
+"your users with a fully customizable accessibility widget, and enhance their "
+"experience with our premium AI-powered features."
+msgstr ""
+"Desbloquea la verdadera accesibilidad digital con AllAccessible, un completo "
+"plugin de WordPress que ayuda a tu sitio web a cumplir las normas WCAG/ADA. "
+"Capacita a tus usuarios con un widget de accesibilidad totalmente "
+"personalizable y mejora su experiencia con nuestras funciones premium "
+"basadas en IA."
 
 #. Author of the plugin/theme
 msgid "AllAccessible Team"
@@ -329,6 +409,22 @@ msgstr "Equipo AllAccessible"
 #. Author URI of the plugin/theme
 msgid "https://www.allaccessible.org/"
 msgstr "https://www.allaccessible.org/"
+
+#~ msgid "Let's make this WordPress Site Accessible"
+#~ msgstr "Hagamos que este sitio de WordPress sea accesible"
+
+#~ msgid "Free Version"
+#~ msgstr "Versión Gratis"
+
+#, php-format
+#~ msgid "Let's make this WordPress Site %s"
+#~ msgstr "Hagamos que este sitio de WordPress sea %s"
+
+#~ msgid "Connect"
+#~ msgstr "Conectar"
+
+#~ msgid "AllAccessible Accessibility Plugin"
+#~ msgstr "Complemento de accesibilidad AllAccessible"
 
 #, php-format
 #~ msgid ""
