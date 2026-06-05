@@ -1,11 +1,12 @@
-=== WP Accessibility by AllAccessible ===
+=== Accessibility by AllAccessible ===
 Author: AllAccessible
 Author URI: https://www.allaccessible.org/
 Contributors: allaccessible
 Tags: accessibility, wcag, ada, section 508, blind users, deaf users, 
 Requires at least: 5.0
+Requires PHP: 6
 Tested up to: 6.1.1
-Stable tag: 1.2.4
+Stable tag: 1.2.5
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -13,41 +14,87 @@ A complete Accessibility platform to improve your website’s accessibility and 
 
 == Description ==
 
-AllAccessible gives your users instant access to an array of accessibility tools and Ai auto-remediation library to adjust their browsing experience and make content more accessible to their needs. No coding is required, and our tool constantly checks your site to ensure all current content, new content, content changes, images, links, and page elements are always accessible through our always-on accessibility auditing and Ai remediation. 
+AllAccessible is a powerful WordPress plugin that enhances the accessibility of your website. This plugin provides a suite of features to make your website more user-friendly for people with disabilities, including those who are visually impaired, deaf or hard of hearing, or have mobility impairments. AllAccessible follows WCAG, Section 508, ADA, and ACT compliance rules and best practices. With AllAccessible, you can improve your website's accessibility while minimizing your legal risk, enhancing your brand, extending your organization's reach, and driving innovation.
 
-AllAccessible follows Web Content Accessibility Guidelines (WCAG) 2.1 success criteria which is the standard accepted by major international web accessibility legislation including the Americans with Disabilities Act (ADA), the European Accessibility Act (EAA), the Accessibility Canada Act (ACA), the UK Equality Act 2010, and more. AllAccessible increases the usability of your website, shows your organization’s commitment to digital inclusion, and helps protect you from potential lawsuits.
+AllAccessible is easy to install and use, with a user-friendly interface that allows you to quickly configure the plugin to meet your needs. The plugin is also regularly updated to ensure compatibility with the latest versions of WordPress, and to add new features as they become available.
 
-This free plugin connects to AllAccessible's platform to streamline installation and configuration of the tool. Try our service with a free 7-day trial, no credit card required. Our service is $10/mo. Non-Profit organizations can apply for a free license here: https://www.allaccessible.org/get-allaccessible-for-free/
+[youtube https://www.youtube.com/watch?v=Y7RxL_iM1Tc]
 
-Learn more at https://www.allaccessible.org/
+This free plugin connects to AllAccessible’s platform to streamline installation and configuration of the tool. Try our service with a free 7-day trial, no credit card required. Our service is $10/mo. Non-Profit organizations can apply for a free license here: https://www.allaccessible.org/get-allaccessible-for-free/
+AllAccessible offers a wide range of features to improve website accessibility. Some of these features include:
 
-https://www.allaccessible.org/terms-conditions/
+== ♿ Accessibility Widget ♿ ==
+Allows your visitors to define their own experience on your website, giving them the freedom to adjust it to their preferences regardless of their abilities. It Includes:
 
-[youtube https://www.youtube.com/watch?v=2AzLSsY0kFE]
+* Pre-Set Accessibility Profiles
+*	Content Control Features
+*	Design Control Features 
+*	Orientation Control Features
+
+Your visitors can also request accommodations, view your accessibility statement, access an online dictionary, or utilize a page link tree all directly from the widget using their native language.
+
+== 🤖 Ai Remediation Capabilities 🤖 ==
+AllAccessible uses Ai technology to constantly scan your website and identify deficiencies and applies non-invasive adjustments to the client’s experience dynamically and in real-time.
+
+Our advanced Ai technology does a lot of the heavy lifting so you don't have to, including:
+
+*	Automatically adding missing image alt text descriptions
+*	Validating Page  Structure and Role definitions
+*	Validating and correcting Link Names
+*	Creating Aria Labels for Screen Reader Optimization
+
+== ✅ Accessibility Scans and Reports ✅ ==
+Run unlimited accessibility scans and receive a corresponding report. AllAccessible's Accessibility reports provide comprehensive and categorized details including:
+
+*	A Summary of the issues and highlighting the code where any issues occurred
+*	The severity of any issues, including best practices
+*	The Mapping of Accessibility Issues to WCAG, Section 508, ADA, and ACT rules
+
+== 📊 Remediation and Administrative Dashboards 📊 ==
+Our user-friendly dashboard interfaces allow you to make quick and easy adjustments to Ai generated content, and user requests, no coding required!
+
+The Administrative dashboards give you complete control over your site allowing you to add users, add sites and subdomains, address accommodation requests, and adjust your application settings.
+
+== ℹ️ Knowledge Base ℹ️ ==
+Complete product documentation, instructional videos are available to all users.
+
+* For product documentation visit our <a href="http://support.allaccessible.org" target="_blank">Knowledge Base</a>
+* For informational videos and tutorials, visit our <a href="https://www.youtube.com/channel/UC5vr6vx1xLfDV_gCbwXf9wQ" target="_blank">YouTube Channel</a>
+
+== 🆘 Dedicated Support 🆘 ==
+AllAccessible provides dedicated support, to help answer any questions you may have.
+
+== 🤝 Partner Program 🤝 ==
+AllAccessible offers a profitable, flexible, and simple partner program to help digital agencies build their own branded solutions powered by AllAccessible. These solutions provide your clients with competitive accessibility solutions while generating new sources of revenue for you!
+
+Partners can leverage AllAccessible’s technology to create differentiated services across a wide range of website accessibility use cases such as:
+
+*	White Label and Resell
+*	Implementation & Configuration
+*	Accommodation as a Service
+*	Remediation Services
+*	And More!
+
+Partners receive additional benefits including: 
+
+*	A free AllAccessible License for their website
+*	Discounted Licensing Costs 
+*	A listing  on our partner directory
+*	Access to our partner portal with free resources such as SOWs and marketing material  to help drive revenue
+
+<a href="https://www.allaccessible.org/become-a-partner/" target="_blank">Apply to be a partner here</a>
+
+[youtube https://www.youtube.com/watch?v=0pZCViAKzoE]
 
 
-= Features =
 
-AllAccessible currently includes the following features:
-
-* Supports Web Content Accessibility Guidelines (WCAG) 2.1 compliance instantly
-* Ability to run WCAG compliance audits 
-* Pre-set accessibility profiles for Colorblindness, Seizure Safe, Vision Impared, Cognitive Disability, ADHD Friendly, Blind Users, and more.
-* Quick dictionary look up through Meriam Webster with pronunciation and definition.
-* Editable Accessibility Statement
-* Content Control features include: Content Scaling, Text Magnification, Readable Font, Dyslexia Friendly, Highlight Titles, Highlight Links, Font Sizing, Line Height, Letter Spacing, and Font Alignment. 
-* Design Control features include: Dark Contrast, Invert Colors, Light Contrast, Monochrome, High Contrast, High Saturation, Low Saturation, Adjust Text Colors, Adjust Title Colors, and Adjust Background Colors
-* Orientation Control features include: Mute Sounds, Hide Images, Virtual Keyboard, Reading Guide, Stop Animations, Reading Mask, Highlight Hover, Highlight Focus, Large Cursor, Text to Speech, Navigation Keys
-* 24/7 accessibility auditing with automatic machine learning adjustments: Img description creation, link description creation, landmark identification and creation, role setting for elements, page structure optimization, page structure and link tree collection for easy navigation.
-* World’s first instant remediation dashboard. Make remediation adjustments to your site in just a few clicks. 
-* No coding required!
-* Supports compliance with the following legislative measures: Australia Disability Discrimination Act 1992 (DDA); Australia Procurement Standard Guidance; Canadian Human Rights Act; Canada Policy on Communications and Federal Identity; China Law on the Protection of Persons with Disabilities 1990; China Voluntary Web Accessibility Standard; Denmark Agreement on the use of open standards for software in the public sector; European Union Web and Mobile Accessibility Directive; European Union European Accessibility Act; Finland Act on Electronic Services and Communication in the Public Sector; France Law N° 2005-102 Article 47; France Order of 29 April 2015 on the general accessibility framework for public administrations; France Law N° 2016-1321 Article 106; Germany	Act on Equal Opportunities for Disabled Persons of 2002; Germany Federal Ordinance on Barrier-Free Information Technology; Hong Kong Special Administrative Region of the People's Republic of China Guidelines on Dissemination of Information through Government Websites; India	Rights of Persons with Disabilities Act, 2016 (RPD); India Guidelines for Indian Government Websites; Ireland	The Disability Act, 2005; Ireland Equal Status Acts 2000 to 2004; Ireland Employment Equality Acts 1998 and 2004; Israel Equal Rights of Persons with Disabilities Act, as amended; Italy Law 9 January 2004, n. 4 "Provisions to support the access of disabled people to IT tools" (Stanca Law); Japan	Basic Act on the Formation of an Advanced Information and Telecommunications Network Society; Netherlands Procurement Law 2012; Netherlands	Policy in the Netherlands; New Zealand Human Rights Act 1993; New Zealand Online Practice Guidelines; Norway Regulations on universal design of ICT; Republic of Korea Act on Welfare of Persons with Disabilities; Sweden Discrimination Act (2008:567); Switzerland	Federal Law on the Elimination of Inequalities for Persons with Disabilities; Taiwan Web Accessibility Guidelines 2.0; United Kingdom Equality Act 2010; United States Section 508 of the US Rehabilitation Act of 1973; United States Americans with Disabilities Act of 1990 (ADA); United States	Section 255 of the Telecommunications Act of 1996; United States	Air Carrier Access Act of 1986; United States 21st Century Communications and Video Accessibility Act of 2010 (CVAA)
 
 == Screenshots ==
 
 == Support ==
 
-For Plugin Support, visit the <a href="http://support.allaccessible.org">AllAccessible Support Page</a>
+For Plugin Support, visit the <a href="http://support.allaccessible.org" target="_blank">AllAccessible Support Page</a>
+<a href="https://www.allaccessible.org/terms-conditions/" target="_blank">AllAccessible Terms and Conditions</a>
 
 = AllAccessible Would Love Your Feedback =
 
@@ -63,9 +110,14 @@ Our goal is to simplify content management between both platforms. Please share 
 
 4. Under the AllAccessible Account Authorization area you'll have two options: If you have an existing account with AllAccessible, please add the account id in the field. If you do not have an account, simply verify your email address and click create account.
 
-5. Verify the plugin is working on the homepage of the website. 
+5. Make adjusts to the widget position, size, icon, color, and other options on the settings screen. Settings are automatically saved.
+
+6. Verify the plugin is working on the homepage of the website. 
 
 == Changelog ==
+
+= 1.2.5 =
+* Delete Settings on Plugin Deactivation and improve compatibility with Divi
 
 = 1.2.4 =
 * Optimizations and Improvements

@@ -3,14 +3,14 @@
 Plugin Name: AllAccessible
 Plugin URI: https://www.allaccessible.org/platform/wordpress/
 Description: AllAccessible Accessibility Plugin
-Version: 1.2.4
+Version: 1.2.5
 Author: AllAccessible Team
 Author URI: https://www.allaccessible.org/
 Text Domain: allaccessible
  */
 
 /**
- * Copyright (C) 2022 AllAccessible.
+ * Copyright (C) 2023 AllAccessible.
  *
  * This program is free software: you can redistribute it and/or modify
  * it under the terms of the GNU General Public License as published by
@@ -28,7 +28,7 @@ Text Domain: allaccessible
 
 /**
  * @package     AllAccessible
- * @version     1.2.4
+ * @version     1.2.5
  * @since       1.0
  * @author      AllAccessible Team
  * @copyright   Copyright (c) 2022 AllAccessible
@@ -52,7 +52,7 @@ if ( !defined('AACB_NAME') ) {
 }
 //Set Current Plugin Version
 if ( !defined('AACB_VERSION') ) {
-    define('AACB_VERSION','1.2.4');
+    define('AACB_VERSION','1.2.5');
 }
 //Set Minimum WordPress version for compatibility
 if( !defined('AACB_WP_MIN_VERSION') ){
@@ -229,7 +229,7 @@ add_action('wp_ajax_update_aacb_feedback', function() {
 
 if(get_option('aacb_accountID')){
     function AllAccessible_loadWidget() {
-        if(!is_admin()){
+        if(!is_admin() && empty($_GET['et_fb'])){
             ?>
             <script data-accessible-account-id="<?php echo esc_attr(get_option('aacb_accountID')); ?>" id="allAccessibleWidget" src="https://app.allaccessible.org/api/<?php echo esc_attr(get_option('aacb_accountID')); ?>.js" defer></script>
             <?php
@@ -319,11 +319,12 @@ add_action('wp_ajax_AllAccessible_save_settings','AllAccessible_save_settings');
 /**
  * AllAccessible Deactivation
  */
-// function AllAccessible_Deactivation() {
-
-// }
-
-// add_action('admin_footer', 'load_deactivation_modal');
+ function AllAccessible_Deactivation() {
+     delete_option( 'aacb_options' );
+     delete_option( 'aacb_installed' );
+     delete_option( 'aacb_siteID' );
+     delete_option( 'aacb_accountID');
+ }
 
 /**
  * Logs a debug statement to /wp-content/debug.log
