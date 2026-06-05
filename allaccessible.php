@@ -3,7 +3,7 @@
 Plugin Name: AllAccessible
 Plugin URI: https://www.allaccessible.org/platform/wordpress/
 Description: Unlock true digital accessibility with AllAccessible - a comprehensive WordPress plugin driving your website towards WCAG/ADA compliance. Empower your users with a fully customizable accessibility widget, and enhance their experience with our premium AI-powered features.
-Version: 1.3.7
+Version: 1.3.8
 Requires PHP: 7
 Author: AllAccessible Team
 Author URI: https://www.allaccessible.org/
@@ -30,7 +30,7 @@ Domain Path: /languages
 
 /**
  * @package     AllAccessible
- * @version     1.3.7
+ * @version     1.3.8
  * @since       1.0
  * @author      AllAccessible Team
  * @copyright   Copyright (c) 2024 AllAccessible
@@ -121,7 +121,7 @@ function AllAccessible_loadWidget() {
         // Load local file for default account ID, remote file otherwise
         $script_src = ($account_id === 'wp_vFtGhKjLm')
             ? AACB_JS . 'widget.js'
-            : "https://app.allaccessible.org/api/{$account_id}.js";
+            : "https://api.allaccessible.org/widget/{$account_id}.js";
 
         $aacbPreview = false;
         if(isset($_GET['aacb_preview']) && $_GET['aacb_preview']){
