@@ -3,7 +3,7 @@
 Plugin Name: AllAccessible
 Plugin URI: https://www.allaccessible.org/platform/wordpress/
 Description: AllAccessible Accessibility Plugin
-Version: 1.1.7
+Version: 1.2
 Author: AllAccessible Team
 Author URI: https://www.allaccessible.org/
 Text Domain: allaccessible
@@ -28,7 +28,7 @@ Text Domain: allaccessible
 
 /**
  * @package     AllAccessible
- * @version     1.1.7
+ * @version     1.2
  * @since       1.0
  * @author      AllAccessible Team
  * @copyright   Copyright (c) 2022 AllAccessible
@@ -48,7 +48,7 @@ if ( !defined('AACB_NAME') ) {
 }
 //Set Current Plugin Version
 if ( !defined('AACB_VERSION') ) {
-    define('AACB_VERSION','1.1.7');
+    define('AACB_VERSION','1.2');
 }
 //Set Minimum WordPress version for compatibility
 if( !defined('AACB_WP_MIN_VERSION') ){
@@ -178,11 +178,16 @@ register_deactivation_hook( __FILE__ ,'AllAccessible_Deactivation');
 function AllAccessible_LoadScript($hook){
   
   if ('toplevel_page_allaccessible'!= $hook ) {
-        wp_enqueue_style('allaccessible-style', AACB_CSS .'allaccessible-style.css',AACB_VERSION);
+        wp_enqueue_style('allaccessible-style', AACB_CSS .'allaccessible-style.css',array(),AACB_VERSION);
         return;
     } else {
-        wp_enqueue_style('allaccessible-admin-style', AACB_CSS .'allaccessible-style.css',AACB_VERSION);
-        wp_enqueue_script('allaccessible-custom', AACB_JS .'allaccessible-custom.js',AACB_VERSION); 
+      wp_enqueue_style('allaccessible-spectrum-style', 'https://app.allaccessible.org/assets/plugins/custom/spectrum-2.0.8/dist/spectrum.min.css',array(),AACB_VERSION);
+      wp_enqueue_script('allaccessible-spectrum', 'https://app.allaccessible.org/assets/plugins/custom/spectrum-2.0.8/dist/spectrum.js',array(),AACB_VERSION);
+      wp_enqueue_style('allaccessible-select2', 'https://cdn.jsdelivr.net/npm/select2@4.1.0-rc.0/dist/css/select2.min.css',array(),AACB_VERSION);
+      wp_enqueue_script('allaccessible-select2-script', 'https://cdn.jsdelivr.net/npm/select2@4.1.0-rc.0/dist/js/select2.min.js',array(),AACB_VERSION);
+      wp_enqueue_style('allaccessible-admin-style', AACB_CSS .'allaccessible-style.css',array(),AACB_VERSION);
+      wp_enqueue_script('allaccessible-custom', AACB_JS .'allaccessible-custom.js',array(),AACB_VERSION);
+
     }
 }
 add_action('admin_enqueue_scripts','AllAccessible_LoadScript');
