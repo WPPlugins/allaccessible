@@ -3,7 +3,7 @@
 Plugin Name: AllAccessible
 Plugin URI: https://www.allaccessible.org/platform/wordpress/
 Description: AllAccessible Accessibility Plugin
-Version: 1.2.3
+Version: 1.2.4
 Author: AllAccessible Team
 Author URI: https://www.allaccessible.org/
 Text Domain: allaccessible
@@ -28,7 +28,7 @@ Text Domain: allaccessible
 
 /**
  * @package     AllAccessible
- * @version     1.2.3
+ * @version     1.2.4
  * @since       1.0
  * @author      AllAccessible Team
  * @copyright   Copyright (c) 2022 AllAccessible
@@ -52,7 +52,7 @@ if ( !defined('AACB_NAME') ) {
 }
 //Set Current Plugin Version
 if ( !defined('AACB_VERSION') ) {
-    define('AACB_VERSION','1.2.3');
+    define('AACB_VERSION','1.2.4');
 }
 //Set Minimum WordPress version for compatibility
 if( !defined('AACB_WP_MIN_VERSION') ){
@@ -228,12 +228,15 @@ add_action('wp_ajax_update_aacb_feedback', function() {
 //=========================
 
 if(get_option('aacb_accountID')){
-    function AllAccessible_loadWidget() { ?>
-        <script data-accessible-account-id="<?php echo esc_attr(get_option('aacb_accountID')); ?>" id="allAccessibleWidget" src="https://app.allaccessible.org/api/<?php echo esc_attr(get_option('aacb_accountID')); ?>.js" defer></script>
-    <?php }
+    function AllAccessible_loadWidget() {
+        if(!is_admin()){
+            ?>
+            <script data-accessible-account-id="<?php echo esc_attr(get_option('aacb_accountID')); ?>" id="allAccessibleWidget" src="https://app.allaccessible.org/api/<?php echo esc_attr(get_option('aacb_accountID')); ?>.js" defer></script>
+            <?php
+        }
+    }
     add_action('wp_head','AllAccessible_loadWidget');
 }
-
 
 register_activation_hook( __FILE__ ,'AllAccessible_Activation');
 register_deactivation_hook( __FILE__ ,'AllAccessible_Deactivation');
@@ -316,8 +319,8 @@ add_action('wp_ajax_AllAccessible_save_settings','AllAccessible_save_settings');
 /**
  * AllAccessible Deactivation
  */
-// function load_deactivation_modal() {
-    
+// function AllAccessible_Deactivation() {
+
 // }
 
 // add_action('admin_footer', 'load_deactivation_modal');

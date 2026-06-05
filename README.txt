@@ -5,7 +5,7 @@ Contributors: allaccessible
 Tags: accessibility, wcag, ada, section 508, blind users, deaf users, 
 Requires at least: 5.0
 Tested up to: 6.1.1
-Stable tag: 1.2.3
+Stable tag: 1.2.4
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -67,7 +67,7 @@ Our goal is to simplify content management between both platforms. Please share 
 
 == Changelog ==
 
-= 1.2.3 =
+= 1.2.4 =
 * Optimizations and Improvements
 
 = 1.2.2 =
