@@ -5,8 +5,8 @@ Contributors: allaccessible
 Tags: accessibility, wcag, ada, section 508, blind users, deaf users, 
 Requires at least: 5.0
 Requires PHP: 6
-Tested up to: 6.1.1
-Stable tag: 1.2.8
+Tested up to: 6.2
+Stable tag: 1.2.9
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -121,6 +121,10 @@ Our goal is to simplify content management between both platforms. Please share 
 6. Verify the plugin is working on the homepage of the website. 
 
 == Changelog ==
+
+= 1.2.9 =
+* Additional Installation Improvements
+* WordPress 6.2 Compatibility
 
 = 1.2.8 =
 * Additional Language Improvements

@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: AllAccessible\n"
 "POT-Creation-Date: 2023-03-06 19:17-0500\n"
-"PO-Revision-Date: 2023-03-06 19:19-0500\n"
+"PO-Revision-Date: 2023-03-29 10:35-0400\n"
 "Last-Translator: \n"
 "Language-Team: \n"
 "Language: he\n"
@@ -27,10 +27,8 @@ msgid "Accessibility"
 msgstr "Ułatwienia"
 
 #: inc/AllAccessibleDeactivationForm.php:29
-#, fuzzy
-#| msgid "AllAccessible Team"
 msgid "AllAccessible Deactivation"
-msgstr "צוות הכל נגיש"
+msgstr "ביטול כל נגיש"
 
 #: inc/AllAccessibleDeactivationForm.php:30
 msgid ""

@@ -3,7 +3,7 @@
 Plugin Name: AllAccessible
 Plugin URI: https://www.allaccessible.org/platform/wordpress/
 Description: AllAccessible Accessibility Plugin
-Version: 1.2.8
+Version: 1.2.9
 Author: AllAccessible Team
 Author URI: https://www.allaccessible.org/
 Text Domain: allaccessible
@@ -29,7 +29,7 @@ Domain Path: /languages
 
 /**
  * @package     AllAccessible
- * @version     1.2.8
+ * @version     1.2.9
  * @since       1.0
  * @author      AllAccessible Team
  * @copyright   Copyright (c) 2022 AllAccessible
@@ -56,7 +56,7 @@ if ( !defined('AACB_NAME') ) {
 }
 //Set Current Plugin Version
 if ( !defined('AACB_VERSION') ) {
-    define('AACB_VERSION','1.2.8');
+    define('AACB_VERSION','1.2.9');
 }
 //Set Minimum WordPress version for compatibility
 if( !defined('AACB_WP_MIN_VERSION') ){
@@ -239,10 +239,23 @@ function AllAccessible_activation() {
         update_option('aacb_options', $opt );
     }
 
-//    wp_redirect(admin_url('options-general.php?page=allaccessible'));
-//    exit;
-
 }
+
+/**
+ * AllAccessible Admin Notices
+ */
+function aacb_activated_notice() {
+    $options = get_option('aacb_options');
+    if ($options['aacb_installed'] && !get_option('aacb_accountID')) {
+        $settings_url = admin_url('options-general.php?page=allaccessible');
+        ?>
+        <div class="notice notice-success is-dismissible">
+            <p>AllAccessible needs additional configuration. <a href="<?php echo $settings_url; ?>">Click here</a> to configure the plugin settings.</p>
+        </div>
+        <?php
+    }
+}
+add_action('admin_notices', 'aacb_activated_notice');
 
 /**
  * AllAccessible Setting Saver
