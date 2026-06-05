@@ -1,8 +1,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: AllAccessible\n"
-"POT-Creation-Date: 2023-03-02 10:02-0500\n"
-"PO-Revision-Date: 2023-03-02 10:08-0500\n"
+"POT-Creation-Date: 2023-03-06 19:17-0500\n"
+"PO-Revision-Date: 2023-03-06 19:20-0500\n"
 "Last-Translator: \n"
 "Language-Team: \n"
 "Language: zh\n"
@@ -24,6 +24,91 @@ msgstr ""
 #: allaccessible.php:52 inc/AllAccessibleSettings.php:15
 msgid "Accessibility"
 msgstr "辅助功能"
+
+#: inc/AllAccessibleDeactivationForm.php:29
+#, fuzzy
+#| msgid "AllAccessible Team"
+msgid "AllAccessible Deactivation"
+msgstr "全通团队"
+
+#: inc/AllAccessibleDeactivationForm.php:30
+msgid ""
+"If you have a moment, please let us know why you are deactivating "
+"AllAccessible. All submissions are anonymous and we only use this feedback "
+"to improve this plugin."
+msgstr ""
+"如果你有时间，请让我们知道你为什么要停用AllAccessible。所有提交的信息都是匿名"
+"的，我们只使用这些反馈来改进这个插件。"
+
+#: inc/AllAccessibleDeactivationForm.php:31
+msgid "Do not send my e-mail address with this feedback"
+msgstr "不要发送我的电子邮件地址与此反馈"
+
+#: inc/AllAccessibleDeactivationForm.php:33
+msgid "Please give us any feedback that could help us improve"
+msgstr "请给我们任何可以帮助我们改进的反馈意见"
+
+#: inc/AllAccessibleDeactivationForm.php:35
+msgid "Cancel"
+msgstr "取消"
+
+#: inc/AllAccessibleDeactivationForm.php:36
+msgid "Skip &amp; Deactivate"
+msgstr "跳过＆amp;停用"
+
+#: inc/AllAccessibleDeactivationForm.php:37
+msgid "Submit &amp; Deactivate"
+msgstr "提交 停用"
+
+#: inc/AllAccessibleDeactivationForm.php:38
+msgid "Please wait"
+msgstr "请稍候"
+
+#: inc/AllAccessibleDeactivationForm.php:39
+msgid "Thank you!"
+msgstr "谢谢！"
+
+#: inc/AllAccessibleDeactivationForm.php:48
+msgid "The plugin suddenly stopped working"
+msgstr "插件突然停止工作"
+
+#: inc/AllAccessibleDeactivationForm.php:51
+#: inc/AllAccessibleDeactivationForm.php:58
+msgid ""
+"We're sorry to hear that, check <a href=\"https://support.allaccessible."
+"org\" target=\"_blank\">AllAccessible Support</a>. Can you describe the "
+"issue?"
+msgstr ""
+"我们对此感到很遗憾，请检查<a href=\"https://support.allaccessible.org\" "
+"target=\"_blank\">AllAccessible支持</a>。你能描述一下这个问题吗？"
+
+#: inc/AllAccessibleDeactivationForm.php:55
+msgid "The plugin broke my site"
+msgstr "该插件破坏了我的网站"
+
+#: inc/AllAccessibleDeactivationForm.php:62
+msgid "I don't need this plugin any more"
+msgstr "我不需要这个插件了"
+
+#: inc/AllAccessibleDeactivationForm.php:66
+msgid "I found a better plugin"
+msgstr "我找到了一个更好的插件"
+
+#: inc/AllAccessibleDeactivationForm.php:69
+msgid "Can you please share the name of the other plugin?"
+msgstr "能否请你分享一下其他插件的名称？"
+
+#: inc/AllAccessibleDeactivationForm.php:73
+msgid "It's a temporary deactivation, I'm troubleshooting"
+msgstr "这是暂时停用，我正在排除故障"
+
+#: inc/AllAccessibleDeactivationForm.php:77
+msgid "Other"
+msgstr "其他"
+
+#: inc/AllAccessibleDeactivationForm.php:80
+msgid "Can you describe the issue?"
+msgstr "你能描述一下这个问题吗？"
 
 #: inc/AllAccessibleSettings.php:15 inc/AllAccessibleSettings.php:21
 msgid "Plugin Configuration"

@@ -1,8 +1,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: AllAccessible\n"
-"POT-Creation-Date: 2023-03-02 10:02-0500\n"
-"PO-Revision-Date: 2023-03-02 10:02-0500\n"
+"POT-Creation-Date: 2023-03-06 19:17-0500\n"
+"PO-Revision-Date: 2023-03-06 19:17-0500\n"
 "Last-Translator: \n"
 "Language-Team: \n"
 "Language: af\n"
@@ -24,6 +24,93 @@ msgstr ""
 #: allaccessible.php:52 inc/AllAccessibleSettings.php:15
 msgid "Accessibility"
 msgstr "Toeganklikheid"
+
+#: inc/AllAccessibleDeactivationForm.php:29
+#, fuzzy
+#| msgid "AllAccessible Team"
+msgid "AllAccessible Deactivation"
+msgstr "AllAccessible Span"
+
+#: inc/AllAccessibleDeactivationForm.php:30
+msgid ""
+"If you have a moment, please let us know why you are deactivating "
+"AllAccessible. All submissions are anonymous and we only use this feedback "
+"to improve this plugin."
+msgstr ""
+"As jy 'n oomblik het, laat weet ons asseblief hoekom jy AllAccessible "
+"deaktiveer. Alle voorleggings is anoniem en ons gebruik slegs hierdie "
+"terugvoer om hierdie inprop te verbeter."
+
+#: inc/AllAccessibleDeactivationForm.php:31
+msgid "Do not send my e-mail address with this feedback"
+msgstr "Moenie my e-posadres saam met hierdie terugvoer stuur nie"
+
+#: inc/AllAccessibleDeactivationForm.php:33
+msgid "Please give us any feedback that could help us improve"
+msgstr "Gee ons asseblief enige terugvoer wat ons kan help om te verbeter"
+
+#: inc/AllAccessibleDeactivationForm.php:35
+msgid "Cancel"
+msgstr "Kanselleer"
+
+#: inc/AllAccessibleDeactivationForm.php:36
+msgid "Skip &amp; Deactivate"
+msgstr "Slaan oor &amp; Deaktiveer"
+
+#: inc/AllAccessibleDeactivationForm.php:37
+msgid "Submit &amp; Deactivate"
+msgstr "Dien in &amp; Deaktiveer"
+
+#: inc/AllAccessibleDeactivationForm.php:38
+msgid "Please wait"
+msgstr "Wag asseblief"
+
+#: inc/AllAccessibleDeactivationForm.php:39
+msgid "Thank you!"
+msgstr "Dankie!"
+
+#: inc/AllAccessibleDeactivationForm.php:48
+msgid "The plugin suddenly stopped working"
+msgstr "Die inprop het skielik opgehou werk"
+
+#: inc/AllAccessibleDeactivationForm.php:51
+#: inc/AllAccessibleDeactivationForm.php:58
+msgid ""
+"We're sorry to hear that, check <a href=\"https://support.allaccessible."
+"org\" target=\"_blank\">AllAccessible Support</a>. Can you describe the "
+"issue?"
+msgstr ""
+"Ons is jammer om dit te hoor, kyk na <a href=\"https://support.allaccessible."
+"org\" target=\"_blank\">AllAccessible Support</a> . Kan jy die probleem "
+"beskryf?"
+
+#: inc/AllAccessibleDeactivationForm.php:55
+msgid "The plugin broke my site"
+msgstr "Die inprop het my webwerf gebreek"
+
+#: inc/AllAccessibleDeactivationForm.php:62
+msgid "I don't need this plugin any more"
+msgstr "Ek het nie meer hierdie inprop nodig nie"
+
+#: inc/AllAccessibleDeactivationForm.php:66
+msgid "I found a better plugin"
+msgstr "Ek het 'n beter inprop gevind"
+
+#: inc/AllAccessibleDeactivationForm.php:69
+msgid "Can you please share the name of the other plugin?"
+msgstr "Kan jy asseblief die naam van die ander inprop deel?"
+
+#: inc/AllAccessibleDeactivationForm.php:73
+msgid "It's a temporary deactivation, I'm troubleshooting"
+msgstr "Dit is 'n tydelike deaktivering, ek is besig om probleme op te los"
+
+#: inc/AllAccessibleDeactivationForm.php:77
+msgid "Other"
+msgstr "Ander"
+
+#: inc/AllAccessibleDeactivationForm.php:80
+msgid "Can you describe the issue?"
+msgstr "Kan jy die probleem beskryf?"
 
 #: inc/AllAccessibleSettings.php:15 inc/AllAccessibleSettings.php:21
 msgid "Plugin Configuration"

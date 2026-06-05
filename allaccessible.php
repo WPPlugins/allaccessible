@@ -3,7 +3,7 @@
 Plugin Name: AllAccessible
 Plugin URI: https://www.allaccessible.org/platform/wordpress/
 Description: AllAccessible Accessibility Plugin
-Version: 1.2.7
+Version: 1.2.8
 Author: AllAccessible Team
 Author URI: https://www.allaccessible.org/
 Text Domain: allaccessible
@@ -29,7 +29,7 @@ Domain Path: /languages
 
 /**
  * @package     AllAccessible
- * @version     1.2.7
+ * @version     1.2.8
  * @since       1.0
  * @author      AllAccessible Team
  * @copyright   Copyright (c) 2022 AllAccessible
@@ -56,7 +56,7 @@ if ( !defined('AACB_NAME') ) {
 }
 //Set Current Plugin Version
 if ( !defined('AACB_VERSION') ) {
-    define('AACB_VERSION','1.2.7');
+    define('AACB_VERSION','1.2.8');
 }
 //Set Minimum WordPress version for compatibility
 if( !defined('AACB_WP_MIN_VERSION') ){
@@ -265,6 +265,21 @@ function AllAccessible_Deactivation() {
     delete_option( 'aacb_siteID' );
     delete_option( 'aacb_accountID');
 }
+/**
+ * Deacivation Survey for Dev purposes.
+ */
+include ( AACB_INC ."/AllAccessibleDeactivationForm.php" );
+add_filter('allaccessible_deactivate_feedback_form_plugins', function($plugins) {
+
+    $plugins[] = (object)array(
+        'slug'		=> AACB_TEXT,
+        'version'	=> AACB_VERSION,
+        'url' => get_bloginfo('wpurl')
+    );
+
+    return $plugins;
+
+});
 
 /**
  * Logs a debug statement to /wp-content/debug.log

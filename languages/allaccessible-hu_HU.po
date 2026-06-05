@@ -1,8 +1,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: AllAccessible\n"
-"POT-Creation-Date: 2023-03-02 10:02-0500\n"
-"PO-Revision-Date: 2023-03-02 10:05-0500\n"
+"POT-Creation-Date: 2023-03-06 19:17-0500\n"
+"PO-Revision-Date: 2023-03-06 19:19-0500\n"
 "Last-Translator: \n"
 "Language-Team: \n"
 "Language: hu\n"
@@ -24,6 +24,95 @@ msgstr ""
 #: allaccessible.php:52 inc/AllAccessibleSettings.php:15
 msgid "Accessibility"
 msgstr "Hozzáférés"
+
+#: inc/AllAccessibleDeactivationForm.php:29
+#, fuzzy
+#| msgid "AllAccessible Team"
+msgid "AllAccessible Deactivation"
+msgstr "AllAccessible csapat"
+
+#: inc/AllAccessibleDeactivationForm.php:30
+msgid ""
+"If you have a moment, please let us know why you are deactivating "
+"AllAccessible. All submissions are anonymous and we only use this feedback "
+"to improve this plugin."
+msgstr ""
+"Ha van egy perce, kérjük, mondja el nekünk, hogy miért deaktiválja az "
+"AllAccessible-t. Minden beküldés névtelen, és ezt a visszajelzést csak a "
+"plugin fejlesztésére használjuk fel."
+
+#: inc/AllAccessibleDeactivationForm.php:31
+msgid "Do not send my e-mail address with this feedback"
+msgstr "Ne küldje el az e-mail címemet ezzel a visszajelzéssel"
+
+#: inc/AllAccessibleDeactivationForm.php:33
+msgid "Please give us any feedback that could help us improve"
+msgstr ""
+"Kérjük, adjon nekünk bármilyen visszajelzést, ami segíthet nekünk a "
+"javulásban"
+
+#: inc/AllAccessibleDeactivationForm.php:35
+msgid "Cancel"
+msgstr "Mégsem"
+
+#: inc/AllAccessibleDeactivationForm.php:36
+msgid "Skip &amp; Deactivate"
+msgstr "Skip &amp; Deaktiválás"
+
+#: inc/AllAccessibleDeactivationForm.php:37
+msgid "Submit &amp; Deactivate"
+msgstr "Beküldés &; Inaktiválás"
+
+#: inc/AllAccessibleDeactivationForm.php:38
+msgid "Please wait"
+msgstr "Kérlek várj"
+
+#: inc/AllAccessibleDeactivationForm.php:39
+msgid "Thank you!"
+msgstr "Köszönjük!"
+
+#: inc/AllAccessibleDeactivationForm.php:48
+msgid "The plugin suddenly stopped working"
+msgstr "A plugin hirtelen leállt"
+
+#: inc/AllAccessibleDeactivationForm.php:51
+#: inc/AllAccessibleDeactivationForm.php:58
+msgid ""
+"We're sorry to hear that, check <a href=\"https://support.allaccessible."
+"org\" target=\"_blank\">AllAccessible Support</a>. Can you describe the "
+"issue?"
+msgstr ""
+"Sajnálattal halljuk ezt, nézze meg az <a href=\"https://support."
+"allaccessible.org\" target=\"_blank\">AllAccessible ügyfélszolgálatát</a>. "
+"Le tudná írni a problémát?"
+
+#: inc/AllAccessibleDeactivationForm.php:55
+msgid "The plugin broke my site"
+msgstr "A plugin tönkretette az oldalamat"
+
+#: inc/AllAccessibleDeactivationForm.php:62
+msgid "I don't need this plugin any more"
+msgstr "Nincs többé szükségem erre a pluginra"
+
+#: inc/AllAccessibleDeactivationForm.php:66
+msgid "I found a better plugin"
+msgstr "Találtam egy jobb bővítményt"
+
+#: inc/AllAccessibleDeactivationForm.php:69
+msgid "Can you please share the name of the other plugin?"
+msgstr "Meg tudná osztani a másik plugin nevét?"
+
+#: inc/AllAccessibleDeactivationForm.php:73
+msgid "It's a temporary deactivation, I'm troubleshooting"
+msgstr "Ez egy ideiglenes kikapcsolás, a hibákat keresem"
+
+#: inc/AllAccessibleDeactivationForm.php:77
+msgid "Other"
+msgstr "Egyéb"
+
+#: inc/AllAccessibleDeactivationForm.php:80
+msgid "Can you describe the issue?"
+msgstr "Le tudná írni a problémát?"
 
 #: inc/AllAccessibleSettings.php:15 inc/AllAccessibleSettings.php:21
 msgid "Plugin Configuration"
@@ -131,7 +220,7 @@ msgstr "Négyzet"
 
 #: inc/AllAccessibleSettings.php:134
 msgid "Hide AllAccessible Branding"
-msgstr "Elrejteni mindenAccessible Branding"
+msgstr "Elrejteni AllAccessible Branding"
 
 #: inc/AllAccessibleSettings.php:135
 msgid "Remove Branding"
