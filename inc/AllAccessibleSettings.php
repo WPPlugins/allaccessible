@@ -11,103 +11,127 @@
             <?php endif; ?>
             <div class="aacb_settings" style="width:100%;" id="siteDetails" data-siteid="<?php echo esc_attr(get_option('aacb_siteID')); ?>">
                 <div class="page-header">
-                    <object style="max-width:250px;height:auto;margin:0 auto;" data="<?php echo AACB_IMG;?>logo.svg" type="image/svg+xml">
-                        <img style="max-width:250px;height:auto;;margin:0 auto;" src="<?php echo AACB_IMG;?>logo.png" />
-                    </object>
-                    <h1><?php echo AACB_NAME; ?> <small>Plugin Configuration</small></h1>
-                    <p class="lead">Let's make this WordPress website AllAccessible</p>
+                    <?php if(isset($GLOBALS['aacb_siteOptions']->isWhitelabel) && $GLOBALS['aacb_siteOptions']->isWhitelabel){?>
+                        <h1>Accessibility <small>Plugin Configuration</small></h1>
+                        <p class="lead">Let's make this WordPress website accessible.</p>
+                    <?php } else { ?>
+                        <object style="max-width:250px;height:auto;margin:0 auto;" data="<?php echo AACB_IMG;?>logo.svg" type="image/svg+xml">
+                            <img style="max-width:250px;height:auto;;margin:0 auto;" src="<?php echo AACB_IMG;?>logo.png" />
+                        </object>
+                        <h1><?php echo AACB_NAME; ?> <small>Plugin Configuration</small></h1>
+                        <p class="lead">Let's make this WordPress website AllAccessible</p>
+                    <?php } ?>
                 </div>
 
                 <div class="aacb-col-12">
                     <div class="aacb_row">
                         <?php if(!get_option('aacb_accountID')){ ?>
-                            <p class="lead">Connect you AllAccessible account with your email in the form below. If you do not have an existing account, we will create a free 7 day trial for <?php echo get_bloginfo( 'name' ); ?>.</p>
+                            <p class="lead">Connect you <?php echo AACB_NAME; ?> account with your email in the form below. If you do not have an existing account, we will create a free 7 day trial for <?php echo get_bloginfo( 'name' ); ?>.</p>
                             <form class="aacb-form" id="AACB_trialForm">
-<!--                                <p>Create a free 7 day trial for --><?php //echo get_bloginfo( 'name' ); ?><!--. All you need to do is verify your email below and hit submit. If you don't have an account, we'll automatically create one for you and email you a confirmation. If you already have an account, we'll add this site to your dashboard. We'll create a 7-day trial for your site.</p>-->
+                                <!--                                <p>Create a free 7 day trial for --><?php //echo get_bloginfo( 'name' ); ?><!--. All you need to do is verify your email below and hit submit. If you don't have an account, we'll automatically create one for you and email you a confirmation. If you already have an account, we'll add this site to your dashboard. We'll create a 7-day trial for your site.</p>-->
                                 <div class="form-group">
-                                    <label for="aacb_email">Your Email (Used to manage your AllAccessible account)</label>
+                                    <label for="aacb_email">Your Email (Used to manage your <?php echo AACB_NAME; ?> account)</label>
                                     <input type="text" class="form-control" id="aacb_email" name="aacb_email" value="<?php echo esc_attr($user_info->user_email); ?>">
                                     <input type="hidden" name="aacb_url" id="aacb_url" value="<?php echo get_bloginfo('wpurl'); ?>">
                                 </div>
                                 <input class="btn btn-primary" type="submit" id="aacb-trial-btn" value="Connect">
                             </form>
                         <?php } else { ?>
-                            <p><?php echo get_bloginfo('wpurl'); ?> is connected to AllAccessible under account <?php echo esc_attr(get_option('aacb_accountID')); ?></p>
+                            <p><?php echo get_bloginfo('wpurl'); ?> is connected to <?php echo AACB_NAME; ?> under account <?php echo esc_attr(get_option('aacb_accountID')); ?></p>
                             <?php if($GLOBALS['aacb_siteOptions']){ ?>
-                            <div class="aacb-col-6">
-                                <div class="">
-                                    <div class="aacb_preview-window">
-                                        <div class="aacb_preview-window__button"></div>
-                                        <div class="aacb_preview-window__toolbar"></div>
+                                <div class="aacb-col-6">
+                                    <div class="">
+                                        <div class="aacb_preview-window">
+                                            <div class="aacb_preview-window__button"></div>
+                                            <div class="aacb_preview-window__toolbar"></div>
+                                        </div>
                                     </div>
                                 </div>
-                            </div>
-                            <div class="aacb-col-6">
-                                <form class="aacb-form" id="AACB_optionsForm">
-                                    <div class="aacb_row form-group">
-                                        <div class="aacb-col-6">
+                                <div class="aacb-col-6">
+                                    <form class="aacb-form" id="AACB_optionsForm">
+                                        <div class="aacb_row form-group">
+                                            <div class="aacb-col-6">
                                                 <label for="colorPicker" class="aacb_form-label">
                                                     Choose Widget Color <?php if(isset($GLOBALS['aacb_siteOptions']->triggerBtnBg)){ echo $GLOBALS['aacb_siteOptions']->triggerBtnBg; } else { echo "#2b446d"; } ?>
                                                 </label>
                                                 <input type="text" id="colorPicker" class="aacb_form-control aacb_h-60px" name="triggerBtnBg" value="<?php if(isset($GLOBALS['aacb_siteOptions']->triggerBtnBg)){ echo $GLOBALS['aacb_siteOptions']->triggerBtnBg; } else { echo "#2b446d"; } ?>" placeholder=""/>
-                                        </div>
+                                            </div>
 
-                                        <div class="aacb-col-6">
+                                            <div class="aacb-col-6">
                                                 <label for="kt_docs_select2_icon" class="mb-2">Choose Icon</label>
                                                 <select class="form-select form-select-transparent aacb_h-60px" name="triggerSVG" id="kt_docs_select2_icon" >
-                                                        <option <?php if($GLOBALS['aacb_siteOptions']->triggerSVG == 'Default'){?>selected<?php } ?> value="Default" data-kt-select2-icon="Default"></option>
-                                                        <option <?php if($GLOBALS['aacb_siteOptions']->triggerSVG == 'Alt'){?>selected<?php } ?> value="Alt" data-kt-select2-icon="Alt"></option>
-                                                        <option <?php if($GLOBALS['aacb_siteOptions']->triggerSVG == 'Adjust'){?>selected<?php } ?> value="Adjust" data-kt-select2-icon="Adjust"></option>
-                                                        <option <?php if($GLOBALS['aacb_siteOptions']->triggerSVG == 'Chair2'){?>selected<?php } ?> value="Chair2" data-kt-select2-icon="Chair2"></option>
-                                                        <option <?php if($GLOBALS['aacb_siteOptions']->triggerSVG == 'Chair3'){?>selected<?php } ?> value="Chair3" data-kt-select2-icon="Chair3"></option>
-                                                        <option <?php if($GLOBALS['aacb_siteOptions']->triggerSVG == 'Heart'){?>selected<?php } ?> value="Heart" data-kt-select2-icon="Heart"></option>
-                                                        <option <?php if($GLOBALS['aacb_siteOptions']->triggerSVG == 'Braille'){?>selected<?php } ?> value="Braille" data-kt-select2-icon="Braille"></option>
-                                                        <option <?php if($GLOBALS['aacb_siteOptions']->triggerSVG == 'Blind'){?>selected<?php } ?> value="Blind" data-kt-select2-icon="Blind"></option>
-                                                        <option <?php if($GLOBALS['aacb_siteOptions']->triggerSVG == 'Eye'){?>selected<?php } ?> value="Eye" data-kt-select2-icon="Eye"></option>
-                                                        <option <?php if($GLOBALS['aacb_siteOptions']->triggerSVG == 'Globe'){?>selected<?php } ?> value="Globe" data-kt-select2-icon="Globe"></option>
-                                                        <option <?php if($GLOBALS['aacb_siteOptions']->triggerSVG == 'Access'){?>selected<?php } ?> value="Access" data-kt-select2-icon="Access"></option>
-                                                        <option <?php if($GLOBALS['aacb_siteOptions']->triggerSVG == 'Alt2'){?>selected<?php } ?> value="Alt2" data-kt-select2-icon="Alt2"></option>
-                                                        <option <?php if($GLOBALS['aacb_siteOptions']->triggerSVG == 'Cogs'){?>selected<?php } ?> value="Cogs" data-kt-select2-icon="Cogs"></option>
-                                                        <option <?php if($GLOBALS['aacb_siteOptions']->triggerSVG == 'Cane'){?>selected<?php } ?> value="Cane" data-kt-select2-icon="Cane"></option>
+                                                    <option <?php if($GLOBALS['aacb_siteOptions']->triggerSVG == 'Default'){?>selected<?php } ?> value="Default" data-kt-select2-icon="Default"></option>
+                                                    <option <?php if($GLOBALS['aacb_siteOptions']->triggerSVG == 'Alt'){?>selected<?php } ?> value="Alt" data-kt-select2-icon="Alt"></option>
+                                                    <option <?php if($GLOBALS['aacb_siteOptions']->triggerSVG == 'Adjust'){?>selected<?php } ?> value="Adjust" data-kt-select2-icon="Adjust"></option>
+                                                    <option <?php if($GLOBALS['aacb_siteOptions']->triggerSVG == 'Chair2'){?>selected<?php } ?> value="Chair2" data-kt-select2-icon="Chair2"></option>
+                                                    <option <?php if($GLOBALS['aacb_siteOptions']->triggerSVG == 'Chair3'){?>selected<?php } ?> value="Chair3" data-kt-select2-icon="Chair3"></option>
+                                                    <option <?php if($GLOBALS['aacb_siteOptions']->triggerSVG == 'Heart'){?>selected<?php } ?> value="Heart" data-kt-select2-icon="Heart"></option>
+                                                    <option <?php if($GLOBALS['aacb_siteOptions']->triggerSVG == 'Braille'){?>selected<?php } ?> value="Braille" data-kt-select2-icon="Braille"></option>
+                                                    <option <?php if($GLOBALS['aacb_siteOptions']->triggerSVG == 'Blind'){?>selected<?php } ?> value="Blind" data-kt-select2-icon="Blind"></option>
+                                                    <option <?php if($GLOBALS['aacb_siteOptions']->triggerSVG == 'Eye'){?>selected<?php } ?> value="Eye" data-kt-select2-icon="Eye"></option>
+                                                    <option <?php if($GLOBALS['aacb_siteOptions']->triggerSVG == 'Globe'){?>selected<?php } ?> value="Globe" data-kt-select2-icon="Globe"></option>
+                                                    <option <?php if($GLOBALS['aacb_siteOptions']->triggerSVG == 'Access'){?>selected<?php } ?> value="Access" data-kt-select2-icon="Access"></option>
+                                                    <option <?php if($GLOBALS['aacb_siteOptions']->triggerSVG == 'Alt2'){?>selected<?php } ?> value="Alt2" data-kt-select2-icon="Alt2"></option>
+                                                    <option <?php if($GLOBALS['aacb_siteOptions']->triggerSVG == 'Cogs'){?>selected<?php } ?> value="Cogs" data-kt-select2-icon="Cogs"></option>
+                                                    <option <?php if($GLOBALS['aacb_siteOptions']->triggerSVG == 'Cane'){?>selected<?php } ?> value="Cane" data-kt-select2-icon="Cane"></option>
                                                 </select>
+                                            </div>
                                         </div>
-                                    </div>
 
-                                    <div class="aacb_row form-group">
-                                        <div class="aacb-col-6">
-                                            <label class="mb-2" >Choose Widget Size</label>
-                                            <select class="form-select" id="sizeSelect" data-control="select2" name="triggerBtnSize" data-hide-search="true" data-placeholder="Choose Widget Size">
-                                                <option <?php if($GLOBALS['aacb_siteOptions']->triggerBtnSize == '40'){?>selected<?php } ?> value="40">Small</option>
-                                                <option <?php if($GLOBALS['aacb_siteOptions']->triggerBtnSize == '55'){?>selected<?php } elseif (!isset($GLOBALS['aacb_siteOptions']->triggerBtnSize)) { ?>selected<?php } ?> value="55" >Medium (Default)</option>
-                                                <option <?php if($GLOBALS['aacb_siteOptions']->triggerBtnSize == '80'){?>selected<?php } ?> value="80">Large</option>
-                                            </select>
+                                        <div class="aacb_row form-group">
+                                            <div class="aacb-col-6">
+                                                <label class="mb-2" >Choose Widget Size</label>
+                                                <select class="form-select" id="sizeSelect" data-control="select2" name="triggerBtnSize" data-hide-search="true" data-placeholder="Choose Widget Size">
+                                                    <option <?php if($GLOBALS['aacb_siteOptions']->triggerBtnSize == '40'){?>selected<?php } ?> value="40">Small</option>
+                                                    <option <?php if($GLOBALS['aacb_siteOptions']->triggerBtnSize == '55'){?>selected<?php } elseif (!isset($GLOBALS['aacb_siteOptions']->triggerBtnSize)) { ?>selected<?php } ?> value="55" >Medium (Default)</option>
+                                                    <option <?php if($GLOBALS['aacb_siteOptions']->triggerBtnSize == '80'){?>selected<?php } ?> value="80">Large</option>
+                                                </select>
+                                            </div>
+                                            <div class="aacb-col-6">
+                                                <label for="buttonPosition">Choose Widget Position</label>
+                                                <select id="buttonPosition" name="buttonPosition">
+                                                    <option value="bottom-right" <?php if($GLOBALS['aacb_siteOptions']->buttonPosition == 'bottom-right'){?>selected<?php } ?>>Bottom Right</option>
+                                                    <option value="right-center" <?php if($GLOBALS['aacb_siteOptions']->buttonPosition == 'right-center'){?>selected<?php } ?>>Middle Right</option>
+                                                    <option value="top-right" <?php if($GLOBALS['aacb_siteOptions']->buttonPosition == 'top-right'){?>selected<?php } ?>>Top Right</option>
+                                                    <option value="bottom-center" <?php if($GLOBALS['aacb_siteOptions']->buttonPosition == 'bottom-center'){?>selected<?php } ?>>Bottom Center</option>
+                                                    <option value="bottom-left" <?php if($GLOBALS['aacb_siteOptions']->buttonPosition == 'bottom-left'){?>selected<?php } ?>>Bottom Left</option>
+                                                    <option value="left-center" <?php if($GLOBALS['aacb_siteOptions']->buttonPosition == 'left-center'){?>selected<?php } ?>>Middle Left</option>
+                                                    <option value="top-left" <?php if($GLOBALS['aacb_siteOptions']->buttonPosition == 'top-left'){?>selected<?php } ?>>Top Left</option>
+                                                </select><br />
+                                            </div>
                                         </div>
-                                        <div class="aacb-col-6">
-                                            <label for="buttonPosition">Choose Widget Position</label>
-                                            <select id="buttonPosition" name="buttonPosition">
-                                                <option value="bottom-right" <?php if($GLOBALS['aacb_siteOptions']->buttonPosition == 'bottom-right'){?>selected<?php } ?>>Bottom Right</option>
-                                                <option value="right-center" <?php if($GLOBALS['aacb_siteOptions']->buttonPosition == 'right-center'){?>selected<?php } ?>>Middle Right</option>
-                                                <option value="top-right" <?php if($GLOBALS['aacb_siteOptions']->buttonPosition == 'top-right'){?>selected<?php } ?>>Top Right</option>
-                                                <option value="bottom-center" <?php if($GLOBALS['aacb_siteOptions']->buttonPosition == 'bottom-center'){?>selected<?php } ?>>Bottom Center</option>
-                                                <option value="bottom-left" <?php if($GLOBALS['aacb_siteOptions']->buttonPosition == 'bottom-left'){?>selected<?php } ?>>Bottom Left</option>
-                                                <option value="left-center" <?php if($GLOBALS['aacb_siteOptions']->buttonPosition == 'left-center'){?>selected<?php } ?>>Middle Left</option>
-                                                <option value="top-left" <?php if($GLOBALS['aacb_siteOptions']->buttonPosition == 'top-left'){?>selected<?php } ?>>Top Left</option>
-                                            </select><br />
+                                        <div class="aacb_row form-group">
+                                            <div class="aacb-col-6">
+                                                <label class="mb-2" >Choose Widget Shape</label>
+                                                <select class="form-select" id="shapeSelect" data-control="select2" name="triggerBtnRadius" data-hide-search="true" data-placeholder="Choose Widget Shape">
+                                                    <option <?php if($GLOBALS['aacb_siteOptions']->triggerBtnRadius == '50'){?>selected<?php } elseif (!isset($GLOBALS['aacb_siteOptions']->triggerBtnRadius)) { ?>selected<?php } ?> value="50" >Circle</option>
+                                                    <option <?php if($GLOBALS['aacb_siteOptions']->triggerBtnRadius == '0'){?>selected<?php } ?> value="0">Square</option>
+                                                </select>
+                                            </div>
+                                            <div class="aacb-col-6">
+                                                <label for="buttonPosition">Choose Widget Position</label>
+                                                <label class="mb-2" >Remove AllAccessible Branding</label>
+                                                <select class="form-select" data-control="select2" name="isWhitelabel" id="isWhitelabel" data-hide-search="true" data-placeholder="Remove Branding" >
+                                                    <option value=""></option>
+                                                    <option value="false" <?php if(!$GLOBALS['aacb_siteOptions']->isWhitelabel){?>selected<?php } elseif(!isset($GLOBALS['aacb_siteOptions']->isWhitelabel)){?>selected<?php } ?>>Branding Visible</option>
+                                                    <option value="true" <?php if($GLOBALS['aacb_siteOptions']->isWhitelabel){?>selected<?php } ?>>Branding Removed</option>
+                                                </select>
+                                                <br />
+                                            </div>
                                         </div>
-                                    </div>
-                                    <input class="btn btn-primary" id="aacb-save-opt-btn" type="submit" value="Save Settings">
-                                </form>
-                                <div class="aacb_message" id="aacb_message"></div>
-                            </div>
+                                        <input class="btn btn-primary" id="aacb-save-opt-btn" type="submit" value="Save Settings">
+                                    </form>
+                                    <div class="aacb_message" id="aacb_message"></div>
+                                </div>
                             <?php } else { ?>
                                 <p>You may need to reload this page if your widget options are not visible</p>
                             <?php } ?>
-                            
+
                         <?php } ?>
                     </div>
                     <div class="aacb_row">
-                    <p style="padding-top:40px;"><strong><?php echo AACB_NAME; ?></strong> <i>Version <?php echo AACB_VERSION; ?></i><br />
-                        Need Help? <a href="<?php echo AACB_SUPPORT; ?>" target="_blank">Contact Us</a></p>
+                        <p style="padding-top:40px;"><strong><?php echo AACB_NAME; ?></strong> <i>Version <?php echo AACB_VERSION; ?></i><br />
+                            Need Help? <a href="<?php echo AACB_SUPPORT; ?>" target="_blank">Contact Us</a></p>
                     </div>
                 </div>
                 <script>
@@ -128,28 +152,13 @@
                             Access: '<svg style="padding:10px;" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Pro 6.2.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license (Commercial License) Copyright 2022 Fonticons, Inc. --><path d="M512 256c0 141.4-114.6 256-256 256S0 397.4 0 256S114.6 0 256 0S512 114.6 512 256zM161.5 169.9c-12.2-5.2-26.3 .4-31.5 12.6s.4 26.3 12.6 31.5l11.9 5.1c17.3 7.4 35.2 12.9 53.6 16.3v50.1c0 4.3-.7 8.6-2.1 12.6l-28.7 86.1c-4.2 12.6 2.6 26.2 15.2 30.4s26.2-2.6 30.4-15.2l24.4-73.2c1.3-3.8 4.8-6.4 8.8-6.4s7.6 2.6 8.8 6.4l24.4 73.2c4.2 12.6 17.8 19.4 30.4 15.2s19.4-17.8 15.2-30.4l-28.7-86.1c-1.4-4.1-2.1-8.3-2.1-12.6V235.5c18.4-3.5 36.3-8.9 53.6-16.3l11.9-5.1c12.2-5.2 17.8-19.3 12.6-31.5s-19.3-17.8-31.5-12.6L338.7 175c-26.1 11.2-54.2 17-82.7 17s-56.5-5.8-82.7-17l-11.9-5.1zM256 160c22.1 0 40-17.9 40-40s-17.9-40-40-40s-40 17.9-40 40s17.9 40 40 40z"/></svg>',
                             Cane: '<svg style="padding:10px;" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Pro 6.2.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license (Commercial License) Copyright 2022 Fonticons, Inc. --><path d="M176 96c26.5 0 48-21.5 48-48s-21.5-48-48-48s-48 21.5-48 48s21.5 48 48 48zm-8.4 32c-36.4 0-69.6 20.5-85.9 53.1L35.4 273.7c-7.9 15.8-1.5 35 14.3 42.9s35 1.5 42.9-14.3L128 231.6v43.2c0 17 6.7 33.3 18.7 45.3L224 397.3V480c0 17.7 14.3 32 32 32s32-14.3 32-32V390.6c0-12.7-5.1-24.9-14.1-33.9L224 306.7V213.3l70.4 93.9c10.6 14.1 30.7 17 44.8 6.4s17-30.7 6.4-44.8L268.8 166.4C250.7 142.2 222.2 128 192 128H167.6zM128.3 346.8L97 472.2c-4.3 17.1 6.1 34.5 23.3 38.8s34.5-6.1 38.8-23.3l22-88.2-52.8-52.8zM450.8 505.1c5 7.3 15 9.1 22.3 4s9.1-15 4-22.3L358.9 316.1c-2.8 3.8-6.1 7.3-10.1 10.3c-5 3.8-10.5 6.4-16.2 7.9L450.8 505.1z"/></svg>',
                         }
-                        //
-                        //
-                        //// {% if subdomain.options and subdomain.options.triggerBtnRadius is defined %}
-                        ////
-                        //// {% if subdomain.options.triggerBtnRadius == "50" %}
-                        let selectedType = 1;
-                        //// {% else  %}
-                        //// let selectedType = 2;
-                        //// {% endif  %}
-                        ////
-                        //// {% else  %}
-                        //// let selectedType = 1;
-                        //// {% endif %}
-                        //
+
+                        let selectedType = $('#shapeSelect').val();
                         let selectedIcon = $('#kt_docs_select2_icon').val();
                         let selectedColor = $('#colorPicker').val();
                         let selectedSize = $('#sizeSelect').val();
                         let selectedPosition = $('#buttonPosition').val();
                         let isWhitelabel = $('#isWhitelabel').val();
-                        //
-                        $('.aacb_btn-type').find('i').addClass('hide');
-                        $('.aacb_btn-type[data-type="' + selectedType + '"]').find('i').removeClass('hide')
 
                         $("#colorPicker").spectrum({
                             color: selectedColor,
@@ -189,19 +198,12 @@
                             templateResult: iconSelect
                         });
 
-                        $('#kt_docs_select2_icon, #sizeSelect, #buttonPosition, #isWhitelabel').change(function () {
+                        $('#kt_docs_select2_icon, #sizeSelect, #buttonPosition, #shapeSelect, #isWhitelabel').change(function () {
                             selectedIcon = $('#kt_docs_select2_icon').val();
-
+                            selectedType = $('#shapeSelect').val();
                             selectedSize = $('#sizeSelect').val()
                             selectedPosition = $('#buttonPosition').val()
                             isWhitelabel = $('#isWhitelabel').val()
-                            runPreview();
-                        })
-
-                        $('.aacb_btn-type').click(function () {
-                            selectedType = $(this).data('type');
-                            $('.aacb_btn-type').find('i').addClass('hide')
-                            $(this).find('i').removeClass('hide')
                             runPreview();
                         })
 
@@ -275,42 +277,11 @@
                                 width: selectedSize + 'px',
                                 borderColor: selectedColor,
                                 background: selectedColor,
-                                borderRadius: selectedType === 1 ? "50px" : "0",
+                                borderRadius: selectedType + 'px',
                             })
 
                         }
 
-                        $('#saveOptions').click(function () {
-                            const $this = $(this)
-                            $this.attr('data-kt-indicator', 'on');
-                            $this.attr('disabled', true);
-
-                            $.ajax({
-                                url: "{{ path('save_site_options', {id: subdomain.id }) }}",
-                                method: 'POST',
-                                headers: {'Content-Type': 'application/json'},
-                                data: JSON.stringify({
-                                    DEBUG: false,
-                                    triggerBtnBg: selectedColor,
-                                    triggerBtnRadius: selectedType === 1 ? "50" : "0",
-                                    triggerBtnSize: selectedSize,
-                                    buttonPosition: selectedPosition,
-                                    triggerSVG: $('#kt_docs_select2_icon').val(),
-                                    isWhitelabel: (isWhitelabel === 'true')
-                                }),
-                                success: function (response) {
-                                    $this.removeAttr('data-kt-indicator');
-                                    $this.attr('disabled', false);
-                                    // let successToast = document.getElementById('successToast');
-                                    // let toast = new bootstrap.Toast(successToast);
-                                    // toast.show();
-                                },
-                                error: function (XMLHttpRequest, textStatus, errorThrown) {
-                                    console.log(arguments);
-                                },
-                            });
-
-                        })
 
                         runPreview();
                     });
