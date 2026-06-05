@@ -5,7 +5,7 @@ Contributors: allaccessible
 Tags: accessibility, wcag, ada, section 508, accessible, wp accessibility, eaa, wcag compliance, ada compliance, accessibility widget
 Requires at least: 5.0
 Tested up to: 6.8.2
-Stable tag: 2.0.0
+Stable tag: 2.0.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -166,6 +166,14 @@ Our goal is to simplify content management between both platforms. Please share 
 6. Verify the plugin is working on the homepage of the website.
 
 == Changelog ==
+
+= 2.0.1 =
+* Enhanced onboarding wizard with existing account linking via email
+* Added "Link Existing Account" flow for users with existing AllAccessible accounts
+* Improved button styling throughout wizard with icons and better hover effects
+* Fixed tier management: Tier now always fetched from API instead of stored locally
+* Automatic tier updates when upgrading from free to paid plans
+* Backend automatically handles new account creation or existing account linking
 
 = 2.0.0 =
 * **Major Release**: Complete plugin modernization with 5 phases of enhancements

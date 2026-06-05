@@ -278,9 +278,6 @@ function aacb_render_widget_customizer($site_options, $widget_settings_url) {
                                     <!-- Icon SVG will be inserted by JavaScript -->
                                 </div>
                             </div>
-                            <div class="aacx-absolute aacx-bottom-4 aacx-left-4 aacx-text-xs aacx-text-aacx-slate-500 aacx-bg-white aacx-px-3 aacx-py-1.5 aacx-rounded aacx-shadow-md">
-                                <?php _e('Updates live', 'allaccessible'); ?>
-                            </div>
                         </div>
                         <p class="aacx-text-xs aacx-text-center aacx-text-aacx-slate-500 aacx-mt-3">
                             <?php _e('See how your widget will look', 'allaccessible'); ?>

@@ -381,29 +381,44 @@ class AllAccessible_ApiClient {
     /**
      * Get current subscription tier from API
      *
-     * @return string Subscription tier: 'free', 'legacy', 'starter', 'enterprise'
+     * Always fetches tier from /validate API endpoint to ensure tier updates
+     * (free → paid) are reflected immediately without WordPress option storage.
+     *
+     * @return string Subscription tier: 'free', 'trial', 'starter', 'legacy', 'enterprise'
      */
     public function get_subscription_tier() {
         $site_options = $this->get_site_options();
 
         if (is_wp_error($site_options)) {
-            // Fallback to WordPress stored tier
-            return get_option('aacb_account_tier', 'free');
+            error_log('AllAccessible - API Error getting tier: ' . $site_options->get_error_message());
+            // Only fallback to 'free' if API is completely unavailable
+            // This ensures we don't serve wrong tier if API is temporarily down
+            return 'free';
         }
 
-        // Extract tier from /validate response
+        // Extract tier from _meta.pricingTier (correct location in API response)
+        if (isset($site_options->_meta->pricingTier)) {
+            $tier = $site_options->_meta->pricingTier;
+            error_log('AllAccessible - Tier from API: ' . $tier);
+            return $tier;
+        }
+
+        // Fallback: Old location (top-level tier field)
         if (isset($site_options->tier)) {
-            return $site_options->tier;
+            $tier = $site_options->tier;
+            error_log('AllAccessible - Tier from API (legacy field): ' . $tier);
+            return $tier;
         }
 
-        // Final fallback
-        return get_option('aacb_account_tier', 'free');
+        // If API returned but no tier field, default to free
+        error_log('AllAccessible - No tier in API response, defaulting to free');
+        return 'free';
     }
 
     /**
      * Check if account is paid (from /validate response)
      *
-     * @return bool True if paid subscription
+     * @return bool True if paid subscription (starter, enterprise, legacy, or trial)
      */
     public function is_paid_account() {
         $site_options = $this->get_site_options();
@@ -412,14 +427,14 @@ class AllAccessible_ApiClient {
             return false;
         }
 
-        // Check paid field from /validate
+        // Primary check: paid field from /validate
         if (isset($site_options->paid)) {
             return (bool) $site_options->paid;
         }
 
-        // Fallback: Check tier
+        // Fallback: Check tier (includes trial as paid for feature access)
         $tier = $this->get_subscription_tier();
-        return in_array($tier, array('starter', 'enterprise', 'legacy'));
+        return in_array($tier, array('starter', 'enterprise', 'legacy', 'trial'));
     }
 
     /**

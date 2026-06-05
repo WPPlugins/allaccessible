@@ -3,7 +3,7 @@
 Plugin Name: AllAccessible
 Plugin URI: https://www.allaccessible.org/platform/wordpress/
 Description: Unlock true digital accessibility with AllAccessible - a comprehensive WordPress plugin driving your website towards WCAG/ADA compliance. Empower your users with a fully customizable accessibility widget, and enhance their experience with our premium AI-powered features.
-Version: 2.0.0
+Version: 2.0.1
 Requires PHP: 7
 Author: AllAccessible Team
 Author URI: https://www.allaccessible.org/
@@ -58,8 +58,9 @@ require_once plugin_dir_path(__FILE__) . 'inc/DashboardLayout.php';
 
 // API Integration (Premium Features)
 require_once plugin_dir_path(__FILE__) . 'inc/api/ApiClient.php';
-// require_once plugin_dir_path(__FILE__) . 'inc/api/RestController.php';
-// require_once plugin_dir_path(__FILE__) . 'inc/EditorMetaBox.php';
+// require_once plugin_dir_path(__FILE__) . 'inc/api/RestController.php'; // Disabled - Page scores feature hidden for now
+// require_once plugin_dir_path(__FILE__) . 'inc/EditorMetaBox.php'; // Disabled - Page scores feature hidden for now
+
 
 /**
  * Load translations
@@ -114,11 +115,9 @@ function AllAccessible_save_settings() {
         $account_id = sanitize_text_field($_POST['aacb_accountID']);
         update_option('aacb_accountID', $account_id);
 
-        // Save tier if provided (from wizard)
-        if (isset($_POST['aacb_account_tier'])) {
-            $tier = sanitize_text_field($_POST['aacb_account_tier']);
-            update_option('aacb_account_tier', $tier);
-        }
+        // Note: Tier is no longer stored in WordPress options
+        // It's always fetched fresh from the /validate API endpoint
+        // This ensures tier updates (free → paid) are reflected immediately
 
         wp_send_json_success(array('message' => __('Account settings saved successfully', 'allaccessible')));
     }

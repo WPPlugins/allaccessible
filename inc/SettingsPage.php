@@ -120,8 +120,14 @@ class AllAccessible_SettingsPage {
             // Get site validation data (tier, limits, usage, config)
             $site_options = $api_client->get_site_options();
 
+            // Debug: Log what API returned
+            error_log('AllAccessible Debug - API Response: ' . print_r($site_options, true));
+
             // Get current subscription tier from /validate
             $account_tier = $api_client->get_subscription_tier();
+
+            // Debug: Log detected tier
+            error_log('AllAccessible Debug - Detected Tier: ' . $account_tier);
 
             // Check if paid account
             $is_paid = $api_client->is_paid_account();

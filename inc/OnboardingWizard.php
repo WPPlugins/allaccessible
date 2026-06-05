@@ -130,8 +130,19 @@ class AllAccessible_OnboardingWizard {
                             <?php _e('Choose Your Plan', 'allaccessible'); ?>
                         </h2>
                         <p class="aacx-text-aacx-slate-600 aacx-text-center aacx-mb-10">
-                            <?php _e('Both plans require an email address to get started', 'allaccessible'); ?>
+                            <?php _e('Enter your email to create a new account or link to an existing one', 'allaccessible'); ?>
                         </p>
+
+                        <div class="aacx-text-center aacx-mb-6">
+                            <button
+                                onclick="aacbWizardNext(4)"
+                                class="aacx-inline-flex aacx-items-center aacx-px-6 aacx-py-3 aacx-bg-aacx-slate-100 aacx-text-aacx-primary-600 aacx-rounded-lg aacx-font-semibold aacx-text-base hover:aacx-bg-aacx-primary-50 hover:aacx-text-aacx-primary-700 aacx-transition-all aacx-duration-200 aacx-shadow-sm hover:aacx-shadow-md">
+                                <svg class="aacx-w-5 aacx-h-5 aacx-mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"/>
+                                </svg>
+                                <?php _e('Already have an account? Link it here', 'allaccessible'); ?>
+                            </button>
+                        </div>
 
                         <div class="aacx-grid aacx-grid-cols-1 md:aacx-grid-cols-2 aacx-gap-8 aacx-mb-8">
 
@@ -231,22 +242,25 @@ class AllAccessible_OnboardingWizard {
                             </div>
                         </div>
 
-                        <div class="aacx-text-center">
+                        <div class="aacx-text-center aacx-mt-6">
                             <button
                                 onclick="aacbWizardBack(1)"
-                                class="aacx-text-aacx-slate-600 hover:aacx-text-aacx-slate-900 aacx-transition-colors aacx-font-medium">
-                                ← <?php _e('Back', 'allaccessible'); ?>
+                                class="aacx-inline-flex aacx-items-center aacx-px-4 aacx-py-2 aacx-text-aacx-slate-600 hover:aacx-text-aacx-slate-900 aacx-transition-colors aacx-font-medium aacx-rounded-lg hover:aacx-bg-aacx-slate-100">
+                                <svg class="aacx-w-4 aacx-h-4 aacx-mr-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"/>
+                                </svg>
+                                <?php _e('Back', 'allaccessible'); ?>
                             </button>
                         </div>
                     </div>
 
-                    <!-- Step 3: Email Capture -->
+                    <!-- Step 3: Email Capture (New Account) -->
                     <div id="wizard-step-3" class="wizard-step aacx-hidden aacx-bg-white aacx-rounded-2xl aacx-shadow-2xl aacx-p-12">
                         <h2 class="aacx-text-4xl aacx-font-bold aacx-text-aacx-slate-900 aacx-mb-2 aacx-text-center">
                             <span id="wizard-plan-title"><?php _e('Create Your Account', 'allaccessible'); ?></span>
                         </h2>
                         <p class="aacx-text-aacx-slate-600 aacx-text-center aacx-mb-10">
-                            <?php _e('Enter your email to get started', 'allaccessible'); ?>
+                            <?php _e('We\'ll create a new account or link to your existing one', 'allaccessible'); ?>
                         </p>
 
                         <form id="aacb-wizard-form" class="aacx-max-w-md aacx-mx-auto">
@@ -309,8 +323,83 @@ class AllAccessible_OnboardingWizard {
                         <div class="aacx-text-center aacx-mt-6">
                             <button
                                 onclick="aacbWizardBack(2)"
-                                class="aacx-text-aacx-slate-600 hover:aacx-text-aacx-slate-900 aacx-transition-colors aacx-font-medium">
-                                ← <?php _e('Back', 'allaccessible'); ?>
+                                class="aacx-inline-flex aacx-items-center aacx-px-4 aacx-py-2 aacx-text-aacx-slate-600 hover:aacx-text-aacx-slate-900 aacx-transition-colors aacx-font-medium aacx-rounded-lg hover:aacx-bg-aacx-slate-100">
+                                <svg class="aacx-w-4 aacx-h-4 aacx-mr-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"/>
+                                </svg>
+                                <?php _e('Back', 'allaccessible'); ?>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Step 4: Link Existing Account -->
+                    <div id="wizard-step-4" class="wizard-step aacx-hidden aacx-bg-white aacx-rounded-2xl aacx-shadow-2xl aacx-p-12">
+                        <h2 class="aacx-text-4xl aacx-font-bold aacx-text-aacx-slate-900 aacx-mb-2 aacx-text-center">
+                            <?php _e('Link Your Account', 'allaccessible'); ?>
+                        </h2>
+                        <p class="aacx-text-aacx-slate-600 aacx-text-center aacx-mb-10">
+                            <?php _e('Enter the email address associated with your AllAccessible account', 'allaccessible'); ?>
+                        </p>
+
+                        <form id="aacb-existing-account-form" class="aacx-max-w-md aacx-mx-auto">
+                            <input type="hidden" name="site_url" value="<?php echo esc_url($site_url); ?>">
+
+                            <div class="aacx-mb-6">
+                                <label class="aacx-block aacx-text-sm aacx-font-bold aacx-text-aacx-slate-700 aacx-mb-2">
+                                    <?php _e('Your Email', 'allaccessible'); ?>
+                                </label>
+                                <input
+                                    type="email"
+                                    name="email"
+                                    id="existing-account-email"
+                                    class="aacx-w-full aacx-px-4 aacx-py-3 aacx-border-2 aacx-border-aacx-slate-300 aacx-rounded-lg focus:aacx-border-aacx-primary-600 focus:aacx-outline-none aacx-transition-colors aacx-text-base"
+                                    value="<?php echo esc_attr($admin_email); ?>"
+                                    required
+                                    placeholder="you@example.com"
+                                >
+                            </div>
+
+                            <div class="aacx-bg-aacx-blue-50 aacx-border aacx-border-aacx-blue-200 aacx-rounded-lg aacx-p-4 aacx-mb-6">
+                                <div class="aacx-flex aacx-items-start">
+                                    <svg class="aacx-h-5 aacx-w-5 aacx-text-aacx-blue-600 aacx-mr-2 aacx-mt-0.5 aacx-flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                                        <path fill-rule="evenodd" d="M18 10a8 8 0 11-16 0 8 8 0 0116 0zm-7-4a1 1 0 11-2 0 1 1 0 012 0zM9 9a1 1 0 000 2v3a1 1 0 001 1h1a1 1 0 100-2v-3a1 1 0 00-1-1H9z"/>
+                                    </svg>
+                                    <div class="aacx-text-sm aacx-text-aacx-slate-700">
+                                        <p>
+                                            ✓ <?php _e('We\'ll link this WordPress site to your existing account', 'allaccessible'); ?><br>
+                                            ✓ <?php _e('Your current tier and settings will be preserved', 'allaccessible'); ?><br>
+                                            ✓ <?php _e('The widget will activate with your existing configuration', 'allaccessible'); ?>
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <button
+                                type="submit"
+                                id="existing-account-submit-btn"
+                                class="aacx-w-full aacx-px-8 aacx-py-4 aacx-bg-aacx-primary-600 aacx-text-white aacx-rounded-xl aacx-font-bold aacx-text-lg aacx-shadow-xl hover:aacx-bg-aacx-primary-700 hover:aacx-shadow-2xl hover:-aacx-translate-y-1 aacx-transition-all aacx-duration-200">
+                                <?php _e('Link Account', 'allaccessible'); ?> →
+                            </button>
+
+                            <div id="existing-account-loading" class="aacx-hidden aacx-text-center aacx-mt-4">
+                                <svg class="aacx-animate-spin aacx-h-8 aacx-w-8 aacx-text-aacx-primary-600 aacx-mx-auto" fill="none" viewBox="0 0 24 24">
+                                    <circle class="aacx-opacity-25" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4"></circle>
+                                    <path class="aacx-opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4zm2 5.291A7.962 7.962 0 014 12H0c0 3.042 1.135 5.824 3 7.938l3-2.647z"></path>
+                                </svg>
+                                <p class="aacx-text-aacx-slate-600 aacx-mt-2"><?php _e('Linking your account...', 'allaccessible'); ?></p>
+                            </div>
+
+                            <div id="existing-account-error" class="aacx-hidden aacx-mt-4 aacx-p-4 aacx-bg-red-50 aacx-border aacx-border-red-200 aacx-rounded-lg aacx-text-red-700"></div>
+                        </form>
+
+                        <div class="aacx-text-center aacx-mt-6">
+                            <button
+                                onclick="aacbWizardBack(2)"
+                                class="aacx-inline-flex aacx-items-center aacx-px-4 aacx-py-2 aacx-text-aacx-slate-600 hover:aacx-text-aacx-slate-900 aacx-transition-colors aacx-font-medium aacx-rounded-lg hover:aacx-bg-aacx-slate-100">
+                                <svg class="aacx-w-4 aacx-h-4 aacx-mr-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"/>
+                                </svg>
+                                <?php _e('Back to Plan Selection', 'allaccessible'); ?>
                             </button>
                         </div>
                     </div>
@@ -338,7 +427,7 @@ class AllAccessible_OnboardingWizard {
                 selectedTier = tier;
                 $('#wizard-selected-tier').val(tier);
 
-                // Update step 3 UI
+                // Update step 3 UI (email capture)
                 if (tier === 'free') {
                     $('#wizard-plan-title').text('<?php esc_js(_e('Start Free Forever', 'allaccessible')); ?>');
                     $('#wizard-submit-text').text('<?php esc_js(_e('Activate Free Account', 'allaccessible')); ?>');
@@ -431,12 +520,11 @@ class AllAccessible_OnboardingWizard {
                             return;
                         }
 
-                        // Save accountID and tier via WordPress AJAX
-                        console.log('💾 Saving to WordPress...', {accountID, tier});
+                        // Save accountID via WordPress AJAX (tier will be fetched from API)
+                        console.log('💾 Saving to WordPress...', {accountID});
                         $.post(ajaxurl, {
                             action: 'AllAccessible_save_settings',
                             aacb_accountID: accountID,
-                            aacb_account_tier: tier,
                             _wpnonce: '<?php echo wp_create_nonce('allaccessible_save_settings'); ?>'
                         }, function(saveResponse) {
                             console.log('✅ WordPress Save Response:', saveResponse);
@@ -471,11 +559,10 @@ class AllAccessible_OnboardingWizard {
                                 const accountID = response.account || response.accountID || response.id || xhr.responseText;
                                 if (accountID && accountID.length > 5) {
                                     console.log('✅ Found accountID despite CORS:', accountID);
-                                    // Continue with saving
+                                    // Continue with saving (tier will be fetched from API)
                                     $.post(ajaxurl, {
                                         action: 'AllAccessible_save_settings',
                                         aacb_accountID: accountID,
-                                        aacb_account_tier: tier,
                                         _wpnonce: '<?php echo wp_create_nonce('allaccessible_save_settings'); ?>'
                                     }, function() {
                                         $.post(ajaxurl, {
@@ -499,6 +586,133 @@ class AllAccessible_OnboardingWizard {
                         $('#wizard-error').text(errorMsg).removeClass('aacx-hidden');
                         $('#wizard-loading').addClass('aacx-hidden');
                         $('#wizard-submit-btn').prop('disabled', false);
+                    }
+                });
+            });
+
+            // Existing account form submission (Step 4) - uses same add-site API
+            $('#aacb-existing-account-form').on('submit', function(e) {
+                e.preventDefault();
+
+                const email = $('#existing-account-email').val().trim();
+                const siteUrl = $('input[name="site_url"]', this).val();
+
+                if (!email) {
+                    $('#existing-account-error').text('<?php esc_js(_e('Please enter your email address', 'allaccessible')); ?>').removeClass('aacx-hidden');
+                    return;
+                }
+
+                console.log('🔗 AllAccessible: Linking existing account via add-site API:', {email, siteUrl});
+
+                // Show loading
+                $('#existing-account-submit-btn').prop('disabled', true);
+                $('#existing-account-loading').removeClass('aacx-hidden');
+                $('#existing-account-error').addClass('aacx-hidden');
+
+                // Call add-site API - backend will link to existing account if email exists
+                $.ajax({
+                    url: 'https://app.allaccessible.org/api/add-site',
+                    method: 'POST',
+                    contentType: 'application/json',
+                    dataType: 'text',
+                    data: JSON.stringify({
+                        email: email,
+                        url: siteUrl,
+                        tier: 'existing', // Signal this is linking existing account
+                        source: 'wordpress-v2-existing'
+                    }),
+                    success: function(responseText) {
+                        console.log('✅ API Response (raw):', responseText);
+
+                        let response;
+                        try {
+                            response = JSON.parse(responseText);
+                        } catch(e) {
+                            response = responseText;
+                        }
+
+                        console.log('✅ API Response (parsed):', response);
+
+                        if (response.error) {
+                            console.error('❌ API returned error:', response);
+                            $('#existing-account-error').text(response.errors || '<?php esc_js(_e('Could not find an account with this email. Please check and try again.', 'allaccessible')); ?>').removeClass('aacx-hidden');
+                            $('#existing-account-loading').addClass('aacx-hidden');
+                            $('#existing-account-submit-btn').prop('disabled', false);
+                            return;
+                        }
+
+                        // Extract accountID
+                        const accountID = response.account || response.accountID || response.id || responseText;
+                        console.log('💾 Account ID to save:', accountID);
+
+                        if (!accountID) {
+                            console.error('❌ No account ID in response');
+                            $('#existing-account-error').text('<?php esc_js(_e('Invalid response from server', 'allaccessible')); ?>').removeClass('aacx-hidden');
+                            $('#existing-account-loading').addClass('aacx-hidden');
+                            $('#existing-account-submit-btn').prop('disabled', false);
+                            return;
+                        }
+
+                        // Save accountID to WordPress (tier will be fetched from API)
+                        $.post(ajaxurl, {
+                            action: 'AllAccessible_save_settings',
+                            aacb_accountID: accountID,
+                            _wpnonce: '<?php echo wp_create_nonce('allaccessible_save_settings'); ?>'
+                        }, function(saveResponse) {
+                            console.log('✅ WordPress Save Response:', saveResponse);
+
+                            // Mark wizard as complete
+                            $.post(ajaxurl, {
+                                action: 'aacb_complete_wizard',
+                                nonce: '<?php echo wp_create_nonce('aacb_wizard_nonce'); ?>'
+                            }, function() {
+                                console.log('🎉 Existing account linked! Redirecting...');
+                                window.location.href = '<?php echo admin_url('admin.php?page=allaccessible&wizard=complete'); ?>';
+                            });
+                        }).fail(function(xhr, status, error) {
+                            console.error('❌ WordPress save failed:', {xhr, status, error});
+                            $('#existing-account-error').text('<?php esc_js(_e('Failed to save settings. Please try again.', 'allaccessible')); ?>').removeClass('aacx-hidden');
+                            $('#existing-account-loading').addClass('aacx-hidden');
+                            $('#existing-account-submit-btn').prop('disabled', false);
+                        });
+                    },
+                    error: function(xhr, status, error) {
+                        console.error('❌ API Error:', {xhr, status, error});
+
+                        // Try to handle CORS issues
+                        if (xhr.responseText) {
+                            console.log('⚠️  CORS issue detected, trying to parse response...');
+                            try {
+                                const response = JSON.parse(xhr.responseText);
+                                const accountID = response.account || response.accountID || response.id || xhr.responseText;
+                                if (accountID && accountID.length > 5) {
+                                    console.log('✅ Found accountID despite CORS:', accountID);
+                                    $.post(ajaxurl, {
+                                        action: 'AllAccessible_save_settings',
+                                        aacb_accountID: accountID,
+                                        _wpnonce: '<?php echo wp_create_nonce('allaccessible_save_settings'); ?>'
+                                    }, function() {
+                                        $.post(ajaxurl, {
+                                            action: 'aacb_complete_wizard',
+                                            nonce: '<?php echo wp_create_nonce('aacb_wizard_nonce'); ?>'
+                                        }, function() {
+                                            window.location.href = '<?php echo admin_url('admin.php?page=allaccessible&wizard=complete'); ?>';
+                                        });
+                                    });
+                                    return;
+                                }
+                            } catch(e) {
+                                console.error('Failed to parse error response:', e);
+                            }
+                        }
+
+                        let errorMsg = '<?php esc_js(_e('Could not connect to AllAccessible. Please try again.', 'allaccessible')); ?>';
+                        if (xhr.responseJSON && xhr.responseJSON.errors) {
+                            errorMsg = xhr.responseJSON.errors;
+                        }
+                        $('#existing-account-error').text(errorMsg).removeClass('aacx-hidden');
+                        $('#existing-account-loading').addClass('aacx-hidden');
+                        $('#existing-account-submit-btn').prop('disabled', false);
                     }
                 });
             });
