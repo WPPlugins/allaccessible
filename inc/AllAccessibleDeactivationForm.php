@@ -81,7 +81,7 @@ function get_default_reasons() {
         'found-better-plugin'		=> array(
             'option' => __('I found a better plugin', 'allaccessible'),
             'comment' => array(
-                'type' => 'texta',
+                'type' => 'textarea',
                 'text' => __('Can you please share the name of the other plugin?', 'allaccessible')
             )
         ),

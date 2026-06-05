@@ -4,8 +4,8 @@ Author URI: https://www.allaccessible.org/
 Contributors: allaccessible
 Tags: accessibility, wcag, ada, section 508, accessible, wp accessibility
 Requires at least: 5.0
-Tested up to: 6.4.1
-Stable tag: 1.3.3
+Tested up to: 6.6.1
+Stable tag: 1.3.4
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -149,6 +149,9 @@ Our goal is to simplify content management between both platforms. Please share 
 6. Verify the plugin is working on the homepage of the website. 
 
 == Changelog ==
+
+= 1.3.4 =
+* Tested compatibility with WP 6.6.1
 
 = 1.3.3 =
 * Added Polish Translation
