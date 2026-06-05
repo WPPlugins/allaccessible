@@ -1,5 +1,33 @@
 jQuery(document).ready(function ($) {
 
+    console.log($('#siteDetails'));
+
+    $('#AACB_optionsForm').on('keyup change paste', 'input, select, textarea', function(){
+        var $this = $(this);
+        $this.after('<span class="aacb_loader"></span>');
+        var id = $('#siteDetails').attr('data-siteid');
+        var obj = {};
+        var formData = new FormData($('#AACB_optionsForm')[0]);
+        for (var key of formData.keys()) {
+            obj[key] = formData.get(key);
+        }
+        var xhr = new XMLHttpRequest();
+        xhr.open("POST", 'https://app.allaccessible.org/api/save-site-options/'+id);
+
+        xhr.setRequestHeader("Accept", "application/json");
+        xhr.setRequestHeader("Content-Type", "application/json");
+
+        xhr.onreadystatechange = function () {
+            if (xhr.readyState === 4) {
+              $('.aacb_loader').hide();
+              $this.after('<span class="aacb_success"> Saved<div alt="f147" class="dashicons dashicons-yes"></div></a>');
+              $('.aacb_success').delay(3000).fadeOut(300);
+            } else {
+              $('.aacb_loader').hide();
+            }};
+        xhr.send(JSON.stringify(obj));
+
+    });
 
   /* update option meta */
   $('#AACB_accountForm').on('submit', function() {

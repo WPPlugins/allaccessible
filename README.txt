@@ -4,8 +4,8 @@ Author URI: https://www.allaccessible.org/
 Contributors: allaccessible
 Tags: accessibility, wcag, ada, section 508, blind users, deaf users, 
 Requires at least: 5.0
-Tested up to: 5.8.3
-Stable tag: 1.1.0
+Tested up to: 5.9
+Stable tag: 1.1.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -58,7 +58,10 @@ Our goal is to simplify content management between both platforms. Please share 
 
 == Changelog ==
 
-= 1.0 =
+= 1.1.1 =
+* Added widget positioning option.
+
+= 1.1.0 =
 * Improved signup flow.
 
 = 1.0 =
