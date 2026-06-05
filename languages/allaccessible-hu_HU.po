@@ -1,8 +1,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: AllAccessible\n"
-"POT-Creation-Date: 2023-02-28 21:34-0500\n"
-"PO-Revision-Date: 2023-02-28 21:51-0500\n"
+"POT-Creation-Date: 2023-03-02 10:02-0500\n"
+"PO-Revision-Date: 2023-03-02 10:05-0500\n"
 "Last-Translator: \n"
 "Language-Team: \n"
 "Language: hu\n"
@@ -25,46 +25,6 @@ msgstr ""
 msgid "Accessibility"
 msgstr "Hozzáférés"
 
-#: allaccessible.php:167
-msgid "Are you enjoying the AllAccessible Accessibility Plugin for WordPress?"
-msgstr "Élvezi az AllAccessible Accessibility Plugin for WordPress-t?"
-
-#: allaccessible.php:176
-msgid "Yes"
-msgstr "Igen"
-
-#: allaccessible.php:177
-msgid "No"
-msgstr "Nem"
-
-#: allaccessible.php:180 allaccessible.php:204 allaccessible.php:206
-msgid "Dismiss this notice"
-msgstr "Értesítés figyelmen kívül hagyása"
-
-#: allaccessible.php:204
-msgid "Would you like to provide more feedback about our plugin?"
-msgstr "Szeretne további visszajelzést adni a bővítményünkről?"
-
-#: allaccessible.php:204
-msgid "Yes, I would like to provide feedback"
-msgstr "Igen, szeretnék visszajelzést adni"
-
-#: allaccessible.php:206
-msgid ""
-"Glad to hear you are enjoying it. Would you consider leaving a positive "
-"review?"
-msgstr "Örülök, hogy élvezed. Megfontolná, hogy pozitív véleményt írjon?"
-
-#: allaccessible.php:206
-msgid ""
-"It really helps to support the plugin and help others to discover it too!"
-msgstr ""
-"Ez valóban segít a plugin támogatásában, és segít másoknak is felfedezni!"
-
-#: allaccessible.php:206
-msgid "Yes, I will write a positive review."
-msgstr "Igen, pozitív véleményt írok."
-
 #: inc/AllAccessibleSettings.php:15 inc/AllAccessibleSettings.php:21
 msgid "Plugin Configuration"
 msgstr "Bővítmény beállításai"
@@ -74,138 +34,150 @@ msgid "Let's make this WordPress Site Accessible"
 msgstr "Tegyük hozzáférhetővé ezt a WordPress webhelyet"
 
 #: inc/AllAccessibleSettings.php:22
-msgid "Let's make this WordPress Site AllAccessible"
-msgstr "Tegyük ezt a WordPress webhelyet AllAccessible-re"
+#, php-format
+msgid "Let's make this WordPress Site %s"
+msgstr "Legyen ez a WordPress oldal %s"
 
 #: inc/AllAccessibleSettings.php:29
+#, php-format
 msgid ""
 "Connect your account with your email in the form below. If you do not have "
-"an existing account, we will create a free 7 day trial for"
+"an existing account, we will create a free 7 day trial for %s."
 msgstr ""
-"Kapcsolja össze fiókját e-mail címével az alábbi űrlapon. Ha még nincs "
-"fiókja, létrehozunk egy ingyenes 7 napos próbaverziót"
+"Csatlakoztassa fiókját az alábbi űrlapon az e-mail címéhez. Ha nincs meglévő "
+"fiókja, létrehozunk egy ingyenes 7 napos próbaverziót %s."
 
 #: inc/AllAccessibleSettings.php:33
 msgid "Your Email"
 msgstr "Email címed"
 
 #: inc/AllAccessibleSettings.php:33
-msgid "(Used to manage your Account on "
-msgstr "(A fiók kezelésére szolgál "
+#, php-format
+msgid "(Used to manage your Account on %s)"
+msgstr "(Számlája kezelésére szolgál a %s oldalon)"
 
 #: inc/AllAccessibleSettings.php:37
 msgid "Connect"
 msgstr "Csatlakozás"
 
 #: inc/AllAccessibleSettings.php:40
-msgid "is connected to"
-msgstr "csatlakozik a következőhöz:"
+#, php-format
+msgid "%1$s is connected to %2$s with account ID %3$s"
+msgstr "%1$s kapcsolódik %2$s-hez %3$s számlaazonosítóval"
 
-#: inc/AllAccessibleSettings.php:40
-msgid "with account ID"
-msgstr "fiókazonosítóval"
-
-#: inc/AllAccessibleSettings.php:55
+#: inc/AllAccessibleSettings.php:61
 msgid "Choose Widget Color"
 msgstr "Válassza ki a Widget színét"
 
-#: inc/AllAccessibleSettings.php:61
+#: inc/AllAccessibleSettings.php:67
 msgid "Choose Icon"
 msgstr "Válasszon ikont"
 
-#: inc/AllAccessibleSettings.php:83 inc/AllAccessibleSettings.php:84
+#: inc/AllAccessibleSettings.php:89 inc/AllAccessibleSettings.php:90
 msgid "Choose Widget Size"
 msgstr "Válassza ki a widget méretét"
 
-#: inc/AllAccessibleSettings.php:85
+#: inc/AllAccessibleSettings.php:92
 msgid "Small"
 msgstr "Kicsi"
 
-#: inc/AllAccessibleSettings.php:86
+#: inc/AllAccessibleSettings.php:93
 msgid "Medium (Default)"
 msgstr "Közepes (alapértelmezett)"
 
-#: inc/AllAccessibleSettings.php:87
+#: inc/AllAccessibleSettings.php:94
 msgid "Large"
 msgstr "Nagy"
 
-#: inc/AllAccessibleSettings.php:91 inc/AllAccessibleSettings.php:112
+#: inc/AllAccessibleSettings.php:102
 msgid "Choose Widget Position"
 msgstr "Válassza ki a Widget pozíciót"
 
-#: inc/AllAccessibleSettings.php:93
+#: inc/AllAccessibleSettings.php:104
 msgid "Bottom Right"
 msgstr "Jobb alul"
 
-#: inc/AllAccessibleSettings.php:94 inc/AllAccessibleSettings.php:95
+#: inc/AllAccessibleSettings.php:105 inc/AllAccessibleSettings.php:106
 msgid "Middle Right"
 msgstr "Jobb középső"
 
-#: inc/AllAccessibleSettings.php:96
+#: inc/AllAccessibleSettings.php:107
 msgid "Bottom Center"
 msgstr "Alul Középen"
 
-#: inc/AllAccessibleSettings.php:97
+#: inc/AllAccessibleSettings.php:108
 msgid "Bottom Left"
 msgstr "Bal alul"
 
-#: inc/AllAccessibleSettings.php:98
+#: inc/AllAccessibleSettings.php:109
 msgid "Middle Left"
 msgstr "Bal közép"
 
-#: inc/AllAccessibleSettings.php:99
+#: inc/AllAccessibleSettings.php:110
 msgid "Top Left"
 msgstr "Balra fent"
 
-#: inc/AllAccessibleSettings.php:105 inc/AllAccessibleSettings.php:106
+#: inc/AllAccessibleSettings.php:116 inc/AllAccessibleSettings.php:117
 msgid "Choose Widget Shape"
 msgstr "Válassza a Widget alakzat lehetőséget"
 
-#: inc/AllAccessibleSettings.php:107
+#: inc/AllAccessibleSettings.php:120
 msgid "Circle"
 msgstr "Kör"
 
-#: inc/AllAccessibleSettings.php:108
+#: inc/AllAccessibleSettings.php:121
 msgid "Square"
 msgstr "Négyzet"
 
-#: inc/AllAccessibleSettings.php:113 inc/AllAccessibleSettings.php:114
+#: inc/AllAccessibleSettings.php:134
+msgid "Hide AllAccessible Branding"
+msgstr "Elrejteni mindenAccessible Branding"
+
+#: inc/AllAccessibleSettings.php:135
 msgid "Remove Branding"
 msgstr "Távolítsa el a márkajelzést"
 
-#: inc/AllAccessibleSettings.php:116
+#: inc/AllAccessibleSettings.php:137
 msgid "Branding Visible"
 msgstr "A márkajelzés látható"
 
-#: inc/AllAccessibleSettings.php:117
+#: inc/AllAccessibleSettings.php:138
 msgid "Branding Removed"
 msgstr "Márkajelzés eltávolítva"
 
-#: inc/AllAccessibleSettings.php:122
+#: inc/AllAccessibleSettings.php:141
+msgid ""
+"Note: Hiding the branding will remove the \"Powered by AllAccessible\" text "
+"and logo from the widget."
+msgstr ""
+"Megjegyzés: A márkajelzés elrejtése eltávolítja a \"Powered by "
+"AllAccessible\" szöveget és logót a widgetről."
+
+#: inc/AllAccessibleSettings.php:146
 msgid "Save Settings"
 msgstr "Beállítások mentése"
 
-#: inc/AllAccessibleSettings.php:127
+#: inc/AllAccessibleSettings.php:151
 msgid "You may need to reload this page if your widget options are not visible"
 msgstr ""
 "Előfordulhat, hogy újra be kell töltenie ezt az oldalt, ha a widget "
 "beállításai nem láthatók"
 
-#: inc/AllAccessibleSettings.php:133
+#: inc/AllAccessibleSettings.php:157
 msgid "Version"
 msgstr "Verzió"
 
-#: inc/AllAccessibleSettings.php:134
+#: inc/AllAccessibleSettings.php:158
 msgid "Need Help"
 msgstr "Segítségre van szüksége"
 
-#: inc/AllAccessibleSettings.php:134
+#: inc/AllAccessibleSettings.php:158
 msgid "Contact Us"
 msgstr "Kapcsolatfelvétel"
 
 #. Plugin Name of the plugin/theme
 msgid "AllAccessible"
-msgstr ""
+msgstr "AllAccessible"
 
 #. Plugin URI of the plugin/theme
 msgid "https://www.allaccessible.org/platform/wordpress/"
@@ -222,3 +194,44 @@ msgstr "AllAccessible csapat"
 #. Author URI of the plugin/theme
 msgid "https://www.allaccessible.org/"
 msgstr "https://www.allaccessible.org/"
+
+#~ msgid ""
+#~ "Are you enjoying the AllAccessible Accessibility Plugin for WordPress?"
+#~ msgstr "Élvezi az AllAccessible Accessibility Plugin for WordPress-t?"
+
+#~ msgid "Yes"
+#~ msgstr "Igen"
+
+#~ msgid "No"
+#~ msgstr "Nem"
+
+#~ msgid "Dismiss this notice"
+#~ msgstr "Értesítés figyelmen kívül hagyása"
+
+#~ msgid "Would you like to provide more feedback about our plugin?"
+#~ msgstr "Szeretne további visszajelzést adni a bővítményünkről?"
+
+#~ msgid "Yes, I would like to provide feedback"
+#~ msgstr "Igen, szeretnék visszajelzést adni"
+
+#~ msgid ""
+#~ "Glad to hear you are enjoying it. Would you consider leaving a positive "
+#~ "review?"
+#~ msgstr "Örülök, hogy élvezed. Megfontolná, hogy pozitív véleményt írjon?"
+
+#~ msgid ""
+#~ "It really helps to support the plugin and help others to discover it too!"
+#~ msgstr ""
+#~ "Ez valóban segít a plugin támogatásában, és segít másoknak is felfedezni!"
+
+#~ msgid "Yes, I will write a positive review."
+#~ msgstr "Igen, pozitív véleményt írok."
+
+#~ msgid "Let's make this WordPress Site AllAccessible"
+#~ msgstr "Tegyük ezt a WordPress webhelyet AllAccessible-re"
+
+#~ msgid "is connected to"
+#~ msgstr "csatlakozik a következőhöz:"
+
+#~ msgid "with account ID"
+#~ msgstr "fiókazonosítóval"

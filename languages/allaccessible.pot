@@ -2,7 +2,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: AllAccessible\n"
-"POT-Creation-Date: 2023-02-28 21:34-0500\n"
+"POT-Creation-Date: 2023-03-02 09:34-0500\n"
 "PO-Revision-Date: 2023-02-28 21:34-0500\n"
 "Last-Translator: \n"
 "Language-Team: \n"
@@ -77,9 +77,10 @@ msgid "Let's make this WordPress Site AllAccessible"
 msgstr ""
 
 #: inc/AllAccessibleSettings.php:29
+#, php-format
 msgid ""
 "Connect your account with your email in the form below. If you do not have "
-"an existing account, we will create a free 7 day trial for"
+"an existing account, we will create a free 7 day trial for %s."
 msgstr ""
 
 #: inc/AllAccessibleSettings.php:33
@@ -87,7 +88,8 @@ msgid "Your Email"
 msgstr ""
 
 #: inc/AllAccessibleSettings.php:33
-msgid "(Used to manage your Account on "
+#, php-format
+msgid "(Used to manage your Account on %s)"
 msgstr ""
 
 #: inc/AllAccessibleSettings.php:37
@@ -95,106 +97,113 @@ msgid "Connect"
 msgstr ""
 
 #: inc/AllAccessibleSettings.php:40
-msgid "is connected to"
-msgstr ""
-
-#: inc/AllAccessibleSettings.php:40
-msgid "with account ID"
-msgstr ""
-
-#: inc/AllAccessibleSettings.php:55
-msgid "Choose Widget Color"
+#, php-format
+msgid "%1$s is connected to %2$s with account ID %3$s"
 msgstr ""
 
 #: inc/AllAccessibleSettings.php:61
+msgid "Choose Widget Color"
+msgstr ""
+
+#: inc/AllAccessibleSettings.php:67
 msgid "Choose Icon"
 msgstr ""
 
-#: inc/AllAccessibleSettings.php:83 inc/AllAccessibleSettings.php:84
+#: inc/AllAccessibleSettings.php:89 inc/AllAccessibleSettings.php:90
 msgid "Choose Widget Size"
 msgstr ""
 
-#: inc/AllAccessibleSettings.php:85
+#: inc/AllAccessibleSettings.php:92
 msgid "Small"
 msgstr ""
 
-#: inc/AllAccessibleSettings.php:86
+#: inc/AllAccessibleSettings.php:93
 msgid "Medium (Default)"
 msgstr ""
 
-#: inc/AllAccessibleSettings.php:87
+#: inc/AllAccessibleSettings.php:94
 msgid "Large"
 msgstr ""
 
-#: inc/AllAccessibleSettings.php:91 inc/AllAccessibleSettings.php:112
+#: inc/AllAccessibleSettings.php:102
 msgid "Choose Widget Position"
 msgstr ""
 
-#: inc/AllAccessibleSettings.php:93
+#: inc/AllAccessibleSettings.php:104
 msgid "Bottom Right"
 msgstr ""
 
-#: inc/AllAccessibleSettings.php:94 inc/AllAccessibleSettings.php:95
+#: inc/AllAccessibleSettings.php:105 inc/AllAccessibleSettings.php:106
 msgid "Middle Right"
 msgstr ""
 
-#: inc/AllAccessibleSettings.php:96
+#: inc/AllAccessibleSettings.php:107
 msgid "Bottom Center"
 msgstr ""
 
-#: inc/AllAccessibleSettings.php:97
+#: inc/AllAccessibleSettings.php:108
 msgid "Bottom Left"
 msgstr ""
 
-#: inc/AllAccessibleSettings.php:98
+#: inc/AllAccessibleSettings.php:109
 msgid "Middle Left"
 msgstr ""
 
-#: inc/AllAccessibleSettings.php:99
+#: inc/AllAccessibleSettings.php:110
 msgid "Top Left"
 msgstr ""
 
-#: inc/AllAccessibleSettings.php:105 inc/AllAccessibleSettings.php:106
+#: inc/AllAccessibleSettings.php:116 inc/AllAccessibleSettings.php:117
 msgid "Choose Widget Shape"
 msgstr ""
 
-#: inc/AllAccessibleSettings.php:107
+#: inc/AllAccessibleSettings.php:120
 msgid "Circle"
 msgstr ""
 
-#: inc/AllAccessibleSettings.php:108
+#: inc/AllAccessibleSettings.php:121
 msgid "Square"
 msgstr ""
 
-#: inc/AllAccessibleSettings.php:113 inc/AllAccessibleSettings.php:114
+#: inc/AllAccessibleSettings.php:134
+msgid "Hide AllAccessible Branding"
+msgstr ""
+
+#: inc/AllAccessibleSettings.php:135
 msgid "Remove Branding"
 msgstr ""
 
-#: inc/AllAccessibleSettings.php:116
+#: inc/AllAccessibleSettings.php:137
 msgid "Branding Visible"
 msgstr ""
 
-#: inc/AllAccessibleSettings.php:117
+#: inc/AllAccessibleSettings.php:138
 msgid "Branding Removed"
 msgstr ""
 
-#: inc/AllAccessibleSettings.php:122
+#: inc/AllAccessibleSettings.php:141
+msgid ""
+"Note: Hiding the branding will remove the \"Powered by AllAccessible\" text "
+"and logo from the widget."
+msgstr ""
+
+#: inc/AllAccessibleSettings.php:146
 msgid "Save Settings"
 msgstr ""
 
-#: inc/AllAccessibleSettings.php:127
+#: inc/AllAccessibleSettings.php:151
 msgid "You may need to reload this page if your widget options are not visible"
 msgstr ""
 
-#: inc/AllAccessibleSettings.php:133
+#: inc/AllAccessibleSettings.php:157
 msgid "Version"
 msgstr ""
 
-#: inc/AllAccessibleSettings.php:134
+#: inc/AllAccessibleSettings.php:158
 msgid "Need Help"
 msgstr ""
 
-#: inc/AllAccessibleSettings.php:134
+#: inc/AllAccessibleSettings.php:158
 msgid "Contact Us"
 msgstr ""
 

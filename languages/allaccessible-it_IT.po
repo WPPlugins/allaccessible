@@ -1,8 +1,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: AllAccessible\n"
-"POT-Creation-Date: 2023-02-28 21:34-0500\n"
-"PO-Revision-Date: 2023-02-28 21:38-0500\n"
+"POT-Creation-Date: 2023-03-02 10:02-0500\n"
+"PO-Revision-Date: 2023-03-02 10:06-0500\n"
 "Last-Translator: \n"
 "Language-Team: \n"
 "Language: it\n"
@@ -25,48 +25,6 @@ msgstr ""
 msgid "Accessibility"
 msgstr "Accessibilità"
 
-#: allaccessible.php:167
-msgid "Are you enjoying the AllAccessible Accessibility Plugin for WordPress?"
-msgstr "Ti piace il plugin AllAccessible Accessibility per WordPress?"
-
-#: allaccessible.php:176
-msgid "Yes"
-msgstr "Sì"
-
-#: allaccessible.php:177
-msgid "No"
-msgstr "No"
-
-#: allaccessible.php:180 allaccessible.php:204 allaccessible.php:206
-msgid "Dismiss this notice"
-msgstr "Rimuovi questa notifica"
-
-#: allaccessible.php:204
-msgid "Would you like to provide more feedback about our plugin?"
-msgstr "Vuoi fornire ulteriori feedback sul nostro plugin?"
-
-#: allaccessible.php:204
-msgid "Yes, I would like to provide feedback"
-msgstr "Sì, desidero fornire un feedback"
-
-#: allaccessible.php:206
-msgid ""
-"Glad to hear you are enjoying it. Would you consider leaving a positive "
-"review?"
-msgstr ""
-"Sono contento di sapere che ti stai divertendo. Prenderesti in "
-"considerazione l'idea di lasciare una recensione positiva?"
-
-#: allaccessible.php:206
-msgid ""
-"It really helps to support the plugin and help others to discover it too!"
-msgstr ""
-"Aiuta davvero a supportare il plugin e aiutare anche gli altri a scoprirlo!"
-
-#: allaccessible.php:206
-msgid "Yes, I will write a positive review."
-msgstr "Sì, scriverò una recensione positiva."
-
 #: inc/AllAccessibleSettings.php:15 inc/AllAccessibleSettings.php:21
 msgid "Plugin Configuration"
 msgstr "Configurazione del plugin"
@@ -76,138 +34,151 @@ msgid "Let's make this WordPress Site Accessible"
 msgstr "Rendiamo accessibile questo sito WordPress"
 
 #: inc/AllAccessibleSettings.php:22
-msgid "Let's make this WordPress Site AllAccessible"
-msgstr "Rendiamo questo sito WordPress AllAccessible"
+#, php-format
+msgid "Let's make this WordPress Site %s"
+msgstr "Creiamo questo sito WordPress %s"
 
 #: inc/AllAccessibleSettings.php:29
+#, php-format
 msgid ""
 "Connect your account with your email in the form below. If you do not have "
-"an existing account, we will create a free 7 day trial for"
+"an existing account, we will create a free 7 day trial for %s."
 msgstr ""
-"Collega il tuo account con la tua email nel modulo sottostante. Se non "
-"disponi di un account esistente, creeremo una prova gratuita di 7 giorni per"
+"Collegate il vostro account con la vostra e-mail nel modulo sottostante. Se "
+"non avete un account esistente, creeremo una prova gratuita di 7 giorni per "
+"%s."
 
 #: inc/AllAccessibleSettings.php:33
 msgid "Your Email"
 msgstr "La tua email"
 
 #: inc/AllAccessibleSettings.php:33
-msgid "(Used to manage your Account on "
-msgstr "(Utilizzato per gestire il tuo account su "
+#, php-format
+msgid "(Used to manage your Account on %s)"
+msgstr "(Utilizzato per gestire il proprio account su %s)"
 
 #: inc/AllAccessibleSettings.php:37
 msgid "Connect"
 msgstr "Connetti"
 
 #: inc/AllAccessibleSettings.php:40
-msgid "is connected to"
-msgstr "è collegato a"
+#, php-format
+msgid "%1$s is connected to %2$s with account ID %3$s"
+msgstr "%1$s è collegato a %2$s con l'ID del conto %3$s"
 
-#: inc/AllAccessibleSettings.php:40
-msgid "with account ID"
-msgstr "con ID account"
-
-#: inc/AllAccessibleSettings.php:55
+#: inc/AllAccessibleSettings.php:61
 msgid "Choose Widget Color"
 msgstr "Scegli il colore del widget"
 
-#: inc/AllAccessibleSettings.php:61
+#: inc/AllAccessibleSettings.php:67
 msgid "Choose Icon"
 msgstr "Scegli icona"
 
-#: inc/AllAccessibleSettings.php:83 inc/AllAccessibleSettings.php:84
+#: inc/AllAccessibleSettings.php:89 inc/AllAccessibleSettings.php:90
 msgid "Choose Widget Size"
 msgstr "Scegli la dimensione del widget"
 
-#: inc/AllAccessibleSettings.php:85
+#: inc/AllAccessibleSettings.php:92
 msgid "Small"
 msgstr "Piccolo"
 
-#: inc/AllAccessibleSettings.php:86
+#: inc/AllAccessibleSettings.php:93
 msgid "Medium (Default)"
 msgstr "Medio (impostazione predefinita)"
 
-#: inc/AllAccessibleSettings.php:87
+#: inc/AllAccessibleSettings.php:94
 msgid "Large"
 msgstr "Grande"
 
-#: inc/AllAccessibleSettings.php:91 inc/AllAccessibleSettings.php:112
+#: inc/AllAccessibleSettings.php:102
 msgid "Choose Widget Position"
 msgstr "Scegli la posizione del widget"
 
-#: inc/AllAccessibleSettings.php:93
+#: inc/AllAccessibleSettings.php:104
 msgid "Bottom Right"
 msgstr "In basso a destra"
 
-#: inc/AllAccessibleSettings.php:94 inc/AllAccessibleSettings.php:95
+#: inc/AllAccessibleSettings.php:105 inc/AllAccessibleSettings.php:106
 msgid "Middle Right"
 msgstr "Centro a destra"
 
-#: inc/AllAccessibleSettings.php:96
+#: inc/AllAccessibleSettings.php:107
 msgid "Bottom Center"
 msgstr "In basso al centro"
 
-#: inc/AllAccessibleSettings.php:97
+#: inc/AllAccessibleSettings.php:108
 msgid "Bottom Left"
 msgstr "In basso a sinistra"
 
-#: inc/AllAccessibleSettings.php:98
+#: inc/AllAccessibleSettings.php:109
 msgid "Middle Left"
 msgstr "Centro a sinistra"
 
-#: inc/AllAccessibleSettings.php:99
+#: inc/AllAccessibleSettings.php:110
 msgid "Top Left"
 msgstr "In alto a sinistra"
 
-#: inc/AllAccessibleSettings.php:105 inc/AllAccessibleSettings.php:106
+#: inc/AllAccessibleSettings.php:116 inc/AllAccessibleSettings.php:117
 msgid "Choose Widget Shape"
 msgstr "Scegli la forma del widget"
 
-#: inc/AllAccessibleSettings.php:107
+#: inc/AllAccessibleSettings.php:120
 msgid "Circle"
 msgstr "Cerchio"
 
-#: inc/AllAccessibleSettings.php:108
+#: inc/AllAccessibleSettings.php:121
 msgid "Square"
 msgstr "Quadrato"
 
-#: inc/AllAccessibleSettings.php:113 inc/AllAccessibleSettings.php:114
+#: inc/AllAccessibleSettings.php:134
+msgid "Hide AllAccessible Branding"
+msgstr "Nascondi tuttoBranding accessibile"
+
+#: inc/AllAccessibleSettings.php:135
 msgid "Remove Branding"
 msgstr "Rimuovi branding"
 
-#: inc/AllAccessibleSettings.php:116
+#: inc/AllAccessibleSettings.php:137
 msgid "Branding Visible"
 msgstr "Branding visibile"
 
-#: inc/AllAccessibleSettings.php:117
+#: inc/AllAccessibleSettings.php:138
 msgid "Branding Removed"
 msgstr "Branding rimosso"
 
-#: inc/AllAccessibleSettings.php:122
+#: inc/AllAccessibleSettings.php:141
+msgid ""
+"Note: Hiding the branding will remove the \"Powered by AllAccessible\" text "
+"and logo from the widget."
+msgstr ""
+"Nota: se si nasconde il marchio, il testo e il logo \"Powered by "
+"AllAccessible\" vengono rimossi dal widget."
+
+#: inc/AllAccessibleSettings.php:146
 msgid "Save Settings"
 msgstr "Salva Impostazioni"
 
-#: inc/AllAccessibleSettings.php:127
+#: inc/AllAccessibleSettings.php:151
 msgid "You may need to reload this page if your widget options are not visible"
 msgstr ""
 "Potrebbe essere necessario ricaricare questa pagina se le opzioni del widget "
 "non sono visibili"
 
-#: inc/AllAccessibleSettings.php:133
+#: inc/AllAccessibleSettings.php:157
 msgid "Version"
 msgstr "Versione"
 
-#: inc/AllAccessibleSettings.php:134
+#: inc/AllAccessibleSettings.php:158
 msgid "Need Help"
 msgstr "Serve Aiuto"
 
-#: inc/AllAccessibleSettings.php:134
+#: inc/AllAccessibleSettings.php:158
 msgid "Contact Us"
 msgstr "Contattaci"
 
 #. Plugin Name of the plugin/theme
 msgid "AllAccessible"
-msgstr ""
+msgstr "AllAccessible"
 
 #. Plugin URI of the plugin/theme
 msgid "https://www.allaccessible.org/platform/wordpress/"
@@ -224,3 +195,47 @@ msgstr "AllAccessible Team"
 #. Author URI of the plugin/theme
 msgid "https://www.allaccessible.org/"
 msgstr "https://www.allaccessible.org/"
+
+#~ msgid ""
+#~ "Are you enjoying the AllAccessible Accessibility Plugin for WordPress?"
+#~ msgstr "Ti piace il plugin AllAccessible Accessibility per WordPress?"
+
+#~ msgid "Yes"
+#~ msgstr "Sì"
+
+#~ msgid "No"
+#~ msgstr "No"
+
+#~ msgid "Dismiss this notice"
+#~ msgstr "Rimuovi questa notifica"
+
+#~ msgid "Would you like to provide more feedback about our plugin?"
+#~ msgstr "Vuoi fornire ulteriori feedback sul nostro plugin?"
+
+#~ msgid "Yes, I would like to provide feedback"
+#~ msgstr "Sì, desidero fornire un feedback"
+
+#~ msgid ""
+#~ "Glad to hear you are enjoying it. Would you consider leaving a positive "
+#~ "review?"
+#~ msgstr ""
+#~ "Sono contento di sapere che ti stai divertendo. Prenderesti in "
+#~ "considerazione l'idea di lasciare una recensione positiva?"
+
+#~ msgid ""
+#~ "It really helps to support the plugin and help others to discover it too!"
+#~ msgstr ""
+#~ "Aiuta davvero a supportare il plugin e aiutare anche gli altri a "
+#~ "scoprirlo!"
+
+#~ msgid "Yes, I will write a positive review."
+#~ msgstr "Sì, scriverò una recensione positiva."
+
+#~ msgid "Let's make this WordPress Site AllAccessible"
+#~ msgstr "Rendiamo questo sito WordPress AllAccessible"
+
+#~ msgid "is connected to"
+#~ msgstr "è collegato a"
+
+#~ msgid "with account ID"
+#~ msgstr "con ID account"

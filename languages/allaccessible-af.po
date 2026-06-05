@@ -1,8 +1,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: AllAccessible\n"
-"POT-Creation-Date: 2023-02-28 21:34-0500\n"
-"PO-Revision-Date: 2023-03-01 11:10-0500\n"
+"POT-Creation-Date: 2023-03-02 10:02-0500\n"
+"PO-Revision-Date: 2023-03-02 10:02-0500\n"
 "Last-Translator: \n"
 "Language-Team: \n"
 "Language: af\n"
@@ -25,49 +25,6 @@ msgstr ""
 msgid "Accessibility"
 msgstr "Toeganklikheid"
 
-#: allaccessible.php:167
-msgid "Are you enjoying the AllAccessible Accessibility Plugin for WordPress?"
-msgstr "Geniet jy die AllAccessible Accessibility Plugin vir WordPress?"
-
-#: allaccessible.php:176
-msgid "Yes"
-msgstr "JA"
-
-#: allaccessible.php:177
-msgid "No"
-msgstr "Nee"
-
-#: allaccessible.php:180 allaccessible.php:204 allaccessible.php:206
-msgid "Dismiss this notice"
-msgstr "Vat hierdie boodskap weg"
-
-#: allaccessible.php:204
-msgid "Would you like to provide more feedback about our plugin?"
-msgstr "Wil jy meer terugvoer gee oor ons inprop?"
-
-#: allaccessible.php:204
-msgid "Yes, I would like to provide feedback"
-msgstr "Ja, ek wil graag terugvoer gee"
-
-#: allaccessible.php:206
-msgid ""
-"Glad to hear you are enjoying it. Would you consider leaving a positive "
-"review?"
-msgstr ""
-"Bly om te hoor jy geniet dit. Sal jy dit oorweeg om 'n positiewe resensie te "
-"gee?"
-
-#: allaccessible.php:206
-msgid ""
-"It really helps to support the plugin and help others to discover it too!"
-msgstr ""
-"Dit help regtig om die inprop te ondersteun en ander te help om dit ook te "
-"ontdek!"
-
-#: allaccessible.php:206
-msgid "Yes, I will write a positive review."
-msgstr "Ja, ek sal 'n positiewe resensie skryf."
-
 #: inc/AllAccessibleSettings.php:15 inc/AllAccessibleSettings.php:21
 msgid "Plugin Configuration"
 msgstr "Inpropkonfigurasie"
@@ -77,132 +34,145 @@ msgid "Let's make this WordPress Site Accessible"
 msgstr "Kom ons maak hierdie WordPress-werf toeganklik"
 
 #: inc/AllAccessibleSettings.php:22
-msgid "Let's make this WordPress Site AllAccessible"
-msgstr "Kom ons maak hierdie WordPress-werf AllAccessible"
+#, php-format
+msgid "Let's make this WordPress Site %s"
+msgstr "Kom ons maak hierdie WordPress-werf %s"
 
 #: inc/AllAccessibleSettings.php:29
+#, php-format
 msgid ""
 "Connect your account with your email in the form below. If you do not have "
-"an existing account, we will create a free 7 day trial for"
+"an existing account, we will create a free 7 day trial for %s."
 msgstr ""
 "Koppel jou rekening met jou e-pos in die vorm hieronder. As jy nie 'n "
-"bestaande rekening het nie, sal ons 'n gratis proeftydperk van 7 dae vir skep"
+"bestaande rekening het nie, sal ons 'n gratis proeftydperk van 7 dae vir %s "
+"skep."
 
 #: inc/AllAccessibleSettings.php:33
 msgid "Your Email"
 msgstr "Jou eposadres"
 
 #: inc/AllAccessibleSettings.php:33
-msgid "(Used to manage your Account on "
-msgstr "(Gebruik om jou rekening te bestuur op "
+#, php-format
+msgid "(Used to manage your Account on %s)"
+msgstr "(Gebruik om jou rekening op %s te bestuur)"
 
 #: inc/AllAccessibleSettings.php:37
 msgid "Connect"
 msgstr "Koppel"
 
 #: inc/AllAccessibleSettings.php:40
-msgid "is connected to"
-msgstr "gekoppel is aan"
+#, php-format
+msgid "%1$s is connected to %2$s with account ID %3$s"
+msgstr "%1$s is gekoppel aan %2$s met rekening-ID %3$s"
 
-#: inc/AllAccessibleSettings.php:40
-msgid "with account ID"
-msgstr "met rekening ID"
-
-#: inc/AllAccessibleSettings.php:55
+#: inc/AllAccessibleSettings.php:61
 msgid "Choose Widget Color"
 msgstr "Kies Widget Kleur"
 
-#: inc/AllAccessibleSettings.php:61
+#: inc/AllAccessibleSettings.php:67
 msgid "Choose Icon"
 msgstr "Kies ikoon"
 
-#: inc/AllAccessibleSettings.php:83 inc/AllAccessibleSettings.php:84
+#: inc/AllAccessibleSettings.php:89 inc/AllAccessibleSettings.php:90
 msgid "Choose Widget Size"
 msgstr "Kies Widget-grootte"
 
-#: inc/AllAccessibleSettings.php:85
+#: inc/AllAccessibleSettings.php:92
 msgid "Small"
 msgstr "Klein"
 
-#: inc/AllAccessibleSettings.php:86
+#: inc/AllAccessibleSettings.php:93
 msgid "Medium (Default)"
 msgstr "Medium (verstek)"
 
-#: inc/AllAccessibleSettings.php:87
+#: inc/AllAccessibleSettings.php:94
 msgid "Large"
 msgstr "Groot"
 
-#: inc/AllAccessibleSettings.php:91 inc/AllAccessibleSettings.php:112
+#: inc/AllAccessibleSettings.php:102
 msgid "Choose Widget Position"
 msgstr "Kies Widget Posisie"
 
-#: inc/AllAccessibleSettings.php:93
+#: inc/AllAccessibleSettings.php:104
 msgid "Bottom Right"
 msgstr "Onder Regs"
 
-#: inc/AllAccessibleSettings.php:94 inc/AllAccessibleSettings.php:95
+#: inc/AllAccessibleSettings.php:105 inc/AllAccessibleSettings.php:106
 msgid "Middle Right"
 msgstr "Middel regs"
 
-#: inc/AllAccessibleSettings.php:96
+#: inc/AllAccessibleSettings.php:107
 msgid "Bottom Center"
 msgstr "Onderste middel"
 
-#: inc/AllAccessibleSettings.php:97
+#: inc/AllAccessibleSettings.php:108
 msgid "Bottom Left"
 msgstr "Onder Links"
 
-#: inc/AllAccessibleSettings.php:98
+#: inc/AllAccessibleSettings.php:109
 msgid "Middle Left"
 msgstr "Middel links"
 
-#: inc/AllAccessibleSettings.php:99
+#: inc/AllAccessibleSettings.php:110
 msgid "Top Left"
 msgstr "Bo Links"
 
-#: inc/AllAccessibleSettings.php:105 inc/AllAccessibleSettings.php:106
+#: inc/AllAccessibleSettings.php:116 inc/AllAccessibleSettings.php:117
 msgid "Choose Widget Shape"
 msgstr "Kies Widget Shape"
 
-#: inc/AllAccessibleSettings.php:107
+#: inc/AllAccessibleSettings.php:120
 msgid "Circle"
 msgstr "Sirkel"
 
-#: inc/AllAccessibleSettings.php:108
+#: inc/AllAccessibleSettings.php:121
 msgid "Square"
 msgstr "Reghoekig"
 
-#: inc/AllAccessibleSettings.php:113 inc/AllAccessibleSettings.php:114
+#: inc/AllAccessibleSettings.php:134
+msgid "Hide AllAccessible Branding"
+msgstr "Versteek AllAccessible handelsmerke"
+
+#: inc/AllAccessibleSettings.php:135
 msgid "Remove Branding"
 msgstr "Verwyder handelsmerk"
 
-#: inc/AllAccessibleSettings.php:116
+#: inc/AllAccessibleSettings.php:137
 msgid "Branding Visible"
 msgstr "Handelsmerk sigbaar"
 
-#: inc/AllAccessibleSettings.php:117
+#: inc/AllAccessibleSettings.php:138
 msgid "Branding Removed"
 msgstr "Handelsmerk verwyder"
 
-#: inc/AllAccessibleSettings.php:122
+#: inc/AllAccessibleSettings.php:141
+msgid ""
+"Note: Hiding the branding will remove the \"Powered by AllAccessible\" text "
+"and logo from the widget."
+msgstr ""
+"Let wel: As u die handelsmerk versteek, sal die \"Powered by AllAccessible\"-"
+"teks en logo van die legstuk verwyder word."
+
+#: inc/AllAccessibleSettings.php:146
 msgid "Save Settings"
 msgstr "Stoor Instellings"
 
-#: inc/AllAccessibleSettings.php:127
+#: inc/AllAccessibleSettings.php:151
 msgid "You may need to reload this page if your widget options are not visible"
 msgstr ""
 "Jy sal dalk hierdie bladsy moet herlaai as jou legstukopsies nie sigbaar is "
 "nie"
 
-#: inc/AllAccessibleSettings.php:133
+#: inc/AllAccessibleSettings.php:157
 msgid "Version"
 msgstr "Weergawe"
 
-#: inc/AllAccessibleSettings.php:134
+#: inc/AllAccessibleSettings.php:158
 msgid "Need Help"
 msgstr "Benodig hulp"
 
-#: inc/AllAccessibleSettings.php:134
+#: inc/AllAccessibleSettings.php:158
 msgid "Contact Us"
 msgstr "Kontak Ons"
 
@@ -225,3 +195,47 @@ msgstr "AllAccessible Span"
 #. Author URI of the plugin/theme
 msgid "https://www.allaccessible.org/"
 msgstr "https://www.allaccessible.org/"
+
+#~ msgid ""
+#~ "Are you enjoying the AllAccessible Accessibility Plugin for WordPress?"
+#~ msgstr "Geniet jy die AllAccessible Accessibility Plugin vir WordPress?"
+
+#~ msgid "Yes"
+#~ msgstr "JA"
+
+#~ msgid "No"
+#~ msgstr "Nee"
+
+#~ msgid "Dismiss this notice"
+#~ msgstr "Vat hierdie boodskap weg"
+
+#~ msgid "Would you like to provide more feedback about our plugin?"
+#~ msgstr "Wil jy meer terugvoer gee oor ons inprop?"
+
+#~ msgid "Yes, I would like to provide feedback"
+#~ msgstr "Ja, ek wil graag terugvoer gee"
+
+#~ msgid ""
+#~ "Glad to hear you are enjoying it. Would you consider leaving a positive "
+#~ "review?"
+#~ msgstr ""
+#~ "Bly om te hoor jy geniet dit. Sal jy dit oorweeg om 'n positiewe resensie "
+#~ "te gee?"
+
+#~ msgid ""
+#~ "It really helps to support the plugin and help others to discover it too!"
+#~ msgstr ""
+#~ "Dit help regtig om die inprop te ondersteun en ander te help om dit ook "
+#~ "te ontdek!"
+
+#~ msgid "Yes, I will write a positive review."
+#~ msgstr "Ja, ek sal 'n positiewe resensie skryf."
+
+#~ msgid "Let's make this WordPress Site AllAccessible"
+#~ msgstr "Kom ons maak hierdie WordPress-werf AllAccessible"
+
+#~ msgid "is connected to"
+#~ msgstr "gekoppel is aan"
+
+#~ msgid "with account ID"
+#~ msgstr "met rekening ID"

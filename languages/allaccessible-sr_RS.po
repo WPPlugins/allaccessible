@@ -1,8 +1,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: AllAccessible\n"
-"POT-Creation-Date: 2023-02-28 21:34-0500\n"
-"PO-Revision-Date: 2023-02-28 21:52-0500\n"
+"POT-Creation-Date: 2023-03-02 10:02-0500\n"
+"PO-Revision-Date: 2023-03-02 10:08-0500\n"
 "Last-Translator: \n"
 "Language-Team: \n"
 "Language: sr\n"
@@ -26,49 +26,6 @@ msgstr ""
 msgid "Accessibility"
 msgstr "Приступачности"
 
-#: allaccessible.php:167
-msgid "Are you enjoying the AllAccessible Accessibility Plugin for WordPress?"
-msgstr ""
-"Уживате ли у АллАццессибле Додатној компоненти за приступачност за WордПресс?"
-
-#: allaccessible.php:176
-msgid "Yes"
-msgstr "Да"
-
-#: allaccessible.php:177
-msgid "No"
-msgstr "Не"
-
-#: allaccessible.php:180 allaccessible.php:204 allaccessible.php:206
-msgid "Dismiss this notice"
-msgstr "Odbaci obaveštenje"
-
-#: allaccessible.php:204
-msgid "Would you like to provide more feedback about our plugin?"
-msgstr ""
-"Желите ли да пружите више повратних информација о нашој додатној компоненти?"
-
-#: allaccessible.php:204
-msgid "Yes, I would like to provide feedback"
-msgstr "Да , желео бих да пружим повратне информације"
-
-#: allaccessible.php:206
-msgid ""
-"Glad to hear you are enjoying it. Would you consider leaving a positive "
-"review?"
-msgstr ""
-"Драго ми је да иујем да ућивате. Да ли бисте размотрили остављање позитивне "
-"критике?"
-
-#: allaccessible.php:206
-msgid ""
-"It really helps to support the plugin and help others to discover it too!"
-msgstr "Заиста помаже да се подржи плугин и помогне другима да га открију!"
-
-#: allaccessible.php:206
-msgid "Yes, I will write a positive review."
-msgstr "Да , написаћу позитивну критику."
-
 #: inc/AllAccessibleSettings.php:15 inc/AllAccessibleSettings.php:21
 msgid "Plugin Configuration"
 msgstr "Конфигурација додатне компоненте"
@@ -78,132 +35,144 @@ msgid "Let's make this WordPress Site Accessible"
 msgstr "Учинимо овај WордПресс сајт приступачним"
 
 #: inc/AllAccessibleSettings.php:22
-msgid "Let's make this WordPress Site AllAccessible"
-msgstr "Учинимо овај WордПресс сајт аллАццессибле"
+#, php-format
+msgid "Let's make this WordPress Site %s"
+msgstr "Хајде да направимо овај ВордПресс сајт %s"
 
 #: inc/AllAccessibleSettings.php:29
+#, php-format
 msgid ""
 "Connect your account with your email in the form below. If you do not have "
-"an existing account, we will create a free 7 day trial for"
+"an existing account, we will create a free 7 day trial for %s."
 msgstr ""
-"Повежите налог са е-поштом у доле наведеном обрасцу. Ако немате постојећи "
-"налог, креираћемо бесплатну пробну верзију од 7 дана за"
+"Повежите свој налог са вашом е-поштом у обрасцу испод. Ако немате постојећи "
+"налог, направићемо бесплатну пробну верзију од 7 дана за %s."
 
 #: inc/AllAccessibleSettings.php:33
 msgid "Your Email"
 msgstr "Ваша е-пошта"
 
 #: inc/AllAccessibleSettings.php:33
-msgid "(Used to manage your Account on "
-msgstr "(Користи се за управљање налогом на "
+#, php-format
+msgid "(Used to manage your Account on %s)"
+msgstr "(Користи се за управљање вашим налогом на %s)"
 
 #: inc/AllAccessibleSettings.php:37
 msgid "Connect"
 msgstr "Повезан"
 
 #: inc/AllAccessibleSettings.php:40
-msgid "is connected to"
-msgstr "је повезан са"
+#, php-format
+msgid "%1$s is connected to %2$s with account ID %3$s"
+msgstr "%1$s је повезан са %2$s са ИД-ом налога %3$s"
 
-#: inc/AllAccessibleSettings.php:40
-msgid "with account ID"
-msgstr "са ИД-ом налога"
-
-#: inc/AllAccessibleSettings.php:55
+#: inc/AllAccessibleSettings.php:61
 msgid "Choose Widget Color"
 msgstr "Одаберите боју виџета"
 
-#: inc/AllAccessibleSettings.php:61
+#: inc/AllAccessibleSettings.php:67
 msgid "Choose Icon"
 msgstr "Одабери икону"
 
-#: inc/AllAccessibleSettings.php:83 inc/AllAccessibleSettings.php:84
+#: inc/AllAccessibleSettings.php:89 inc/AllAccessibleSettings.php:90
 msgid "Choose Widget Size"
 msgstr "Одаберите величину виџета"
 
-#: inc/AllAccessibleSettings.php:85
+#: inc/AllAccessibleSettings.php:92
 msgid "Small"
 msgstr "Malo"
 
-#: inc/AllAccessibleSettings.php:86
+#: inc/AllAccessibleSettings.php:93
 msgid "Medium (Default)"
 msgstr "Средњи (подразумевани)"
 
-#: inc/AllAccessibleSettings.php:87
+#: inc/AllAccessibleSettings.php:94
 msgid "Large"
 msgstr "Велика"
 
-#: inc/AllAccessibleSettings.php:91 inc/AllAccessibleSettings.php:112
+#: inc/AllAccessibleSettings.php:102
 msgid "Choose Widget Position"
 msgstr "Одаберите позицију виџета"
 
-#: inc/AllAccessibleSettings.php:93
+#: inc/AllAccessibleSettings.php:104
 msgid "Bottom Right"
 msgstr "Dole Desno"
 
-#: inc/AllAccessibleSettings.php:94 inc/AllAccessibleSettings.php:95
+#: inc/AllAccessibleSettings.php:105 inc/AllAccessibleSettings.php:106
 msgid "Middle Right"
 msgstr "Средњи десни"
 
-#: inc/AllAccessibleSettings.php:96
+#: inc/AllAccessibleSettings.php:107
 msgid "Bottom Center"
 msgstr "Доњи центар"
 
-#: inc/AllAccessibleSettings.php:97
+#: inc/AllAccessibleSettings.php:108
 msgid "Bottom Left"
 msgstr "Dole Ljevo"
 
-#: inc/AllAccessibleSettings.php:98
+#: inc/AllAccessibleSettings.php:109
 msgid "Middle Left"
 msgstr "Средња лева"
 
-#: inc/AllAccessibleSettings.php:99
+#: inc/AllAccessibleSettings.php:110
 msgid "Top Left"
 msgstr "Gore Ljevo"
 
-#: inc/AllAccessibleSettings.php:105 inc/AllAccessibleSettings.php:106
+#: inc/AllAccessibleSettings.php:116 inc/AllAccessibleSettings.php:117
 msgid "Choose Widget Shape"
 msgstr "Одабери облик виџета"
 
-#: inc/AllAccessibleSettings.php:107
+#: inc/AllAccessibleSettings.php:120
 msgid "Circle"
 msgstr "Кrug"
 
-#: inc/AllAccessibleSettings.php:108
+#: inc/AllAccessibleSettings.php:121
 msgid "Square"
 msgstr "Коцка"
 
-#: inc/AllAccessibleSettings.php:113 inc/AllAccessibleSettings.php:114
+#: inc/AllAccessibleSettings.php:134
+msgid "Hide AllAccessible Branding"
+msgstr "Сакриј све доступно брендирање"
+
+#: inc/AllAccessibleSettings.php:135
 msgid "Remove Branding"
 msgstr "Уклони брендирање"
 
-#: inc/AllAccessibleSettings.php:116
+#: inc/AllAccessibleSettings.php:137
 msgid "Branding Visible"
 msgstr "Брендирање видљиво"
 
-#: inc/AllAccessibleSettings.php:117
+#: inc/AllAccessibleSettings.php:138
 msgid "Branding Removed"
 msgstr "Брендирање је уклоњено"
 
-#: inc/AllAccessibleSettings.php:122
+#: inc/AllAccessibleSettings.php:141
+msgid ""
+"Note: Hiding the branding will remove the \"Powered by AllAccessible\" text "
+"and logo from the widget."
+msgstr ""
+"Напомена: Сакривање брендирања ће уклонити текст и логотип „Поверед би "
+"АллАццессибле“ из виџета."
+
+#: inc/AllAccessibleSettings.php:146
 msgid "Save Settings"
 msgstr "Сачувај подешавања"
 
-#: inc/AllAccessibleSettings.php:127
+#: inc/AllAccessibleSettings.php:151
 msgid "You may need to reload this page if your widget options are not visible"
 msgstr ""
 "Можда ћете морати поново да учитате ову страницу ако опције виџета нису "
 "видљиве"
 
-#: inc/AllAccessibleSettings.php:133
+#: inc/AllAccessibleSettings.php:157
 msgid "Version"
 msgstr "Верзија"
 
-#: inc/AllAccessibleSettings.php:134
+#: inc/AllAccessibleSettings.php:158
 msgid "Need Help"
 msgstr "Потребна помоћ"
 
-#: inc/AllAccessibleSettings.php:134
+#: inc/AllAccessibleSettings.php:158
 msgid "Contact Us"
 msgstr "Контактирај нас"
 
@@ -226,3 +195,49 @@ msgstr "АллАццессибле Теам"
 #. Author URI of the plugin/theme
 msgid "https://www.allaccessible.org/"
 msgstr "https://www.allaccessible.org/"
+
+#~ msgid ""
+#~ "Are you enjoying the AllAccessible Accessibility Plugin for WordPress?"
+#~ msgstr ""
+#~ "Уживате ли у АллАццессибле Додатној компоненти за приступачност за "
+#~ "WордПресс?"
+
+#~ msgid "Yes"
+#~ msgstr "Да"
+
+#~ msgid "No"
+#~ msgstr "Не"
+
+#~ msgid "Dismiss this notice"
+#~ msgstr "Odbaci obaveštenje"
+
+#~ msgid "Would you like to provide more feedback about our plugin?"
+#~ msgstr ""
+#~ "Желите ли да пружите више повратних информација о нашој додатној "
+#~ "компоненти?"
+
+#~ msgid "Yes, I would like to provide feedback"
+#~ msgstr "Да , желео бих да пружим повратне информације"
+
+#~ msgid ""
+#~ "Glad to hear you are enjoying it. Would you consider leaving a positive "
+#~ "review?"
+#~ msgstr ""
+#~ "Драго ми је да иујем да ућивате. Да ли бисте размотрили остављање "
+#~ "позитивне критике?"
+
+#~ msgid ""
+#~ "It really helps to support the plugin and help others to discover it too!"
+#~ msgstr "Заиста помаже да се подржи плугин и помогне другима да га открију!"
+
+#~ msgid "Yes, I will write a positive review."
+#~ msgstr "Да , написаћу позитивну критику."
+
+#~ msgid "Let's make this WordPress Site AllAccessible"
+#~ msgstr "Учинимо овај WордПресс сајт аллАццессибле"
+
+#~ msgid "is connected to"
+#~ msgstr "је повезан са"
+
+#~ msgid "with account ID"
+#~ msgstr "са ИД-ом налога"

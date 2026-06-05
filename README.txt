@@ -6,7 +6,7 @@ Tags: accessibility, wcag, ada, section 508, blind users, deaf users,
 Requires at least: 5.0
 Requires PHP: 6
 Tested up to: 6.1.1
-Stable tag: 1.2.6
+Stable tag: 1.2.7
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -91,6 +91,12 @@ Partners receive additional benefits including:
 
 == Screenshots ==
 
+1. Frontend accessibility widget allows users to modify their view of the website.
+2. The widget is customizable in the WP Admin area.
+3. Access to complete website accessibility audits in the AllAccessible dashboard.
+4. Widget and Accessibility engagement stats available in the AllAccessible dashboard.
+5. Manage Ai Remediation elements in the AllAccessible dashboard.
+
 == Support ==
 
 For Plugin Support, visit the <a href="http://support.allaccessible.org" target="_blank">AllAccessible Support Page</a>
@@ -115,6 +121,9 @@ Our goal is to simplify content management between both platforms. Please share 
 6. Verify the plugin is working on the homepage of the website. 
 
 == Changelog ==
+
+= 1.2.7 =
+* Translation hotfixes and additional languages
 
 = 1.2.6 =
 * Begin translations of WP plugin
