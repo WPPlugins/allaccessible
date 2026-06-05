@@ -4,8 +4,8 @@ Author URI: https://www.allaccessible.org/
 Contributors: allaccessible
 Tags: accessibility, wcag, ada, section 508, blind users, deaf users, 
 Requires at least: 5.0
-Tested up to: 6.0
-Stable tag: 1.1.6
+Tested up to: 6.1.1
+Stable tag: 1.1.7
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -16,6 +16,12 @@ A complete Accessibility platform to improve your website’s accessibility and 
 AllAccessible gives your users instant access to an array of accessibility tools and Ai auto-remediation library to adjust their browsing experience and make content more accessible to their needs. No coding is required, and our tool constantly checks your site to ensure all current content, new content, content changes, images, links, and page elements are always accessible through our always-on accessibility auditing and Ai remediation. 
 
 AllAccessible follows Web Content Accessibility Guidelines (WCAG) 2.1 success criteria which is the standard accepted by major international web accessibility legislation including the Americans with Disabilities Act (ADA), the European Accessibility Act (EAA), the Accessibility Canada Act (ACA), the UK Equality Act 2010, and more. AllAccessible increases the usability of your website, shows your organization’s commitment to digital inclusion, and helps protect you from potential lawsuits.
+
+This free plugin connects to AllAccessible's platform to streamline installation and configuration of the tool. Try our service with a free 7-day trial, no credit card required. Our service is $10/mo. Non-Profit organizations can apply for a free license here: https://www.allaccessible.org/get-allaccessible-for-free/
+
+Learn more at https://www.allaccessible.org/
+
+https://www.allaccessible.org/terms-conditions/
 
 [youtube https://www.youtube.com/watch?v=2AzLSsY0kFE]
 
@@ -43,7 +49,7 @@ AllAccessible currently includes the following features:
 
 For Plugin Support, visit the <a href="http://support.allaccessible.org">AllAccessible Support Page</a>
 
-= Allaccessible Would Love Your Feedback =
+= AllAccessible Would Love Your Feedback =
 
 Our goal is to simplify content management between both platforms. Please share any feedback using the <a href="https://www.allaccessible.org/feedback">AllAccessible Feedback Form.</a>
 
@@ -53,13 +59,16 @@ Our goal is to simplify content management between both platforms. Please share 
 
 2. Activate the plugin through the 'Plugins' menu in WordPress. You will find 'AllAccessible' menu in your WordPress admin panel. 
 
-3. Click this menu item to get to the settings page.
+3. Click this menu item to get to the settings page. The settings page make an API call to our service to retrieve plugin settings. The API call is only made when visiting the settings page.
 
-4. Under the AllAccessible Account Authorization area you'll have two options: If you have an existing account with AllAccesible, please add the account id in the field. If you do not have an account, simply verify your email address and click create account.
+4. Under the AllAccessible Account Authorization area you'll have two options: If you have an existing account with AllAccessible, please add the account id in the field. If you do not have an account, simply verify your email address and click create account.
 
 5. Verify the plugin is working on the homepage of the website. 
 
 == Changelog ==
+
+= 1.1.7 =
+* Improved Load Time
 
 = 1.1.6 =
 * WP 6.0 Compatibility
