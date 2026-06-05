@@ -243,6 +243,29 @@ function aacb_render_widget_customizer($site_options, $widget_settings_url) {
                     <?php _e('Save Settings', 'allaccessible'); ?>
                 </button>
 
+                <a
+                    href="#"
+                    id="show-troubleshooting-link"
+                    class="aacx-text-sm aacx-text-aacx-primary-600 hover:aacx-text-aacx-primary-700 aacx-underline aacx-flex aacx-items-center">
+                    <svg class="aacx-w-4 aacx-h-4 aacx-mr-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8.228 9c.549-1.165 2.03-2 3.772-2 2.21 0 4 1.343 4 3 0 1.4-1.278 2.575-3.006 2.907-.542.104-.994.54-.994 1.093m0 3h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                    </svg>
+                    <?php _e('Having trouble viewing updates?', 'allaccessible'); ?>
+                </a>
+
+                <div id="troubleshooting-buttons" class="aacx-hidden">
+                    <button
+                        type="button"
+                        id="invalidate-all-cache-button"
+                        class="aacx-px-6 aacx-py-4 aacx-bg-aacx-warning-50 aacx-text-aacx-warning-700 aacx-rounded-lg aacx-font-semibold aacx-text-sm hover:aacx-bg-aacx-warning-100 aacx-border-2 aacx-border-aacx-warning-300 aacx-transition-all aacx-flex aacx-items-center"
+                        title="<?php esc_attr_e('Clear all caches: browser, cookies, and server (full reset)', 'allaccessible'); ?>">
+                        <svg class="aacx-w-4 aacx-h-4 aacx-mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 12h14M5 12a2 2 0 01-2-2V6a2 2 0 012-2h14a2 2 0 012 2v4a2 2 0 01-2 2M5 12a2 2 0 00-2 2v4a2 2 0 002 2h14a2 2 0 002-2v-4a2 2 0 00-2-2m-2-4h.01M17 16h.01"/>
+                        </svg>
+                        <?php _e('Clear All Caches', 'allaccessible'); ?>
+                    </button>
+                </div>
+
                 <div id="save-status" class="aacx-hidden aacx-flex aacx-items-center aacx-text-sm">
                     <svg class="aacx-animate-spin aacx-h-5 aacx-w-5 aacx-text-aacx-primary-600 aacx-mr-2" fill="none" viewBox="0 0 24 24">
                         <circle class="aacx-opacity-25" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4"></circle>
@@ -259,6 +282,30 @@ function aacb_render_widget_customizer($site_options, $widget_settings_url) {
                 </div>
 
                 <div id="save-error" class="aacx-hidden aacx-text-sm aacx-text-red-600"></div>
+
+                <div id="reset-cache-success" class="aacx-hidden aacx-flex aacx-items-center aacx-text-sm aacx-text-aacx-secondary-600">
+                    <svg class="aacx-w-5 aacx-h-5 aacx-mr-2" fill="currentColor" viewBox="0 0 20 20">
+                        <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z"/>
+                    </svg>
+                    <?php _e('Cache cleared! Refresh your site to see changes.', 'allaccessible'); ?>
+                </div>
+
+                <div id="invalidate-cache-status" class="aacx-hidden aacx-flex aacx-items-center aacx-text-sm">
+                    <svg class="aacx-animate-spin aacx-h-5 aacx-w-5 aacx-text-aacx-warning-600 aacx-mr-2" fill="none" viewBox="0 0 24 24">
+                        <circle class="aacx-opacity-25" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4"></circle>
+                        <path class="aacx-opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4zm2 5.291A7.962 7.962 0 014 12H0c0 3.042 1.135 5.824 3 7.938l3-2.647z"></path>
+                    </svg>
+                    <span class="aacx-text-aacx-slate-600"><?php _e('Clearing all caches...', 'allaccessible'); ?></span>
+                </div>
+
+                <div id="invalidate-cache-success" class="aacx-hidden aacx-flex aacx-items-center aacx-text-sm aacx-text-aacx-secondary-600">
+                    <svg class="aacx-w-5 aacx-h-5 aacx-mr-2" fill="currentColor" viewBox="0 0 20 20">
+                        <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z"/>
+                    </svg>
+                    <?php _e('All caches cleared! Refresh your site to see changes.', 'allaccessible'); ?>
+                </div>
+
+                <div id="invalidate-cache-error" class="aacx-hidden aacx-text-sm aacx-text-red-600"></div>
             </div>
         </form>
             </div>
@@ -467,11 +514,26 @@ function aacb_render_widget_customizer($site_options, $widget_settings_url) {
                 success: function(response) {
                     console.log('✅ Settings saved:', response);
 
-                    // Clear cache so next page load gets fresh data
+                    // Clear server-side cache so next page load gets fresh data
                     $.post(ajaxurl, {
                         action: 'aacb_clear_cache',
                         _wpnonce: '<?php echo wp_create_nonce('aacb_clear_cache'); ?>'
                     });
+
+                    // Clear browser-side caches (localStorage and cookies)
+                    try {
+                        // Clear localStorage overrideOptions
+                        if (typeof localStorage !== 'undefined') {
+                            localStorage.removeItem('overrideOptions');
+                            console.log('✅ Cleared localStorage: overrideOptions');
+                        }
+
+                        // Clear aacxValidated cookie
+                        document.cookie = 'aacxValidated=; expires=Thu, 01 Jan 1970 00:00:00 UTC; path=/;';
+                        console.log('✅ Cleared cookie: aacxValidated');
+                    } catch (e) {
+                        console.warn('⚠️ Could not clear browser cache:', e);
+                    }
 
                     // Show success
                     $('#save-status').addClass('aacx-hidden');
@@ -495,6 +557,138 @@ function aacb_render_widget_customizer($site_options, $widget_settings_url) {
                     }, 5000);
                 }
             });
+        });
+
+        // Show troubleshooting link handler
+        $('#show-troubleshooting-link').on('click', function(e) {
+            e.preventDefault();
+
+            // Hide the link
+            $(this).addClass('aacx-hidden');
+
+            // Show the cache clearing button
+            $('#troubleshooting-buttons').removeClass('aacx-hidden');
+        });
+
+        // Reset cache button handler
+        $('#reset-cache-button').on('click', function(e) {
+            e.preventDefault();
+
+            console.log('🔄 Manually clearing browser cache and cookies...');
+
+            // Clear browser-side caches (localStorage and cookies)
+            try {
+                // Clear localStorage overrideOptions
+                if (typeof localStorage !== 'undefined') {
+                    localStorage.removeItem('overrideOptions');
+                    console.log('✅ Cleared localStorage: overrideOptions');
+                }
+
+                // Clear aacxValidated cookie
+                document.cookie = 'aacxValidated=; expires=Thu, 01 Jan 1970 00:00:00 UTC; path=/;';
+                console.log('✅ Cleared cookie: aacxValidated');
+
+                // Clear server-side cache too
+                $.post(ajaxurl, {
+                    action: 'aacb_clear_cache',
+                    _wpnonce: '<?php echo wp_create_nonce('aacb_clear_cache'); ?>'
+                }, function() {
+                    console.log('✅ Server cache cleared');
+                });
+
+                // Show success message
+                $('#reset-cache-success').removeClass('aacx-hidden');
+
+                // Hide success message after 5 seconds
+                setTimeout(function() {
+                    $('#reset-cache-success').addClass('aacx-hidden');
+                }, 5000);
+
+            } catch (e) {
+                console.error('❌ Could not clear cache:', e);
+                alert('<?php esc_js(_e('Error clearing cache. Please check browser console.', 'allaccessible')); ?>');
+            }
+        });
+
+        // Clear all caches button handler (browser + server)
+        $('#invalidate-all-cache-button').on('click', function(e) {
+            e.preventDefault();
+
+            console.log('🔄 Clearing all caches (browser + server)...');
+
+            // Show loading status
+            $('#invalidate-cache-status').removeClass('aacx-hidden');
+            $('#invalidate-cache-success').addClass('aacx-hidden');
+            $('#invalidate-cache-error').addClass('aacx-hidden');
+
+            try {
+                // Step 1: Clear browser-side caches (localStorage and cookies)
+                if (typeof localStorage !== 'undefined') {
+                    localStorage.removeItem('overrideOptions');
+                    console.log('✅ Cleared localStorage: overrideOptions');
+                }
+
+                document.cookie = 'aacxValidated=; expires=Thu, 01 Jan 1970 00:00:00 UTC; path=/;';
+                console.log('✅ Cleared cookie: aacxValidated');
+
+                // Step 2: Clear WordPress transient cache
+                $.post(ajaxurl, {
+                    action: 'aacb_clear_cache',
+                    _wpnonce: '<?php echo wp_create_nonce('aacb_clear_cache'); ?>'
+                }, function() {
+                    console.log('✅ WordPress cache cleared');
+                });
+
+                // Step 3: Call Lambda API to invalidate server cache
+                const accountID = $('input[name="accountID"]').val();
+
+                if (accountID) {
+                    $.ajax({
+                        url: 'https://api.allaccessible.org/cache/invalidate-license',
+                        method: 'POST',
+                        contentType: 'application/json',
+                        data: JSON.stringify({ accountId: accountID }),
+                        success: function(response) {
+                            console.log('✅ Lambda cache invalidated:', response);
+
+                            // Hide loading, show success
+                            $('#invalidate-cache-status').addClass('aacx-hidden');
+                            $('#invalidate-cache-success').removeClass('aacx-hidden');
+
+                            // Hide success message after 5 seconds
+                            setTimeout(function() {
+                                $('#invalidate-cache-success').addClass('aacx-hidden');
+                            }, 5000);
+                        },
+                        error: function(xhr, status, error) {
+                            console.error('❌ Lambda cache invalidation failed:', error);
+
+                            // Hide loading, show error
+                            $('#invalidate-cache-status').addClass('aacx-hidden');
+                            $('#invalidate-cache-error').removeClass('aacx-hidden').text('<?php esc_js(_e('Server cache invalidation failed. Browser cache was cleared.', 'allaccessible')); ?>');
+
+                            setTimeout(function() {
+                                $('#invalidate-cache-error').addClass('aacx-hidden');
+                            }, 5000);
+                        }
+                    });
+                } else {
+                    console.warn('⚠️ No account ID found, skipping server cache invalidation');
+
+                    // Hide loading, show partial success
+                    $('#invalidate-cache-status').addClass('aacx-hidden');
+                    $('#invalidate-cache-success').removeClass('aacx-hidden');
+
+                    setTimeout(function() {
+                        $('#invalidate-cache-success').addClass('aacx-hidden');
+                    }, 5000);
+                }
+
+            } catch (e) {
+                console.error('❌ Could not clear caches:', e);
+                $('#invalidate-cache-status').addClass('aacx-hidden');
+                $('#invalidate-cache-error').removeClass('aacx-hidden').text('<?php esc_js(_e('Error clearing caches. Please check browser console.', 'allaccessible')); ?>');
+            }
         });
     });
     </script>

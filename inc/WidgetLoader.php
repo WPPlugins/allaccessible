@@ -42,7 +42,7 @@ class AllAccessible_WidgetLoader {
 
         // Free users: Load free widget from CDN
         if (empty($account_id)) {
-            $account_id = 'free'; // For tracking purposes
+            $account_id = 'wp_vFtGhKjLm'; // Free for tracking purposes
             $widget_src = 'https://api.allaccessible.org/widget/wp_vFtGhKjLm.js';
         } else {
             // Premium users: Load custom widget from CDN
