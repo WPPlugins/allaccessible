@@ -5,7 +5,7 @@ Contributors: allaccessible
 Tags: accessibility, wcag, ada, section 508, blind users, deaf users, 
 Requires at least: 5.0
 Tested up to: 6.1.1
-Stable tag: 1.2
+Stable tag: 1.2.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -66,6 +66,9 @@ Our goal is to simplify content management between both platforms. Please share 
 5. Verify the plugin is working on the homepage of the website. 
 
 == Changelog ==
+
+= 1.2.1 =
+*Improved load time and widget configuration options
 
 = 1.2 =
 * Added Widget customization options in the widget settings page
