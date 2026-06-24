@@ -6,7 +6,7 @@ Tags: accessibility, wcag, ada, accessibility widget, eaa
 Requires at least: 5.5
 Tested up to: 7.0
 Requires PHP: 7.4
-Stable tag: 2.1.4
+Stable tag: 2.1.5
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -237,6 +237,10 @@ The free accessibility widget runs entirely in the visitor's browser and adjusts
 * Trust Center: https://www.allaccessible.org/trust-center
 
 == Changelog ==
+
+= 2.1.5 =
+* Fixed: the settings page could fail to load on sites where the AllAccessible account wasn't connected — it now loads reliably and points you to reconnect.
+* Fixed: the Agentic Fixes page could fail to load when our service was briefly unreachable — it now degrades gracefully instead of erroring.
 
 = 2.1.4 =
 * Fixed: admin pages no longer hang when our service is briefly slow or unreachable — checks now fail fast instead of stalling the page.
