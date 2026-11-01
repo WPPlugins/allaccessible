@@ -666,10 +666,12 @@ class AllAccessible_ApiClient {
      * a transient for 30 min so the dashboard widget can render without
      * hammering the API.
      *
-     * @param bool $force_refresh Skip transient cache when true.
+     * @param bool     $force_refresh Skip transient cache when true.
+     * @param int|null $short_ttl     When set, a successful fetch is cached for this many
+     *                                seconds only and the last-good copy is not updated.
      * @return array|WP_Error
      */
-    public function get_manifest_summary($force_refresh = false, $status = null) {
+    public function get_manifest_summary($force_refresh = false, $status = null, $short_ttl = null) {
         $valid_status = in_array($status, array('draft', 'approved', 'reverted'), true) ? $status : null;
         $this->_summary_status_filter = $valid_status;
         // Cache key includes status so each tab keeps a separate transient.
@@ -714,6 +716,12 @@ class AllAccessible_ApiClient {
         if ($status) {
             $args['status'] = $status;
         }
+        // A forced refresh follows a write (approve/revert redirect). Ask the
+        // server for a read-your-writes answer so a lagging replica cannot
+        // hand back the just-approved fix as still pending.
+        if ($force_refresh) {
+            $args['fresh'] = '1';
+        }
 
         $url = self::API_BASE_URL . self::PLUGIN_API_PREFIX . '/manifest/summary?' . http_build_query($args);
         $response = $this->remote_with_retry($url, array(
@@ -731,8 +739,18 @@ class AllAccessible_ApiClient {
             return $stale !== false ? $stale : $decoded;
         }
 
-        AllAccessible_SummaryCache::remember_success($cache_key, $decoded);
+        if ($short_ttl) {
+            AllAccessible_SummaryCache::remember_short($cache_key, $decoded, $short_ttl);
+        } else {
+            AllAccessible_SummaryCache::remember_success($cache_key, $decoded);
+        }
         return $decoded;
+    }
+
+    /** Shorten the cached fresh summary for a status tab so the next visit refetches soon. */
+    public function shorten_manifest_summary_cache($status, $ttl) {
+        $valid_status = in_array($status, array('draft', 'approved', 'reverted'), true) ? $status : null;
+        AllAccessible_SummaryCache::shorten(self::CACHE_MANIFEST_SUMMARY . ($valid_status ? ('_' . $valid_status) : ''), $ttl);
     }
 
     /** Per-call status filter — set by get_manifest_summary, read by URL builder. */
