@@ -26,6 +26,66 @@ class AllAccessible_DashboardBanner {
     private function __construct() {
         add_action('admin_notices', array($this, 'show_setup_notice'));
         add_action('wp_ajax_aacb_dismiss_setup_notice', array($this, 'dismiss_notice'));
+        add_action('admin_notices', array($this, 'show_statement_notice'));
+        add_action('wp_ajax_aacb_dismiss_statement_notice', array($this, 'dismiss_statement_notice'));
+    }
+
+    /**
+     * One reminder, 7 days after first activation, for connected sites that
+     * still have no linked accessibility statement page. Never on plugin
+     * screens (the Dashboard card covers those). Dismiss once, gone for good.
+     */
+    public function show_statement_notice() {
+        if (!current_user_can('manage_options') || !get_option('aacb_accountID')) {
+            return;
+        }
+        if (get_option('aacb_statement_notice_dismissed')) {
+            return;
+        }
+        $screen = function_exists('get_current_screen') ? get_current_screen() : null;
+        if ($screen && strpos((string) $screen->id, 'allaccessible') !== false) {
+            return;
+        }
+        $since = (int) get_option('aacb_first_activated_at');
+        if (!$since || (time() - $since) < 7 * DAY_IN_SECONDS) {
+            return;
+        }
+        if (!class_exists('AllAccessible_StatementPage')) {
+            return;
+        }
+        $s = AllAccessible_StatementPage::status();
+        if (!empty($s['published']) && !empty($s['registered'])) {
+            return;
+        }
+        $url = admin_url('admin.php?page=allaccessible#aacb-statement-card');
+        ?>
+        <div class="notice notice-info is-dismissible aacb-statement-notice">
+            <p>
+                <strong><?php esc_html_e('AllAccessible:', 'allaccessible'); ?></strong>
+                <?php esc_html_e('Your site does not have an accessibility statement page linked yet. We can draft one from your dashboard statement in a minute.', 'allaccessible'); ?>
+                <a href="<?php echo esc_url($url); ?>"><?php esc_html_e('Set it up', 'allaccessible'); ?> →</a>
+            </p>
+        </div>
+        <script>
+        jQuery(document).ready(function($) {
+            $('.aacb-statement-notice').on('click', '.notice-dismiss', function() {
+                $.post(ajaxurl, {
+                    action: 'aacb_dismiss_statement_notice',
+                    nonce: '<?php echo wp_create_nonce('aacb_dismiss_statement_notice'); ?>'
+                });
+            });
+        });
+        </script>
+        <?php
+    }
+
+    public function dismiss_statement_notice() {
+        check_ajax_referer('aacb_dismiss_statement_notice', 'nonce');
+        if (!current_user_can('manage_options')) {
+            wp_send_json_error();
+        }
+        update_option('aacb_statement_notice_dismissed', true, false);
+        wp_send_json_success();
     }
 
     /**

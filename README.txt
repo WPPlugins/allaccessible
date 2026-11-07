@@ -6,7 +6,7 @@ Tags: accessibility, wcag, ada, accessibility widget, eaa
 Requires at least: 5.5
 Tested up to: 7.1.4
 Requires PHP: 7.4
-Stable tag: 2.1.8
+Stable tag: 2.2.0
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -249,6 +249,21 @@ The free accessibility widget runs entirely in the visitor's browser and adjusts
 * Trust Center: https://www.allaccessible.org/trust-center
 
 == Changelog ==
+
+= 2.2.0 =
+* Stronger site connection. Each WordPress site now holds its own private credential for AllAccessible, set up automatically on update. Approving or editing fixes and image descriptions from WordPress requires this version. Thanks to kta1kri for responsibly reporting.
+* Redesigned plugin dashboard. One health card now answers "is my site OK?" in plain words, tells you when the score only covers part of your site or the last scan is stale, and carries one clear next action.
+* Scan from the dashboard. When a scan is due, the scan runs right from the overview with live progress, no trip to another page.
+* When a scan can't start, the plugin now says why (one already running, or your plan's scan window) instead of reporting it as started. The dashboard's last-scan and next-scan dates now match the page freshness note.
+* At-a-glance tiles replace the old stat strip: fixes live on your site, items waiting for a person, images with alt text, and pageviews, each with a plain-language status.
+* Agentic Fixes and Image AI pages use the same status-first layout, and the free preview is labeled clearly.
+* Getting Started is now a numbered checklist with the next step's action inline, including creating your Accessibility Statement page without leaving the card.
+* Accessibility Statement guide: if a statement page already exists we ask whether to use it before creating anything, and creating a new one lets you choose draft or publish.
+* Accessibility Statement guide. Create your statement from the plugin, publish it as a page, and link it to AllAccessible so the widget footer points your visitors to it. The setup wizard includes this step too.
+* A gentle reminder appears after a week if your statement isn't published yet. Dismiss it once and it stays gone.
+* Links from the plugin into your AllAccessible dashboard now open the right site every time, including from the Agentic Fixes and Image AI pages.
+* Improved color contrast on secondary text, and admin notices from WordPress or other plugins no longer land inside the page header.
+* Works properly at phone width: headers stack, wide tables scroll, buttons go full width.
 
 = 2.1.8 =
 * Your widget keeps working as the free widget if the plugin's account link ever goes stale, instead of disappearing. Reconnect from Account at any time.
