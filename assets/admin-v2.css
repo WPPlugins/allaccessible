@@ -1277,3 +1277,36 @@
 /* 2.2 — pills placed directly in a column stack must not stretch to the column width. */
 .aacx-v2 .aacx-v2__stack > .aacx-v2__ai-badge,
 .aacx-v2 .aacx-v2__stack > .aacx-v2__badge { align-self: flex-start; }
+
+/* 2.2.1 — What's New dialog (inc/WhatsNew.php). Printed in admin_footer, so the
+ * panel carries .aacx-v2 itself to pick up tokens + button styles. */
+body.aacb-modal-open { overflow: hidden; }
+.aacb-modal { position: fixed; inset: 0; z-index: 100100; display: flex; align-items: center; justify-content: center; padding: 16px; }
+.aacb-modal[hidden] { display: none; }
+.aacb-modal__backdrop { position: absolute; inset: 0; background: rgba(15, 23, 42, 0.55); }
+.aacb-modal .aacb-modal__panel { position: relative; width: 100%; max-width: 560px; max-height: calc(100vh - 32px); overflow: auto; background: var(--aacx-surface); color: var(--aacx-text); border: 1px solid var(--aacx-border); border-radius: var(--aacx-radius-lg); box-shadow: var(--aacx-shadow-xl); padding: var(--aacx-space-6); font-family: var(--aacx-font-sans); }
+.aacb-modal .aacb-modal__panel:focus { outline: 2px solid var(--aacx-primary-600); outline-offset: 2px; }
+.aacb-modal__close { position: absolute; top: 12px; right: 12px; width: 32px; height: 32px; border: 0; border-radius: 50%; background: transparent; color: var(--aacx-text-muted); font-size: 22px; line-height: 1; cursor: pointer; }
+.aacb-modal__close:hover, .aacb-modal__close:focus { background: var(--aacx-surface-alt); color: var(--aacx-text-strong); outline: 2px solid var(--aacx-primary-600); }
+.aacb-modal__eyebrow { font-size: var(--aacx-text-xs); font-weight: var(--aacx-weight-bold); letter-spacing: .08em; text-transform: uppercase; color: var(--aacx-ai-700); margin: 0 0 4px; }
+.aacb-modal .aacb-modal__title { margin: 0 0 var(--aacx-space-5); padding-right: 36px; font-size: var(--aacx-text-xl); color: var(--aacx-text-strong); }
+.aacb-modal__item { display: flex; gap: var(--aacx-space-3); padding: var(--aacx-space-4) 0; border-top: 1px solid var(--aacx-border); }
+.aacb-modal__item h3 { margin: 0 0 4px; font-size: var(--aacx-text-base); color: var(--aacx-text-strong); }
+.aacb-modal__item p { margin: 0; font-size: var(--aacx-text-sm); color: var(--aacx-text-muted); line-height: 1.55; }
+.aacb-modal__num { flex: 0 0 28px; width: 28px; height: 28px; display: inline-flex; align-items: center; justify-content: center; border-radius: 50%; background: var(--aacx-primary-50); color: var(--aacx-primary-700); font-size: var(--aacx-text-sm); font-weight: var(--aacx-weight-bold); }
+.aacb-modal__foot { margin: var(--aacx-space-4) 0 0; display: flex; justify-content: flex-end; }
+@media (prefers-color-scheme: dark) {
+  body .aacb-modal__backdrop { background: rgba(0, 0, 0, 0.75); }
+  body .aacb-modal .aacb-modal__panel { background: #000 !important; border-color: #fff !important; }
+  body .aacb-modal .aacb-modal__item { border-color: #333 !important; }
+  body .aacb-modal .aacb-modal__num { background: #0a0a0a !important; color: var(--aacx-primary-400) !important; }
+  body .aacb-modal .aacb-modal__close:hover, body .aacb-modal .aacb-modal__close:focus { background: #0a0a0a !important; }
+}
+
+/* 2.2.1 — Statement nudge, inline Overview variant (inc/StatementNudge.php). */
+.aacx-v2 .aacb-statement-nudge--inline { padding: var(--aacx-space-5) var(--aacx-space-6); display: flex; justify-content: space-between; align-items: center; gap: var(--aacx-space-4); flex-wrap: wrap; margin-bottom: var(--aacx-space-6); border-left: 4px solid var(--aacx-ai-700); }
+.aacx-v2 .aacb-statement-nudge__eyebrow { font-size: var(--aacx-text-xs); font-weight: var(--aacx-weight-bold); letter-spacing: .08em; text-transform: uppercase; color: var(--aacx-ai-700); margin-bottom: 2px; }
+.aacx-v2 .aacb-statement-nudge__text strong { font-size: var(--aacx-text-base); color: var(--aacx-text-strong); }
+.aacx-v2 .aacb-statement-nudge__text p { margin: 4px 0 0; font-size: var(--aacx-text-sm); color: var(--aacx-text-muted); max-width: 64ch; }
+.aacx-v2 .aacb-statement-nudge__actions { display: flex; gap: var(--aacx-space-2); flex-shrink: 0; flex-wrap: wrap; }
+@media (max-width: 782px) { .aacx-v2 .aacb-statement-nudge__actions { width: 100%; } .aacx-v2 .aacb-statement-nudge__actions .aacx-v2__btn { flex: 1; } }

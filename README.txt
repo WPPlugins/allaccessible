@@ -4,9 +4,9 @@ Author URI: https://www.allaccessible.org/
 Contributors: allaccessible
 Tags: accessibility, wcag, ada, accessibility widget, eaa
 Requires at least: 5.5
-Tested up to: 7.1.4
+Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 2.2.0
+Stable tag: 2.2.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -249,6 +249,14 @@ The free accessibility widget runs entirely in the visitor's browser and adjusts
 * Trust Center: https://www.allaccessible.org/trust-center
 
 == Changelog ==
+
+
+= 2.2.1 =
+* What's new in 2.2, in the plugin. After an update, a short release-notes dialog on the AllAccessible overview walks you through what changed, starting with your accessibility statement page. Reopen it any time from the "What's new" button in the page header.
+* The accessibility statement reminder now appears right away on AllAccessible pages and your WordPress Dashboard when no statement page is linked yet, instead of waiting a week. One click creates the page; "Not now" hides the reminder for good, and it disappears on its own once the page is linked.
+* Removed a needless background retry after the site credential is set up successfully.
+* Refresh from AllAccessible. When your statement wording changes in the dashboard, one button on the statement card replaces the page text with the current wording, keeps your contact details, and leaves the previous version in the page's revisions.
+* All 17 languages are complete again. The 2.2.0 dashboard text had shipped in English only for non-English admins; every string is now translated.
 
 = 2.2.0 =
 * Stronger site connection. Each WordPress site now holds its own private credential for AllAccessible, set up automatically on update. Approving or editing fixes and image descriptions from WordPress requires this version. Thanks to kta1kri for responsibly reporting.

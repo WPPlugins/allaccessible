@@ -3,7 +3,7 @@
 Plugin Name: AllAccessible
 Plugin URI: https://www.allaccessible.org/platform/wordpress/
 Description: Accessibility for WordPress that lands in your pages. A customizable visitor widget on every plan, plus AllAccessible agents that scan your site, draft WCAG fixes, and apply them only after you approve.
-Version: 2.2.0
+Version: 2.2.1
 Requires at least: 5.5
 Tested up to: 7.1.4
 Requires PHP: 7.4
@@ -120,6 +120,8 @@ aacb_require_if_exists('inc/AdminBar.php');
 aacb_require_if_exists('inc/ReviewNudge.php');
 aacb_require_if_exists('inc/StatementPage.php');
 aacb_require_if_exists('inc/GettingStarted.php');
+aacb_require_if_exists('inc/StatementNudge.php');
+aacb_require_if_exists('inc/WhatsNew.php');
 
 // Guard registrations: a skipped file above means its class is absent, so
 // class_exists prevents a fatal here too.
@@ -130,6 +132,8 @@ if (class_exists('AllAccessible_AdminBar'))         { AllAccessible_AdminBar::re
 if (class_exists('AllAccessible_ReviewNudge'))      { AllAccessible_ReviewNudge::register(); }
 if (class_exists('AllAccessible_StatementPage'))    { AllAccessible_StatementPage::register(); }
 if (class_exists('AllAccessible_GettingStarted'))   { AllAccessible_GettingStarted::register(); }
+if (class_exists('AllAccessible_StatementNudge'))   { AllAccessible_StatementNudge::register(); }
+if (class_exists('AllAccessible_WhatsNew'))         { AllAccessible_WhatsNew::register(); }
 
 
 /**

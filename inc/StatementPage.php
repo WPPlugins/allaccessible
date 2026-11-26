@@ -123,7 +123,7 @@ class AllAccessible_StatementPage {
         if ($phone !== '') {
             $contact .= ($contact !== '' ? ' ' . esc_html__('or call', 'allaccessible') . ' ' : '') . esc_html($phone);
         }
-        return '<h3>' . esc_html__('Tell us about a problem', 'allaccessible') . '</h3>'
+        return '<h3>' . esc_html__('Accessibility contact', 'allaccessible') . '</h3>'
              . '<p>' . esc_html__('If something on this site is hard to use, please let us know', 'allaccessible')
              . ': ' . $contact . '. '
              . esc_html__('Include the page address and what went wrong.', 'allaccessible') . '</p>';
@@ -162,6 +162,31 @@ class AllAccessible_StatementPage {
         update_post_meta($id, self::META_KEY, 1);
         update_option(self::OPTION_PAGE_ID, (int) $id, false);
         return self::describe(get_post($id), 'option');
+    }
+
+    /**
+     * Replace the statement text on a page we created with the current wording
+     * from the dashboard. The contact block is rebuilt from the saved contact
+     * details; WordPress keeps the previous body as a revision.
+     *
+     * @return array|WP_Error describe() of the page
+     */
+    public static function refresh_page() {
+        $s = self::status();
+        if (!$s['page'] || !in_array($s['page']['source'], array('option', 'meta'), true)) {
+            return new WP_Error('aacb_not_owned', __('Only a page created by the plugin can be refreshed.', 'allaccessible'));
+        }
+        $body = self::statement_html();
+        if (trim(strip_tags($body)) === '') {
+            return new WP_Error('aacb_statement_empty', __('Could not fetch the current statement wording. Try again in a minute.', 'allaccessible'));
+        }
+        $contact = get_option(self::OPTION_CONTACT, array());
+        $contact = is_array($contact) ? $contact : array();
+        $id = wp_update_post(array('ID' => (int) $s['page']['id'], 'post_content' => $body . self::contact_block($contact)), true);
+        if (is_wp_error($id)) {
+            return $id;
+        }
+        return self::describe(get_post((int) $id), 'option');
     }
 
     /**
@@ -257,6 +282,9 @@ class AllAccessible_StatementPage {
                 break;
             case 'adopt':
                 $r = self::adopt_existing(isset($_POST['page_id']) ? (int) $_POST['page_id'] : 0);
+                break;
+            case 'refresh':
+                $r = self::refresh_page();
                 break;
             case 'registered': // the browser posted statementUrl to the app and got 200
                 $url = isset($_POST['url']) ? esc_url_raw(wp_unslash($_POST['url'])) : '';
@@ -366,8 +394,11 @@ class AllAccessible_StatementPage {
                                 <a class="aacx-v2__btn aacx-v2__btn--secondary aacx-v2__btn--sm" href="<?php echo esc_url($s['page']['url']); ?>" target="_blank" rel="noopener"><?php esc_html_e('View page', 'allaccessible'); ?></a>
                                 <a class="aacx-v2__btn aacx-v2__btn--secondary aacx-v2__btn--sm" href="<?php echo esc_url($s['edit_url']); ?>"><?php esc_html_e('Edit wording', 'allaccessible'); ?></a>
                             <?php endif; ?>
+                            <button type="button" class="aacx-v2__btn aacx-v2__btn--ghost aacx-v2__btn--sm" data-act="refresh" data-arm="<?php esc_attr_e('Click again to replace the page text', 'allaccessible'); ?>"><?php esc_html_e('Refresh from AllAccessible', 'allaccessible'); ?></button>
                         </div>
                     </div>
+                    <p class="aacb-done__meta" style="margin-top:var(--aacx-space-2);color:var(--aacx-text-muted);font-size:var(--aacx-text-xs);"><?php esc_html_e('Refresh replaces the statement text with the current wording from your AllAccessible dashboard. Your contact details stay, and the previous version is kept in the page\'s revisions.', 'allaccessible'); ?></p>
+                    <p class="aacb-statement-msg" role="status" aria-live="polite" style="margin:var(--aacx-space-2) 0 0;font-size:var(--aacx-text-sm);"></p>
                     <label style="display:flex; gap: var(--aacx-space-2); align-items:center; margin-top: var(--aacx-space-3); font-size: var(--aacx-text-sm);">
                         <input type="checkbox" data-act="footer" <?php checked($s['footer']); ?>>
                         <?php esc_html_e('Also add a small “Accessibility statement” link at the bottom of every page', 'allaccessible'); ?>
@@ -450,6 +481,10 @@ class AllAccessible_StatementPage {
                         var banner = root.querySelector('.aacb-statement-found'); if (banner) banner.hidden = true;
                         return;
                     }
+                    if (act === 'refresh' && btn.getAttribute('data-armed') !== '1') {
+                        btn.setAttribute('data-armed', '1'); btn.textContent = btn.getAttribute('data-arm'); btn.classList.add('aacx-v2__btn--secondary');
+                        return;
+                    }
                     if (act === 'link') {
                         btn.disabled = true; say(T.working);
                         registerWithApp(btn.getAttribute('data-page-url')).then(finish);
@@ -467,8 +502,11 @@ class AllAccessible_StatementPage {
                     post(fields).then(function (res) {
                         if (!res || !res.success) { say((res && res.data && res.data.message) || T.failed); btn.disabled = false; return; }
                         var page = res.data && res.data.page;
+                        // A new draft goes straight to the editor so the owner can read
+                        // and publish it; a published page stays here (it is already live).
+                        if (act === 'create' && page && page.status !== 'publish' && res.data.edit_url) { window.location.href = res.data.edit_url; return 'redirected'; }
                         if (page && page.status === 'publish') { return registerWithApp(page.url); }
-                    }).then(finish);
+                    }).then(function (r) { if (r !== 'redirected') finish(); });
                 });
                 root.addEventListener('change', function (e) {
                     var cb = e.target.closest('input[data-act="footer"]'); if (!cb) return;

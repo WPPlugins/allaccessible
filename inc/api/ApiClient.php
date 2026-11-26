@@ -1185,6 +1185,10 @@ class AllAccessible_ApiClient {
         $this->save_option_no_autoload(self::PLUGIN_SECRET_CANON_OPT, $decoded['canonicalSiteUrl']);
         $this->save_option_no_autoload('aacb_plugin_secret_version',  AACB_VERSION);
 
+        // A retry queued by an earlier failure would now repeat the challenge
+        // round trip for nothing.
+        wp_clear_scheduled_hook('aacb_fetch_plugin_secret_event');
+
         return $decoded['pluginSecret'];
     }
 

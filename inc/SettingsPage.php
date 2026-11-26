@@ -448,7 +448,8 @@ class AllAccessible_SettingsPage {
                     </div>
                     <p class="aacx-v2__page-desc"><?php esc_html_e('Accessibility widget and human-in-the-loop agentic AI remediation for your site.', 'allaccessible'); ?></p>
                 </div>
-                <div style="display: flex; gap: var(--aacx-space-2); flex-shrink: 0;">
+                <div style="display: flex; gap: var(--aacx-space-2); flex-shrink: 0; flex-wrap: wrap;">
+                    <?php if (class_exists('AllAccessible_WhatsNew')) { AllAccessible_WhatsNew::render_link(); } ?>
                     <a href="<?php echo esc_url($site_url . '/?aacb_preview=true'); ?>" target="_blank" rel="noopener" class="aacx-v2__btn aacx-v2__btn--secondary"><?php esc_html_e('Preview widget', 'allaccessible'); ?></a>
                     <?php if ($has_account): ?>
                         <a href="<?php echo esc_url($deeplink_base); ?>" target="_blank" rel="noopener" class="aacx-v2__btn aacx-v2__btn--primary"><?php esc_html_e('Open dashboard', 'allaccessible'); ?> →</a>
@@ -456,6 +457,8 @@ class AllAccessible_SettingsPage {
                 </div>
             </header>
             <hr class="wp-header-end">
+
+            <?php if (class_exists('AllAccessible_StatementNudge')) { AllAccessible_StatementNudge::render_inline(); } ?>
 
             <?php if ($has_account) : ?>
                 <?php
