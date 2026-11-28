@@ -925,7 +925,12 @@
   }
 }
 
-
+/* ──────────────────────────────────────────────────────────────────
+ * 2026-06-01: Free-tier AI preview blur teaser (Aikido pattern).
+ * Real cards render normally for the first N items, the rest get
+ * `.aacb-locked-card` wrapper which blurs caption text and disables
+ * interaction. Single upgrade CTA appears below the grid.
+ * ────────────────────────────────────────────────────────────────── */
 /* Safety net: `.aacb-image-grid` had no rule of its own, so markup that
    carried only that class (the free-tier preview grid) fell back to block
    layout and rendered one full-width image per row. Grid here too, so the
@@ -1172,6 +1177,12 @@
 .aacx-v2 .aacb-live-strip--success { background: var(--aacx-ok-50, #ecfdf3); border-color: var(--aacx-ok-200, #abefc6); color: var(--aacx-ok-700, #067647); }
 .aacx-v2 .aacb-live-strip--warn    { background: var(--aacx-warn-50, #fffaeb); border-color: var(--aacx-warn-200, #fedf89); color: var(--aacx-warn-700, #b54708); }
 .aacx-v2 .notice p { margin: .5em 0; }
+
+/* ============================================================================
+ * 2.2 — "Status first" components. Shared by Dashboard, Agentic Fixes, Image
+ * alt text. One primary button per card; status is written in words, never
+ * color alone. See docs/superpowers/plans/2026-11-04-wp-plugin-2-2-dashboard-redesign.md
+ * ============================================================================ */
 
 /* Stat tiles: label → value → status-in-words. */
 .aacb-tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 0; background: var(--aacx-surface); border: 1px solid var(--aacx-border); border-radius: var(--aacx-radius-md); padding: var(--aacx-space-1) var(--aacx-space-2); margin-bottom: var(--aacx-space-6); }

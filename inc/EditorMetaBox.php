@@ -82,7 +82,7 @@ class AllAccessible_EditorMetaBox {
             array(),
             aacb_asset_ver('admin-v2.css')
         );
-        
+        // The rescan button is driven by the inline admin-ajax script in
         // render_meta_box(); no separate JS asset is needed here.
     }
 

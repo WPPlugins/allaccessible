@@ -63,7 +63,22 @@ require_once plugin_dir_path(__FILE__) . 'inc/SentryClient.php';
 require_once plugin_dir_path(__FILE__) . 'inc/SentryBrowser.php';      
 AllAccessible_Sentry::init();
 AllAccessible_SentryBrowser::register();
-
+/**
+ * Guarded require: load a plugin file only if it exists.
+ *
+ * A partial/failed plugin update (some files copied, others not) previously
+ * fataled the ENTIRE site, because an unguarded `require_once` on a missing
+ * file is a fatal error during plugin load — white-screening wp-admin and the
+ * front end (Sentry WORDPRESS-PLUGIN-R/S: missing inc/PostLinkBackfill.php).
+ *
+ * Now a missing non-core file is reported to Sentry once and skipped, so the
+ * rest of the plugin still loads. Sentry is already initialised above, so
+ * reporting is safe here. The four bootstrap files (constants, Debug,
+ * SentryClient, SentryBrowser) above intentionally stay unguarded — without
+ * them nothing, including this reporter, can function.
+ *
+ * @return bool true if the file was loaded.
+ */
 function aacb_require_if_exists($relative_path) {
     $full = plugin_dir_path(__FILE__) . $relative_path;
     if (file_exists($full)) {

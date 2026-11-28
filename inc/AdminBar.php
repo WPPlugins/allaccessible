@@ -165,7 +165,7 @@ final class AllAccessible_AdminBar {
             return;
         }
 
-        
+        // JS — bind click on the scan trigger, POST to admin-ajax, toast.
         $handle = 'aacb-admin-bar-js';
         wp_register_script($handle, false, array(), AACB_VERSION, true);
         wp_enqueue_script($handle);

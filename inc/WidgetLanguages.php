@@ -1,5 +1,16 @@
 <?php
-
+/**
+ * Widget UI languages offered by the "Widget Language" card.
+ *
+ * GENERATED COPY of allaccessible-widget/src/i18n/supported-languages.json
+ * (the source of truth the widget itself ships). Do not hand-edit: regenerate
+ * from the JSON. Parity is enforced by
+ * plugins/docs/conformance/check-widget-languages.php, so a language added
+ * here that the widget does not ship fails the conformance gates.
+ *
+ * @package AllAccessible
+ * @since 2.1.7
+ */
 
 if (!defined('ABSPATH')) {
     die('You are not allowed to call this page directly.');

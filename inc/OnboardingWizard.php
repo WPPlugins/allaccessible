@@ -953,7 +953,14 @@ class AllAccessible_OnboardingWizard {
         wp_send_json_success();
     }
 
-    
+    /**
+     * AJAX relay: account creation / site linking.
+     *
+     * The browser posts same-origin to admin-ajax and PHP relays to the
+     * AllAccessible API server-to-server. The old direct cross-origin
+     * call from wp-admin was silently killed by ad blockers, security
+     * plugins, and CORS-mangling proxies on some hosts.
+     */
     public function ajax_add_site() {
         check_ajax_referer('aacb_wizard_nonce', 'nonce');
 

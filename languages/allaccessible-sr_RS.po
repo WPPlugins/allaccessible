@@ -1,0 +1,4559 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: AllAccessible 2.1.8\n"
+"Report-Msgid-Bugs-To: support@allaccessible.org\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-06-03 13:39-0400\n"
+"PO-Revision-Date: 2026-11-01 16:56+0000\n"
+"Language: sr\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<12 || n%100>14) ? 1 : 2);\n"
+"X-Generator: AllAccessible i18n pipeline\n"
+"X-Poedit-Basepath: .\n"
+
+#: allaccessible.php:236
+msgid "Account settings saved successfully"
+msgstr "Podešavanja naloga su uspešno sačuvana"
+
+#: allaccessible.php:270
+msgid "Unauthorized access"
+msgstr "Neovlašćen pristup"
+
+#: allaccessible.php:298
+msgid "Plugin data has been reset successfully"
+msgstr "Подаци додатка су успешно ресетовани"
+
+#: allaccessible.php:312
+#: allaccessible.php:408
+#: allaccessible.php:507
+#: inc/DeactivationSurvey.php:286
+#: inc/GettingStarted.php:161
+#: inc/SettingsPage.php:1982
+#: inc/StatementPage.php:271
+msgid "Unauthorized"
+msgstr "Neovlašćeno"
+
+#: allaccessible.php:446
+msgid "Still finishing setup — wait a few seconds and try again."
+msgstr "Подешавање се још увек довршава — сачекајте неколико секунди и покушајте поново."
+
+#: inc/AdminBar.php:73
+#: inc/EditorMetaBox.php:393
+msgid "Scan this page now"
+msgstr "Skeniraj ovu stranicu sada"
+
+#: inc/AdminBar.php:86
+msgid "View page report"
+msgstr "Prikaži izveštaj stranice"
+
+#: inc/AdminBar.php:106
+#: inc/SettingsPage.php:48
+#: inc/SettingsPage.php:49
+msgid "Dashboard"
+msgstr "Контролна табла"
+
+#: inc/AdminBar.php:112
+msgid "Audits & Fixes"
+msgstr "Revizije i ispravke"
+
+#: inc/AdminBar.php:118
+#: inc/WidgetCustomizer.php:95
+msgid "Settings"
+msgstr "Подешавања"
+
+#: inc/AdminBar.php:125
+#: inc/AgenticFixesPage.php:171
+#: inc/SettingsPage.php:457
+msgid "Open dashboard"
+msgstr "Отвори контролну таблу"
+
+#: inc/AdminBar.php:181
+#: inc/EditorMetaBox.php:433
+msgid "Scanning page…"
+msgstr "Skeniranje stranice…"
+
+#: inc/AdminBar.php:182
+#, php-format
+msgid "Scan complete. Score: %d%%"
+msgstr "Skeniranje završeno. Ocena: %d%%"
+
+#: inc/AdminBar.php:183
+msgid "Scan complete. Refresh to see updated score."
+msgstr "Skeniranje je završeno. Osvežite da biste videli ažurirani rezultat."
+
+#: inc/AdminBar.php:184
+#: inc/EditorMetaBox.php:437
+msgid "Scan failed. Try again or check the dashboard."
+msgstr "Skeniranje nije uspelo. Pokušajte ponovo ili proverite kontrolnu tablu."
+
+#: inc/AdminBar.php:185
+msgid "Scan is still running — check back in a minute."
+msgstr "Skeniranje je i dalje u toku — proverite ponovo za minut."
+
+#: inc/AdminBar.php:186
+msgid "Could not start scan: "
+msgstr "Nije moguće pokrenuti skeniranje: "
+
+#: inc/AdminBar.php:187
+#: inc/EditorMetaBox.php:439
+msgid "Scan rate limit reached. Try again later."
+msgstr "Dostignuto je ograničenje učestalosti skeniranja. Pokušaj ponovo kasnije."
+
+#: inc/AdminBar.php:350
+#: inc/AdminBar.php:384
+msgid "Permission denied."
+msgstr "Pristup odbijen."
+
+#: inc/AdminBar.php:356
+msgid "Missing page URL."
+msgstr "Nedostaje URL stranice."
+
+#: inc/AdminBar.php:391
+msgid "Missing job ID."
+msgstr "Nedostaje ID posla."
+
+#: inc/AgenticFixes/Labels.php:23
+msgid "Missing image description"
+msgstr "Nedostaje opis slike"
+
+#: inc/AgenticFixes/Labels.php:24
+msgid "Button without label"
+msgstr "Dugme bez oznake"
+
+#: inc/AgenticFixes/Labels.php:25
+msgid "Form field without label"
+msgstr "Polje obrasca bez oznake"
+
+#: inc/AgenticFixes/Labels.php:26
+msgid "Missing page language"
+msgstr "Nedostaje jezik stranice"
+
+#: inc/AgenticFixes/Labels.php:27
+msgid "Link without text"
+msgstr "Veza bez teksta"
+
+#: inc/AgenticFixes/Labels.php:28
+msgid "ARIA labeling issue"
+msgstr "Problem sa ARIA označavanjem"
+
+#: inc/AgenticFixes/Labels.php:29
+msgid "Heading hierarchy issue"
+msgstr "Problem u hijerarhiji naslova"
+
+#: inc/AgenticFixes/Labels.php:30
+#: inc/AgenticFixes/Labels.php:33
+msgid "Other accessibility issue"
+msgstr "Drugi problem pristupačnosti"
+
+#: inc/AgenticFixes/Labels.php:44
+#: inc/AgenticFixesPage.php:354
+msgid "Pending review"
+msgstr "Na čekanju za pregled"
+
+#: inc/AgenticFixes/Labels.php:45
+#: inc/AgenticFixes/Labels.php:234
+msgid "Approved"
+msgstr "Одобрена"
+
+#: inc/AgenticFixes/Labels.php:46
+msgid "Active"
+msgstr "Активно"
+
+#: inc/AgenticFixes/Labels.php:47
+#: inc/AgenticFixesPage.php:362
+msgid "Reverted"
+msgstr "Vraćeno"
+
+#: inc/AgenticFixes/Labels.php:61
+#: inc/AgenticFixes/Labels.php:67
+#: inc/AgenticFixesPage.php:460
+#: inc/AgenticFixesPage.php:568
+msgid "AllAccessible agents"
+msgstr "Svi AllAccessible agenti"
+
+#: inc/AgenticFixes/Labels.php:62
+msgid "Automated rule check"
+msgstr "Automatska provera pravila"
+
+#: inc/AgenticFixes/Labels.php:63
+msgid "Compliance scanner"
+msgstr "Skener usklađenosti"
+
+#: inc/AgenticFixes/Labels.php:64
+msgid "Manual review"
+msgstr "Ručni pregled"
+
+#: inc/AgenticFixes/Labels.php:80
+msgid "Suggested alt text for image"
+msgstr "Predloženi alternativni tekst za sliku"
+
+#: inc/AgenticFixes/Labels.php:81
+msgid "Suggested label for button"
+msgstr "Predložena oznaka za dugme"
+
+#: inc/AgenticFixes/Labels.php:82
+msgid "Suggested label for form field"
+msgstr "Predložena oznaka za polje obrasca"
+
+#: inc/AgenticFixes/Labels.php:83
+msgid "Set page language attribute"
+msgstr "Postavite atribut jezika stranice"
+
+#: inc/AgenticFixes/Labels.php:84
+msgid "Suggested text for link"
+msgstr "Predloženi tekst za vezu"
+
+#: inc/AgenticFixes/Labels.php:85
+msgid "Correct ARIA role assignment"
+msgstr "Ispravna dodela ARIA uloge"
+
+#: inc/AgenticFixes/Labels.php:86
+msgid "Fix heading order"
+msgstr "Ispravite redosled naslova"
+
+#: inc/AgenticFixes/Labels.php:87
+#: inc/AgenticFixes/Labels.php:90
+msgid "Accessibility fix suggested"
+msgstr "Predložena ispravka pristupačnosti"
+
+#: inc/AgenticFixes/Labels.php:122
+msgid "Non-text Content"
+msgstr "Нетекстуални садржај"
+
+#: inc/AgenticFixes/Labels.php:123
+msgid "Audio-only and Video-only (Prerecorded)"
+msgstr "Samo audio i samo video (unapred snimljeno)"
+
+#: inc/AgenticFixes/Labels.php:124
+msgid "Captions (Prerecorded)"
+msgstr "Титлови (унапред снимљено)"
+
+#: inc/AgenticFixes/Labels.php:125
+msgid "Audio Description or Media Alternative (Prerecorded)"
+msgstr "Аудио опис или алтернатива за медије (унапред снимљено)"
+
+#: inc/AgenticFixes/Labels.php:126
+msgid "Captions (Live)"
+msgstr "Титлови (уживо)"
+
+#: inc/AgenticFixes/Labels.php:127
+msgid "Audio Description (Prerecorded)"
+msgstr "Аудио опис (унапред снимљено)"
+
+#: inc/AgenticFixes/Labels.php:128
+msgid "Sign Language (Prerecorded)"
+msgstr "Знаковни језик (унапред снимљено)"
+
+#: inc/AgenticFixes/Labels.php:129
+msgid "Extended Audio Description (Prerecorded)"
+msgstr "Prošireni audio-opis (unapred snimljeno)"
+
+#: inc/AgenticFixes/Labels.php:130
+msgid "Media Alternative (Prerecorded)"
+msgstr "Алтернатива за медије (унапред снимљено)"
+
+#: inc/AgenticFixes/Labels.php:131
+msgid "Audio-only (Live)"
+msgstr "Само аудио (уживо)"
+
+#: inc/AgenticFixes/Labels.php:132
+msgid "Info and Relationships"
+msgstr "Информације и односи"
+
+#: inc/AgenticFixes/Labels.php:133
+msgid "Meaningful Sequence"
+msgstr "Смислени редослед"
+
+#: inc/AgenticFixes/Labels.php:134
+msgid "Sensory Characteristics"
+msgstr "Senzorne karakteristike"
+
+#: inc/AgenticFixes/Labels.php:135
+msgid "Orientation"
+msgstr "Orijentacija"
+
+#: inc/AgenticFixes/Labels.php:136
+msgid "Identify Input Purpose"
+msgstr "Identifikujte svrhu unosa"
+
+#: inc/AgenticFixes/Labels.php:137
+msgid "Identify Purpose"
+msgstr "Identifikujte svrhu"
+
+#: inc/AgenticFixes/Labels.php:138
+msgid "Use of Color"
+msgstr "Upotreba boje"
+
+#: inc/AgenticFixes/Labels.php:139
+msgid "Audio Control"
+msgstr "Kontrola zvuka"
+
+#: inc/AgenticFixes/Labels.php:140
+msgid "Contrast (Minimum)"
+msgstr "Kontrast (minimum)"
+
+#: inc/AgenticFixes/Labels.php:141
+msgid "Resize Text"
+msgstr "Promena veličine teksta"
+
+#: inc/AgenticFixes/Labels.php:142
+msgid "Images of Text"
+msgstr "Slike teksta"
+
+#: inc/AgenticFixes/Labels.php:143
+msgid "Contrast (Enhanced)"
+msgstr "Kontrast (poboljšan)"
+
+#: inc/AgenticFixes/Labels.php:144
+msgid "Low or No Background Audio"
+msgstr "Nizak ili bez pozadinskog zvuka"
+
+#: inc/AgenticFixes/Labels.php:145
+msgid "Visual Presentation"
+msgstr "Vizuelna prezentacija"
+
+#: inc/AgenticFixes/Labels.php:146
+msgid "Images of Text (No Exception)"
+msgstr "Slike teksta (bez izuzetka)"
+
+#: inc/AgenticFixes/Labels.php:147
+msgid "Reflow"
+msgstr "Prelom"
+
+#: inc/AgenticFixes/Labels.php:148
+msgid "Non-text Contrast"
+msgstr "Kontrast netekstualnih elemenata"
+
+#: inc/AgenticFixes/Labels.php:149
+msgid "Text Spacing"
+msgstr "Razmak u tekstu"
+
+#: inc/AgenticFixes/Labels.php:150
+msgid "Content on Hover or Focus"
+msgstr "Sadržaj pri prelasku mišem ili fokusu"
+
+#: inc/AgenticFixes/Labels.php:152
+msgid "Keyboard"
+msgstr "Tastatura"
+
+#: inc/AgenticFixes/Labels.php:153
+msgid "No Keyboard Trap"
+msgstr "Bez zamke za tastaturu"
+
+#: inc/AgenticFixes/Labels.php:154
+msgid "Keyboard (No Exception)"
+msgstr "Tastatura (bez izuzetka)"
+
+#: inc/AgenticFixes/Labels.php:155
+msgid "Character Key Shortcuts"
+msgstr "Prečice na tasterima sa znakovima"
+
+#: inc/AgenticFixes/Labels.php:156
+msgid "Timing Adjustable"
+msgstr "Podesivo vremensko ograničenje"
+
+#: inc/AgenticFixes/Labels.php:157
+msgid "Pause, Stop, Hide"
+msgstr "Pauziraj, zaustavi, sakrij"
+
+#: inc/AgenticFixes/Labels.php:158
+msgid "No Timing"
+msgstr "Bez vremenskog ograničenja"
+
+#: inc/AgenticFixes/Labels.php:159
+msgid "Interruptions"
+msgstr "Prekidi"
+
+#: inc/AgenticFixes/Labels.php:160
+msgid "Re-authenticating"
+msgstr "Ponovna autentifikacija"
+
+#: inc/AgenticFixes/Labels.php:161
+msgid "Timeouts"
+msgstr "Istek vremena"
+
+#: inc/AgenticFixes/Labels.php:162
+msgid "Three Flashes or Below Threshold"
+msgstr "Три блица или испод прага"
+
+#: inc/AgenticFixes/Labels.php:163
+msgid "Three Flashes"
+msgstr "Три трептаја"
+
+#: inc/AgenticFixes/Labels.php:164
+msgid "Animation from Interactions"
+msgstr "Анимација из интеракција"
+
+#: inc/AgenticFixes/Labels.php:165
+msgid "Bypass Blocks"
+msgstr "Заобилажење блокова"
+
+#: inc/AgenticFixes/Labels.php:166
+msgid "Page Titled"
+msgstr "Stranica ima naslov"
+
+#: inc/AgenticFixes/Labels.php:167
+msgid "Focus Order"
+msgstr "Редослед фокуса"
+
+#: inc/AgenticFixes/Labels.php:168
+msgid "Link Purpose (In Context)"
+msgstr "Сврха везе (у контексту)"
+
+#: inc/AgenticFixes/Labels.php:169
+msgid "Multiple Ways"
+msgstr "Више начина"
+
+#: inc/AgenticFixes/Labels.php:170
+msgid "Headings and Labels"
+msgstr "Наслови и ознаке"
+
+#: inc/AgenticFixes/Labels.php:171
+msgid "Focus Visible"
+msgstr "Фокус је видљив"
+
+#: inc/AgenticFixes/Labels.php:172
+msgid "Location"
+msgstr "Локација"
+
+#: inc/AgenticFixes/Labels.php:173
+msgid "Link Purpose (Link Only)"
+msgstr "Сврха везе (само веза)"
+
+#: inc/AgenticFixes/Labels.php:174
+msgid "Section Headings"
+msgstr "Naslovi odeljaka"
+
+#: inc/AgenticFixes/Labels.php:175
+msgid "Focus Not Obscured (Minimum)"
+msgstr "Fokus nije zaklonjen (minimum)"
+
+#: inc/AgenticFixes/Labels.php:176
+msgid "Focus Not Obscured (Enhanced)"
+msgstr "Фокус није заклоњен (побољшано)"
+
+#: inc/AgenticFixes/Labels.php:177
+msgid "Focus Appearance"
+msgstr "Izgled fokusa"
+
+#: inc/AgenticFixes/Labels.php:178
+msgid "Pointer Gestures"
+msgstr "Гестови показивача"
+
+#: inc/AgenticFixes/Labels.php:179
+msgid "Pointer Cancellation"
+msgstr "Otkazivanje pokazivača"
+
+#: inc/AgenticFixes/Labels.php:180
+msgid "Label in Name"
+msgstr "Ознака у називу"
+
+#: inc/AgenticFixes/Labels.php:181
+msgid "Motion Actuation"
+msgstr "Активирање покретом"
+
+#: inc/AgenticFixes/Labels.php:182
+msgid "Target Size (Enhanced)"
+msgstr "Veličina cilja (poboljšano)"
+
+#: inc/AgenticFixes/Labels.php:183
+msgid "Concurrent Input Mechanisms"
+msgstr "Истовремени механизми уноса"
+
+#: inc/AgenticFixes/Labels.php:184
+msgid "Dragging Movements"
+msgstr "Pokreti prevlačenja"
+
+#: inc/AgenticFixes/Labels.php:185
+msgid "Target Size (Minimum)"
+msgstr "Величина циља (минимум)"
+
+#: inc/AgenticFixes/Labels.php:187
+msgid "Language of Page"
+msgstr "Језик странице"
+
+#: inc/AgenticFixes/Labels.php:188
+msgid "Language of Parts"
+msgstr "Језик делова"
+
+#: inc/AgenticFixes/Labels.php:189
+msgid "Unusual Words"
+msgstr "Неуобичајене речи"
+
+#: inc/AgenticFixes/Labels.php:190
+msgid "Abbreviations"
+msgstr "Скраћенице"
+
+#: inc/AgenticFixes/Labels.php:191
+msgid "Reading Level"
+msgstr "Nivo čitanja"
+
+#: inc/AgenticFixes/Labels.php:192
+msgid "Pronunciation"
+msgstr "Изговор"
+
+#: inc/AgenticFixes/Labels.php:193
+msgid "On Focus"
+msgstr "При фокусу"
+
+#: inc/AgenticFixes/Labels.php:194
+msgid "On Input"
+msgstr "При уносу"
+
+#: inc/AgenticFixes/Labels.php:195
+msgid "Consistent Navigation"
+msgstr "Dosledna navigacija"
+
+#: inc/AgenticFixes/Labels.php:196
+msgid "Consistent Identification"
+msgstr "Dosledna identifikacija"
+
+#: inc/AgenticFixes/Labels.php:197
+msgid "Change on Request"
+msgstr "Promena na zahtev"
+
+#: inc/AgenticFixes/Labels.php:198
+msgid "Consistent Help"
+msgstr "Dosledna pomoć"
+
+#: inc/AgenticFixes/Labels.php:199
+msgid "Error Identification"
+msgstr "Identifikacija greške"
+
+#: inc/AgenticFixes/Labels.php:200
+msgid "Labels or Instructions"
+msgstr "Oznake ili uputstva"
+
+#: inc/AgenticFixes/Labels.php:201
+msgid "Error Suggestion"
+msgstr "Predlog za ispravku greške"
+
+#: inc/AgenticFixes/Labels.php:202
+msgid "Error Prevention (Legal, Financial, Data)"
+msgstr "Prevencija grešaka (pravne, finansijske, podaci)"
+
+#: inc/AgenticFixes/Labels.php:203
+msgid "Help"
+msgstr "Pomoć"
+
+#: inc/AgenticFixes/Labels.php:204
+msgid "Error Prevention (All)"
+msgstr "Prevencija grešaka (sve)"
+
+#: inc/AgenticFixes/Labels.php:205
+msgid "Redundant Entry"
+msgstr "Redundantni unos"
+
+#: inc/AgenticFixes/Labels.php:206
+msgid "Accessible Authentication (Minimum)"
+msgstr "Pristupačna autentifikacija (minimum)"
+
+#: inc/AgenticFixes/Labels.php:207
+msgid "Accessible Authentication (Enhanced)"
+msgstr "Pristupačna autentifikacija (poboljšana)"
+
+#: inc/AgenticFixes/Labels.php:209
+msgid "Parsing"
+msgstr "Parsiranje"
+
+#: inc/AgenticFixes/Labels.php:210
+msgid "Name, Role, Value"
+msgstr "Naziv, uloga, vrednost"
+
+#: inc/AgenticFixes/Labels.php:211
+msgid "Status Messages"
+msgstr "Statusne poruke"
+
+#: inc/AgenticFixes/Labels.php:224
+msgid "Let AllAccessible agents fix these for you"
+msgstr "Dozvolite AllAccessible agentima da ovo isprave umesto vas"
+
+#: inc/AgenticFixes/Labels.php:225
+msgid "Premium plans include human-in-the-loop agentic AI remediation. Your team approves, agents do the work."
+msgstr "Premium planovi uključuju agentičku AI sanaciju uz ljudski nadzor. Vaš tim odobrava, agenti obavljaju posao."
+
+#: inc/AgenticFixesDashboardWidget.php:38
+msgid "AllAccessible — Agentic Fixes"
+msgstr "AllAccessible — Agentske ispravke"
+
+#: inc/AgenticFixesDashboardWidget.php:103
+msgid "Plugin not fully initialized. Please reload."
+msgstr "Dodatak nije u potpunosti inicijalizovan. Ponovo učitajte."
+
+#: inc/AgenticFixesDashboardWidget.php:132
+msgid "Upgrade to apply fixes"
+msgstr "Nadogradite da biste primenili ispravke"
+
+#: inc/AgenticFixesDashboardWidget.php:133
+#: inc/DashboardLayout.php:383
+#: inc/GettingStarted.php:53
+msgid "Review fixes"
+msgstr "Pregledajte ispravke"
+
+#: inc/AgenticFixesDashboardWidget.php:139
+msgid "No scans yet. Submit your sitemap from the AllAccessible page to start."
+msgstr "Još nema skeniranja. Pošaljite svoj sitemap sa stranice AllAccessible da biste započeli."
+
+#: inc/AgenticFixesDashboardWidget.php:143
+msgid "Go to AllAccessible"
+msgstr "Idite na AllAccessible"
+
+#: inc/AgenticFixesDashboardWidget.php:156
+msgid "accessibility issue detected"
+msgid_plural "accessibility issues detected"
+msgstr[0] "otkriven problem pristupačnosti"
+msgstr[1] "otkrivena problema pristupačnosti"
+msgstr[2] "otkrivenih problema pristupačnosti"
+
+#. translators: %s: count of pages scanned
+#: inc/AgenticFixesDashboardWidget.php:166
+#, php-format
+msgid "%s page scanned"
+msgid_plural "%s pages scanned"
+msgstr[0] "%s stranica skenirana"
+msgstr[1] "%s stranice skenirane"
+msgstr[2] "%s stranica skenirano"
+
+#. translators: %s: human-readable time diff (e.g., "2 hours")
+#: inc/AgenticFixesDashboardWidget.php:174
+#, php-format
+msgid "last scan %s ago"
+msgstr "poslednje skeniranje pre %s"
+
+#. translators: %s: count of manifests waiting on approval
+#: inc/AgenticFixesDashboardWidget.php:187
+#, php-format
+msgid "%s manifest pending your approval"
+msgid_plural "%s manifests pending your approval"
+msgstr[0] "%s manifest čeka vaše odobrenje"
+msgstr[1] "%s manifesta čekaju vaše odobrenje"
+msgstr[2] "%s manifesta čeka vaše odobrenje"
+
+#: inc/AgenticFixesDashboardWidget.php:196
+msgid "AllAccessible agents can auto-fix these. Upgrade to enable agentic AI remediation."
+msgstr "AllAccessible агенти могу аутоматски да исправе ово. Надоградите да бисте омогућили агентичку AI санацију."
+
+#: inc/AgenticFixesDashboardWidget.php:214
+msgid "Could not load fixes summary right now."
+msgstr "Trenutno nije moguće učitati sažetak ispravki."
+
+#: inc/AgenticFixesPage.php:26
+#: inc/AgenticFixesPage.php:27
+#: inc/AgenticFixesPage.php:160
+#: inc/AgenticFixesPage.php:792
+#: inc/SettingsPage.php:586
+#: inc/SettingsPage.php:690
+msgid "Agentic Fixes"
+msgstr "Agentske ispravke"
+
+#: inc/AgenticFixesPage.php:157
+#: inc/AgenticFixesPage.php:162
+#: inc/AgenticFixesPage.php:790
+#: inc/AgenticFixesPage.php:806
+#: inc/AgenticFixesPage.php:981
+#: inc/ConversionCTA.php:119
+#: inc/EditorMetaBox.php:262
+#: inc/ImageManagerPage.php:160
+#: inc/OnboardingWizard.php:322
+#: inc/SettingsPage.php:503
+#: inc/SettingsPage.php:577
+#: inc/SettingsPage.php:661
+#: inc/SettingsPage.php:2081
+#: inc/UsageDashboard.php:142
+#: inc/WidgetCustomizer.php:252
+msgid "AllAccessible AI"
+msgstr "AllAccessible AI"
+
+#: inc/SettingsPage.php:1243
+msgid "Beta"
+msgstr "Beta"
+
+#: inc/AgenticFixesPage.php:166
+msgid "AllAccessible agents propose accessibility fixes. You review and approve before anything goes live on your site."
+msgstr "AllAccessible agenti predlažu ispravke pristupačnosti. Vi pregledate i odobravate pre nego što bilo šta bude objavljeno na vašem sajtu."
+
+#: inc/AgenticFixesPage.php:179
+#: inc/ConnectionStatusCard.php:71
+msgid "Could not reach AllAccessible right now."
+msgstr "Тренутно није могуће успоставити везу са AllAccessible-ом."
+
+#. translators: %s: human-readable time diff
+#: inc/ScanTriggerPanel.php:93
+#, php-format
+msgid "Last scan %s ago"
+msgstr "Poslednje skeniranje pre %s"
+
+#: inc/AgenticFixesPage.php:367
+msgid "Filter Agentic Fixes by status"
+msgstr "Filtrirajte Agentic Fixes po statusu"
+
+#: inc/AgenticFixesPage.php:443
+msgid "How this works"
+msgstr "Kako ovo funkcioniše"
+
+#: inc/AgenticFixesPage.php:445
+msgid "AllAccessible agents review your site and propose fixes for accessibility issues. Nothing changes on your site until you approve. You can edit any suggestion before approving, and you can revert any approved fix at any time."
+msgstr "AllAccessible agenti pregledaju vaš sajt i predlažu ispravke za probleme pristupačnosti. Ništa se ne menja na vašem sajtu dok ne odobrite. Možete izmeniti bilo koji predlog pre odobravanja i možete poništiti bilo koju odobrenu ispravku u bilo kom trenutku."
+
+#. translators: 1: count of fixes; 2: rule type label (e.g., "Missing image description")
+#: inc/AgenticFixesPage.php:466
+#, php-format
+msgid "%1$s pending fixes for \"%2$s\". Approve them all in one click."
+msgstr "%1$s поправки на чекању за „%2$s“. Одобрите их све једним кликом."
+
+#. translators: 1: count; 2: rule label
+#: inc/AgenticFixesPage.php:479
+#, php-format
+msgid "Bulk approve %1$s %2$s fixes"
+msgstr "Masovno odobri %1$s %2$s ispravki"
+
+#. translators: %s: count of fixes
+#: inc/AgenticFixesPage.php:486
+#, php-format
+msgid "Bulk approve all %s"
+msgstr "Masovno odobri sve %s"
+
+#. translators: %s: WCAG success criterion number (e.g., "1.1.1")
+#: inc/AgenticFixesPage.php:542
+#, php-format
+msgid "WCAG %s"
+msgstr "WCAG %s"
+
+#. translators: %s: confidence percentage 0-100
+#: inc/AgenticFixesPage.php:555
+#, php-format
+msgid "confidence: %s percent"
+msgstr "pouzdanost: %s procenata"
+
+#. translators: %s: confidence percentage 0-100
+#: inc/AgenticFixesPage.php:561
+#, php-format
+msgid "%s%% confidence"
+msgstr "%s%% couzdanost"
+
+#: inc/AgenticFixesPage.php:580
+msgid "What's wrong"
+msgstr "Šta nije u redu"
+
+#. translators: 1: rationale phrase (e.g., "Suggested alt text for image"); 2: selector
+#: inc/AgenticFixesPage.php:586
+#, php-format
+msgid "%1$s on element %2$s"
+msgstr "%1$s na elementu %2$s"
+
+#: inc/AgenticFixesPage.php:598
+msgid "Proposed fix"
+msgstr "Predložena ispravka"
+
+#: inc/AgenticFixesPage.php:604
+msgid "Edit proposed fix value"
+msgstr "Измените предложену вредност исправке"
+
+#: inc/AgenticFixesPage.php:617
+msgid "page affected"
+msgid_plural "pages affected"
+msgstr[0] "pogođena stranica"
+msgstr[1] "pogođene stranice"
+msgstr[2] "pogođenih stranica"
+
+#. translators: %s: formatted date (e.g., "2026-05-23")
+#: inc/AgenticFixesPage.php:626
+#, php-format
+msgid "Applied on %s"
+msgstr "Примењено на %s"
+
+#. translators: %s: count of pages where this fix appears
+#: inc/AgenticFixesPage.php:642
+#, php-format
+msgid "Where it appears (%s)"
+msgstr "Где се појављује (%s)"
+
+#: inc/AgenticFixesPage.php:661
+msgid "Open this page with the affected element scrolled into view and highlighted"
+msgstr "Отворите ову страницу тако да се погођени елемент помери у приказ, и буде истакнут"
+
+#: inc/AgenticFixesPage.php:662
+msgid "View on site"
+msgstr "Погледај на сајту"
+
+#: inc/AgenticFixesPage.php:669
+#: inc/ImageManagerPage.php:372
+msgid "Edit"
+msgstr "Уреди"
+
+#. translators: %s: count of additional pages not listed
+#: inc/AgenticFixesPage.php:679
+#, php-format
+msgid "+%s more"
+msgstr "+још %s"
+
+#: inc/AgenticFixesPage.php:696
+msgid "Skip"
+msgstr "Preskoči"
+
+#. translators: 1: rule label; 2: page count
+#: inc/AgenticFixesPage.php:704
+#, php-format
+msgid "Save edit and apply to %2$s pages for %1$s"
+msgstr "Сачувајте измену и примените на %2$s страница за %1$s"
+
+#: inc/AgenticFixesPage.php:708
+msgid "Save edit"
+msgstr "Сачувајте измену"
+
+#. translators: 1: rule label; 2: page count
+#: inc/AgenticFixesPage.php:715
+#, php-format
+msgid "Approve %1$s on %2$s pages"
+msgstr "Одобрите %1$s на %2$s страница"
+
+#. translators: %s: count of pages
+#: inc/AgenticFixesPage.php:722
+#, php-format
+msgid "Approve on %s page"
+msgid_plural "Approve on %s pages"
+msgstr[0] "Odobrite na %s stranici"
+msgstr[1] "Odobrite na %s stranice"
+msgstr[2] "Odobrite na %s stranica"
+
+#. translators: 1: rule label; 2: page count
+#: inc/AgenticFixesPage.php:743
+#, php-format
+msgid "Revert %1$s on %2$s pages"
+msgstr "Вратите %1$s на %2$s страница"
+
+#: inc/AgenticFixesPage.php:747
+#: inc/AgenticFixesPage.php:1026
+msgid "Revert"
+msgstr "Вратите"
+
+#: inc/AgenticFixesPage.php:751
+msgid "Not applied"
+msgstr "Није примењено"
+
+#: inc/AgenticFixesPage.php:793
+#: inc/SettingsPage.php:557
+msgid "Legacy widget"
+msgstr "Zastareli vidžet"
+
+#: inc/AgenticFixesPage.php:796
+msgid "Agentic AI remediation is not available on your current plan."
+msgstr "Агентска AI ремедијација није доступна у вашем тренутном плану."
+
+#: inc/AgenticFixesPage.php:808
+#: inc/SettingsPage.php:504
+msgid "Upgrade to unlock Agentic Fixes"
+msgstr "Надоградите да бисте откључали агентске исправке"
+
+#: inc/AgenticFixesPage.php:813
+msgid "Your site runs the legacy AllAccessible widget, which predates agentic AI remediation. The widget keeps working as-is, but upgrading to the current plan tier unlocks:"
+msgstr "Vaš sajt koristi zastareli AllAccessible vidžet, koji je prethodio agentnoj AI remedijaciji. Vidžet nastavlja da radi kao i do sada, ali nadogradnja na trenutni nivo plana otključava:"
+
+#: inc/AgenticFixesPage.php:816
+msgid "Human-in-the-loop agentic AI remediation — agents propose fixes, your team approves."
+msgstr "Agentna AI remedijacija uz čoveka u petlji — agenti predlažu ispravke, vaš tim odobrava."
+
+#: inc/AgenticFixesPage.php:817
+msgid "Continuous accessibility scoring with site-level coverage tracking."
+msgstr "Континуирано оцењивање приступачности уз праћење покривености на нивоу сајта."
+
+#: inc/AgenticFixesPage.php:818
+msgid "Higher monthly pageview caps and AllAccessible AI alt text generation."
+msgstr "Veći mesečni limiti pregleda stranica i AllAccessible AI generisanje alt teksta."
+
+#: inc/AgenticFixesPage.php:819
+msgid "Image AI manager, per-page audit scores in the WordPress editor, and downloadable WCAG / VPAT reports."
+msgstr "AI menadžer slika, ocene audita po stranici u WordPress uređivaču i WCAG / VPAT izveštaje za preuzimanje."
+
+#: inc/AgenticFixesPage.php:822
+#: inc/SettingsPage.php:567
+msgid "See upgrade options"
+msgstr "Pogledajte opcije nadogradnje"
+
+#: inc/AgenticFixesPage.php:864
+msgid "No fixes approved yet"
+msgstr "Još nema odobrenih ispravki"
+
+#: inc/AgenticFixesPage.php:867
+msgid "Approved fixes will appear here once you start reviewing the pending queue."
+msgstr "Odobrene ispravke će se pojaviti ovde kada počnete da pregledate red na čekanju."
+
+#: inc/AgenticFixesPage.php:877
+msgid "Nothing has been reverted"
+msgstr "Ništa nije poništeno"
+
+#: inc/AgenticFixesPage.php:880
+msgid "Any approved fix you revert will be tracked here for reference."
+msgstr "Svaka odobrena ispravka koju poništite biće praćena ovde radi reference."
+
+#: inc/AgenticFixesPage.php:897
+#: inc/ImageManagerPage.php:427
+msgid "AllAccessible AI · Free preview"
+msgstr "AllAccessible AI · Бесплатни преглед"
+
+#: inc/AgenticFixesPage.php:901
+#, php-format
+msgid "You've previewed %1$d of %2$d agentic fix proposals"
+msgstr "Pregledali ste %1$d od %2$d agentičkih predloga ispravki"
+
+#: inc/AgenticFixesPage.php:906
+msgid "Real proposals drafted for the real issues found on your site. Upgrade to review, approve, and apply the rest — human-in-the-loop, every fix."
+msgstr "Стварни предлози припремљени за стварне проблеме пронађене на вашем сајту. Надоградите да бисте прегледали, одобрили и применили остало — човек у петљи, свака исправка."
+
+#: inc/AgenticFixesPage.php:910
+#: inc/ImageManagerPage.php:440
+msgid "Unlock unlimited"
+msgstr "Откључајте неограничено"
+
+#: inc/AgenticFixesPage.php:922
+msgid "Fix proposal preview"
+msgstr "Преглед предлога исправке"
+
+#: inc/AgenticFixesPage.php:940
+#, php-format
+msgid "%d page"
+msgid_plural "%d pages"
+msgstr[0] "%d stranica"
+msgstr[1] "%d stranice"
+msgstr[2] "%d stranica"
+
+#: inc/AgenticFixesPage.php:957
+#, php-format
+msgid "Unlock %d more agentic fix proposals for your site"
+msgstr "Otključajte još %d agentičkih predloga ispravki za svoj sajt"
+
+#: inc/AgenticFixesPage.php:962
+#: inc/ImageManagerPage.php:486
+msgid "Upgrade — starts at $10/month"
+msgstr "Надоградња — почиње од $10/месечно"
+
+#: inc/AgenticFixesPage.php:990
+#: inc/SettingsPage.php:140
+#: inc/SettingsPage.php:511
+#: inc/SettingsPage.php:766
+#: inc/SettingsPage.php:1078
+#: inc/TierGate.php:105
+#: inc/UsageDashboard.php:42
+#: inc/UsageDashboard.php:234
+msgid "Upgrade plan"
+msgstr "Nadogradi plan"
+
+#: inc/AgenticFixesPage.php:1006
+msgid "Edit fix"
+msgstr "Izmeni ispravku"
+
+#: inc/AgenticFixesPage.php:1008
+msgid "Update the suggested value before approving. Max 500 characters."
+msgstr "Ažurirajte predloženu vrednost pre odobravanja. Maks. 500 karaktera."
+
+#: inc/AgenticFixesPage.php:1012
+#: inc/ImageManagerPage.php:611
+msgid "Save"
+msgstr "Сачувај"
+
+#: inc/AgenticFixesPage.php:1013
+#: inc/AgenticFixesPage.php:1027
+#: inc/DeactivationSurvey.php:189
+#: inc/ImageManagerPage.php:608
+msgid "Cancel"
+msgstr "Откажи"
+
+#: inc/AgenticFixesPage.php:1020
+msgid "Revert manifest"
+msgstr "Evidencija poništavanja"
+
+#: inc/AgenticFixesPage.php:1022
+msgid "Why are you reverting? This helps us improve fix quality. Max 500 characters."
+msgstr "Zašto vraćate? Ovo nam pomaže da poboljšamo kvalitet ispravki. Maks. 500 znakova."
+
+#: inc/AgenticFixesPage.php:1087
+msgid "Action failed"
+msgstr "Radnja nije uspela"
+
+#: inc/AgenticFixesPage.php:1112
+msgid "Server returned no data"
+msgstr "Server nije vratio podatke"
+
+#: inc/AgenticFixesPage.php:1159
+msgid "Approve this fix on every page where it appears?"
+msgstr "Odobriti ovu ispravku na svakoj stranici gde se pojavljuje?"
+
+#: inc/AgenticFixesPage.php:1177
+msgid "Revert reason (max 500 chars):"
+msgstr "Razlog vraćanja (maks. 500 znakova):"
+
+#: inc/AgenticFixesPage.php:1189
+#: inc/AgenticFixesPage.php:1279
+msgid "Value cannot be empty"
+msgstr "Vrednost ne može biti prazna"
+
+#: inc/AgenticFixesPage.php:1190
+msgid "Apply this value to every page in the group?"
+msgstr "Primeni ovu vrednost na svaku stranicu u grupi?"
+
+#: inc/AgenticFixesPage.php:1212
+msgid "Nothing to approve."
+msgstr "Nema ničega za odobravanje."
+
+#: inc/AgenticFixesPage.php:1213
+msgid "Approve every pending fix of this type?"
+msgstr "Odobriti svaku ispravku na čekanju ovog tipa?"
+
+#: inc/AgenticFixesPage.php:1230
+msgid "Bulk approve failed"
+msgstr "Masovno odobravanje nije uspelo"
+
+#: inc/AgenticFixesPage.php:1255
+msgid "Approve this manifest? Fixes will go live immediately."
+msgstr "Odobriti ovaj manifest? Ispravke će odmah biti primenjene."
+
+#: inc/ConnectionStatusCard.php:56
+msgid "Connection status"
+msgstr "Статус повезивања"
+
+#: inc/ConnectionStatusCard.php:58
+msgid "Confirm this WordPress install is linked to the correct AllAccessible site."
+msgstr "Потврдите да је ова WordPress инсталација повезана са исправним AllAccessible сајтом."
+
+#: inc/ConnectionStatusCard.php:64
+msgid "Re-verify"
+msgstr "Поново верификуј"
+
+#: inc/ConnectionStatusCard.php:79
+msgid "WordPress URL"
+msgstr "WordPress URL"
+
+#: inc/ConnectionStatusCard.php:80
+#: inc/SettingsPage.php:1010
+msgid "Account ID"
+msgstr "ID налога"
+
+#: inc/ConnectionStatusCard.php:81
+msgid "Connected to"
+msgstr "Повезано са"
+
+#: inc/ConnectionStatusCard.php:82
+msgid "Subdomain ID"
+msgstr "ID поддомена"
+
+#: inc/ConnectionStatusCard.php:84
+msgid "Plan tier"
+msgstr "Ниво плана"
+
+#: inc/ConnectionStatusCard.php:93
+msgid "WordPress URL matches the connected AllAccessible site."
+msgstr "WordPress URL се поклапа са повезаним AllAccessible сајтом."
+
+#: inc/ConnectionStatusCard.php:98
+msgid "Mismatch detected"
+msgstr "Откривено неслагање"
+
+#. translators: 1: WP URL host, 2: server host
+#: inc/ConnectionStatusCard.php:103
+#, php-format
+msgid "WordPress is configured for %1$s but this plugin is linked to %2$s on your AllAccessible account. The Agentic Fixes page will show fixes for the connected site, not this WordPress install."
+msgstr "WordPress је подешен за %1$s, али је овај додатак повезан са %2$s на вашем AllAccessible налогу. Страница Агентске исправке ће приказивати исправке за повезани сајт, а не за ову WordPress инсталацију."
+
+#: inc/ConnectionStatusCard.php:110
+msgid "Click \"Re-verify\" to refresh, or contact support if this site needs to be added to your account."
+msgstr "Кликните на „Поново верификуј“ да освежите или контактирајте подршку ако је потребно да се овај сајт дода вашем налогу."
+
+#: inc/ConnectionStatusCard.php:116
+msgid "This site has not been registered with AllAccessible yet. Visit your WordPress homepage to trigger registration, then click \"Re-verify\"."
+msgstr "Овај сајт још није регистрован у AllAccessible. Посетите почетну страницу вашег WordPress сајта да бисте покренули регистрацију, а затим кликните на „Поново верификуј“."
+
+#: inc/ConnectionStatusCard.php:189
+#: inc/FeatureComparison.php:40
+#: inc/SettingsPage.php:2057
+#: inc/SettingsPage.php:2058
+msgid "Free"
+msgstr "Бесплатно"
+
+#: inc/ConnectionStatusCard.php:190
+#: inc/FeatureComparison.php:43
+#: inc/SettingsPage.php:2039
+#: inc/SettingsPage.php:2040
+msgid "Starter"
+msgstr "Почетни"
+
+#: inc/ConnectionStatusCard.php:191
+#: inc/FeatureComparison.php:46
+#: inc/SettingsPage.php:2045
+#: inc/SettingsPage.php:2046
+msgid "Enterprise"
+msgstr "Ентерпрајз"
+
+#: inc/ConnectionStatusCard.php:192
+#: inc/SettingsPage.php:2051
+msgid "Legacy"
+msgstr "Наслеђе"
+
+#: inc/ConnectionStatusCard.php:193
+#: inc/SettingsPage.php:2033
+msgid "Trial"
+msgstr "Пробни период"
+
+#: inc/ConnectionStatusCard.php:208
+msgid "Verifying…"
+msgstr "Верификација…"
+
+#: inc/ConversionCTA.php:40
+msgid "Upgrade Now"
+msgstr "Надоградите сада"
+
+#: inc/ConversionCTA.php:46
+msgid "Usage Limit Exceeded!"
+msgstr "Прекорачено ограничење коришћења!"
+
+#: inc/ConversionCTA.php:48
+#, php-format
+msgid "Your widget is currently using free features only. Upgrade to %s to restore premium functionality and increase your limits."
+msgstr "Ваш виџет тренутно користи само бесплатне функције. Надоградите на %s да бисте вратили премијум функционалност и повећали своја ограничења."
+
+#: inc/ConversionCTA.php:51
+msgid "Upgrade to Starter"
+msgstr "Надоградите на Starter"
+
+#: inc/ConversionCTA.php:51
+msgid "Upgrade to Enterprise"
+msgstr "Надоградите на Enterprise"
+
+#: inc/ConversionCTA.php:68
+msgid "Approaching Your Limit"
+msgstr "Приближавате се свом ограничењу"
+
+#: inc/ConversionCTA.php:70
+#, php-format
+msgid "You're using over 80%% of your %s. Upgrade before you hit the limit to avoid service interruption."
+msgstr "Koristite preko 80%% od vašeg %s. Nadogradite pre nego što dostignete ograničenje da biste izbegli prekid usluge."
+
+#: inc/ConversionCTA.php:73
+msgid "Upgrade Before Limit"
+msgstr "Надоградите пре него што достигнете ограничење"
+
+#: inc/ConversionCTA.php:78
+msgid "Unlock Premium Features"
+msgstr "Откључајте премијум функције"
+
+#: inc/ConversionCTA.php:79
+msgid "Get AI-powered accessibility fixes, monthly compliance audits, custom widget styling, and priority support."
+msgstr "Добијте AI исправке приступачности, месечне ревизије усклађености, прилагођено стилизовање виџета и приоритетну подршку."
+
+#: inc/ConversionCTA.php:80
+msgid "Start 7-Day Trial"
+msgstr "Започните 7-дневни пробни период"
+
+#: inc/ConversionCTA.php:85
+msgid "Scale with Add-Ons"
+msgstr "Скалирајте уз додатке"
+
+#: inc/ConversionCTA.php:86
+msgid "Need more pageviews, AI fixes, or audits? Add custom limits to your plan or upgrade to Enterprise for unlimited access."
+msgstr "Треба вам више прегледа страница, AI исправки или ревизија? Додајте прилагођена ограничења свом плану или надоградите на Enterprise за неограничен приступ."
+
+#: inc/ConversionCTA.php:87
+msgid "Explore Add-Ons"
+msgstr "Истражите додатке"
+
+#: inc/DashboardBanner.php:70
+msgid "Get the Most Out of AllAccessible! 🚀"
+msgstr "Извуците максимум из AllAccessible-а! 🚀"
+
+#: inc/DashboardBanner.php:73
+msgid "Complete the quick 2-minute setup to activate your accessibility widget and unlock premium features."
+msgstr "Завршите брзо подешавање од 2 минута да бисте активирали свој виџет за приступачност и откључали премијум функције."
+
+#: inc/DashboardBanner.php:80
+msgid "Start Setup"
+msgstr "Започни подешавање"
+
+#. translators: %s: accessibility score 0-100 or em-dash
+#: inc/DashboardLayout.php:107
+#, php-format
+msgid "Accessibility score %s out of 100"
+msgstr "Ocena pristupačnosti %s od 100"
+
+#: inc/DashboardLayout.php:184
+msgid "Daily"
+msgstr "Дневно"
+
+#: inc/DashboardLayout.php:185
+#: inc/FeatureComparison.php:75
+msgid "Weekly"
+msgstr "Недељно"
+
+#: inc/DashboardLayout.php:186
+#: inc/FeatureComparison.php:74
+msgid "Monthly"
+msgstr "Месечно"
+
+#: inc/DashboardLayout.php:187
+msgid "On-demand"
+msgstr "Na zahtev"
+
+#. translators: %s: number of days between scans
+#: inc/DashboardLayout.php:194
+#, php-format
+msgid "Every %s days"
+msgstr "Svakih %s dana"
+
+#: inc/DashboardLayout.php:202
+msgid "Scans"
+msgstr "Skeniranja"
+
+#: inc/DashboardLayout.php:203
+msgid "Scheduled scans"
+msgstr "Zakazana skeniranja"
+
+#. translators: %s: human-readable time difference (e.g. "2 hours")
+#. translators: %s: human time diff, e.g. "2 hours"
+#. translators: %s: human-readable time diff (e.g., "2 hours")
+#: inc/AgenticFixesPage.php:261
+#: inc/DashboardLayout.php:208
+#: inc/DashboardLayout.php:258
+#: inc/EditorMetaBox.php:190
+#, php-format
+msgid "%s ago"
+msgstr "%s pre"
+
+#: inc/DashboardLayout.php:212
+#: inc/ScanTriggerPanel.php:98
+msgid "No scans yet"
+msgstr "Još nema skeniranja"
+
+#. translators: %s: human time diff
+#: inc/DashboardLayout.php:216
+#: inc/DashboardLayout.php:261
+#, php-format
+msgid "in %s"
+msgstr "za %s"
+
+#. translators: %s: human time diff
+#: inc/DashboardLayout.php:217
+#: inc/DashboardLayout.php:262
+msgid "due now"
+msgstr "dospeva sada"
+
+#: inc/DashboardLayout.php:288
+#: inc/DashboardLayout.php:518
+#: inc/GettingStarted.php:41
+#: inc/OnboardingWizard.php:488
+#: inc/ScanTriggerPanel.php:31
+msgid "Run your first scan"
+msgstr "Pokrenite svoje prvo skeniranje"
+
+#: inc/DashboardLayout.php:348
+msgid "Run a scan and AllAccessible agents will check every page for accessibility issues."
+msgstr "Покрените скенирање и AllAccessible агенти ће проверити сваку страницу на проблеме приступачности."
+
+#. translators: %s: percentage with <b> wrapper
+#: inc/DashboardLayout.php:354
+#, php-format
+msgid "%s%% of issues remediated"
+msgstr "%s%% of проблема отклоњено"
+
+#: inc/DashboardLayout.php:360
+#, php-format
+msgid "%s page audited"
+msgid_plural "%s pages audited"
+msgstr[0] "%s stranica proverena"
+msgstr[1] "%s stranice proverene"
+msgstr[2] "%s stranica provereno"
+
+#: inc/DashboardLayout.php:366
+msgid "View pages"
+msgstr "Прикажи странице"
+
+#: inc/DashboardLayout.php:379
+#, php-format
+msgid "%s fix is ready for your review"
+msgid_plural "%s fixes are ready for your review"
+msgstr[0] "%s ispravka je spremna za vaš pregled"
+msgstr[1] "%s ispravke su spremne za vaš pregled"
+msgstr[2] "%s ispravki je spremno za vaš pregled"
+
+#: inc/DashboardLayout.php:387
+#, php-format
+msgid "%s issue needs a manual fix"
+msgid_plural "%s issues need a manual fix"
+msgstr[0] "%s problem zahteva ručnu ispravku"
+msgstr[1] "%s problema zahtevaju ručnu ispravku"
+msgstr[2] "%s problema zahteva ručnu ispravku"
+
+#: inc/DashboardLayout.php:391
+msgid "View issues"
+msgstr "Прикажи проблеме"
+
+#: inc/OnboardingWizard.php:137
+#: inc/OnboardingWizard.php:270
+msgid "Get started"
+msgstr "Započnite"
+
+#: inc/DashboardLayout.php:469
+msgid "Accessibility status"
+msgstr "Status pristupačnosti"
+
+#: inc/DashboardLayout.php:475
+msgid "Live · updates nightly"
+msgstr "Uživo · ažurira se svake noći"
+
+#: inc/DashboardLayout.php:485
+#: inc/SettingsPage.php:455
+#: inc/SettingsPage.php:732
+msgid "Preview widget"
+msgstr "Pregled vidžeta"
+
+#: inc/DashboardLayout.php:491
+msgid "Scan schedule"
+msgstr "Raspored skeniranja"
+
+#: inc/DashboardLayout.php:497
+msgid "How often AllAccessible automatically scans your whole site behind the scenes for a deep accessibility analysis. You can also run on-demand scans of individual pages anytime — from the WordPress page editor, or on the front end while logged in."
+msgstr "Koliko često AllAccessible automatski, u pozadini, skenira ceo vaš sajt radi detaljne analize pristupačnosti. Takođe možete u bilo kom trenutku pokrenuti skeniranja pojedinačnih stranica na zahtev — iz WordPress uređivača stranica ili na front-endu dok ste prijavljeni."
+
+#: inc/DashboardLayout.php:500
+msgid "Frequency"
+msgstr "Učestalost"
+
+#: inc/DashboardLayout.php:503
+msgid "Last"
+msgstr "Poslednje"
+
+#: inc/DashboardLayout.php:506
+#: inc/ImageManagerPage.php:549
+msgid "Next"
+msgstr "Следеће"
+
+#: inc/DeactivationSurvey.php:92
+msgid "Quick Feedback"
+msgstr "Брзе повратне информације"
+
+#: inc/DeactivationSurvey.php:95
+msgid "Help us improve AllAccessible"
+msgstr "Помозите нам да побољшамо AllAccessible"
+
+#: inc/DeactivationSurvey.php:100
+msgid "If you have a moment, please let us know why you're deactivating AllAccessible. All submissions are anonymous and help us improve."
+msgstr "Ако имате тренутак, молимо вас да нам кажете зашто деактивирате AllAccessible. Све пријаве су анонимне и помажу нам да се побољшамо."
+
+#: inc/DeactivationSurvey.php:113
+msgid "The plugin stopped working"
+msgstr "Додатак је престао да ради"
+
+#: inc/DeactivationSurvey.php:116
+#, php-format
+msgid "We're sorry! Please %scontact support%s or describe the issue:"
+msgstr "Жао нам је! Молимо вас да %sконтактирате подршку%s или опишете проблем:"
+
+#: inc/DeactivationSurvey.php:127
+msgid "Missing features I need"
+msgstr "Недостају ми функције које су ми потребне"
+
+#: inc/DeactivationSurvey.php:130
+msgid "What features would make you stay?"
+msgstr "Које функције би вас натерале да останете?"
+
+#: inc/DeactivationSurvey.php:141
+msgid "Found a better plugin"
+msgstr "Pronađen je bolji dodatak"
+
+#: inc/DeactivationSurvey.php:144
+msgid "Which plugin are you switching to?"
+msgstr "На који додатак прелазите?"
+
+#: inc/DeactivationSurvey.php:155
+msgid "Temporary - troubleshooting an issue"
+msgstr "Привремено – решавам проблем"
+
+#: inc/DeactivationSurvey.php:163
+msgid "I don't need accessibility features anymore"
+msgstr "Више ми нису потребне функције приступачности"
+
+#: inc/DeactivationSurvey.php:171
+msgid "Other"
+msgstr "Остало"
+
+#: inc/DeactivationSurvey.php:173
+msgid "Please tell us more..."
+msgstr "Реците нам више..."
+
+#: inc/DeactivationSurvey.php:185
+msgid "Skip & Deactivate"
+msgstr "Прескочи и деактивирај"
+
+#: inc/DeactivationSurvey.php:192
+msgid "Submit & Deactivate"
+msgstr "Пошаљи и деактивирај"
+
+#: inc/DeactivationSurvey.php:238
+msgid "Please select a reason"
+msgstr "Изаберите разлог"
+
+#: inc/DeactivationSurvey.php:253
+msgid "Submitting..."
+msgstr "Слање..."
+
+#: inc/EditorMetaBox.php:52
+#: inc/EditorMetaBox.php:63
+msgid "Accessibility Score"
+msgstr "Ocena pristupačnosti"
+
+#: inc/EditorMetaBox.php:101
+msgid "Publish this page to see its accessibility score."
+msgstr "Objavite ovu stranicu da biste videli njenu ocenu pristupačnosti."
+
+#: inc/AgenticFixesPage.php:216
+#: inc/DashboardLayout.php:308
+#: inc/EditorMetaBox.php:168
+msgid "Needs attention"
+msgstr "Potrebna pažnja"
+
+#: inc/EditorMetaBox.php:171
+#: inc/PostListColumn.php:447
+msgid "Awaiting scan"
+msgstr "Čeka se skeniranje"
+
+#: inc/EditorMetaBox.php:174
+msgid "Excellent"
+msgstr "Odlično"
+
+#: inc/EditorMetaBox.php:177
+msgid "Good"
+msgstr "Добро"
+
+#: inc/EditorMetaBox.php:180
+msgid "Needs review"
+msgstr "Ревизија неопходна"
+
+#: inc/EditorMetaBox.php:226
+#, php-format
+msgid "Accessibility score %1$d out of 100, %2$s. Open full audit."
+msgstr "Ocena pristupačnosti %1$d od 100, %2$s. Otvorite kompletan izveštaj."
+
+#: inc/EditorMetaBox.php:227
+msgid "Accessibility score not available yet."
+msgstr "Ocena pristupačnosti još nije dostupna."
+
+#. translators: 1: raw, 2: current, 3: lift delta
+#: inc/EditorMetaBox.php:256
+#, php-format
+msgid "Score lifted from %1$d to %2$d by AllAccessible AI, a gain of %3$d points."
+msgstr "Rezultat je podignut sa %1$d na %2$d od strane AllAccessible AI, što je povećanje od %3$d poena."
+
+#. translators: %s: count of issues AllAccessible auto-resolves at runtime
+#: inc/EditorMetaBox.php:277
+#, php-format
+msgid "%s issue resolved by AllAccessible"
+msgid_plural "%s issues resolved by AllAccessible"
+msgstr[0] "%s problem rešio je AllAccessible"
+msgstr[1] "%s problema rešio je AllAccessible"
+msgstr[2] "%s problema rešio je AllAccessible"
+
+#. translators: %s: count of live agentic AI fixes
+#: inc/EditorMetaBox.php:284
+#, php-format
+msgid "%s agentic AI fix live"
+msgid_plural "%s agentic AI fixes live"
+msgstr[0] "%s agentska AI ispravka je aktivna"
+msgstr[1] "%s agentske AI ispravke su aktivne"
+msgstr[2] "%s agentskih AI ispravki je aktivno"
+
+#. translators: 1: pending count, 2: potential score
+#: inc/EditorMetaBox.php:297
+#, php-format
+msgid "Review %1$d pending agentic AI fix; approve to reach %2$d%% accessibility score"
+msgid_plural "Review %1$d pending agentic AI fixes; approve to reach %2$d%% accessibility score"
+msgstr[0] "Pregledajte %1$d agentsku AI ispravku na čekanju; odobrite da biste dostigli ocenu pristupačnosti od %2$d%%"
+msgstr[1] "Pregledajte %1$d agentske AI ispravke na čekanju; odobrite da biste dostigli ocenu pristupačnosti od %2$d%%"
+msgstr[2] "Pregledajte %1$d agentskih AI ispravki na čekanju; odobrite da biste dostigli ocenu pristupačnosti od %2$d%%"
+
+#. translators: %s: count of pending fixes
+#: inc/EditorMetaBox.php:314
+#, php-format
+msgid "%s fix ready to review"
+msgid_plural "%s fixes ready to review"
+msgstr[0] "%s ispravka spremna za pregled"
+msgstr[1] "%s ispravke spremne za pregled"
+msgstr[2] "%s ispravki spremno za pregled"
+
+#. translators: %s: potential score
+#: inc/EditorMetaBox.php:321
+#, php-format
+msgid "Approve to reach %s%%"
+msgstr "Odobrite da biste dostigli %s%%"
+
+#. translators: %s: total issues
+#: inc/EditorMetaBox.php:335
+#, php-format
+msgid "Issues (%s)"
+msgstr "Problemi (%s)"
+
+#: inc/EditorMetaBox.php:342
+msgid "Critical"
+msgstr "Критично стање"
+
+#: inc/EditorMetaBox.php:343
+msgid "Serious"
+msgstr "Ozbiljno"
+
+#: inc/EditorMetaBox.php:344
+msgid "Moderate"
+msgstr "Umereno"
+
+#: inc/EditorMetaBox.php:345
+msgid "Minor"
+msgstr "Мањи"
+
+#. translators: %s: human-readable time ago
+#: inc/EditorMetaBox.php:369
+#, php-format
+msgid "Last scanned %s"
+msgstr "Poslednje skenirano %s"
+
+#: inc/EditorMetaBox.php:384
+msgid "View full report"
+msgstr "Pogledaj ceo izveštaj"
+
+#: inc/EditorMetaBox.php:393
+msgid "Rescan this page"
+msgstr "Ponovo skeniraj ovu stranicu"
+
+#: inc/EditorMetaBox.php:434
+msgid "Scan complete. Refreshing…"
+msgstr "Skeniranje završeno. Osvežavanje…"
+
+#: inc/EditorMetaBox.php:435
+msgid "Scan complete. Save or reload to see the updated score."
+msgstr "Скенирање је завршено. Сачувајте или поново учитајте да бисте видели ажурирани резултат."
+
+#: inc/EditorMetaBox.php:436
+msgid "Reload now"
+msgstr "Ponovo učitaj sada"
+
+#: inc/EditorMetaBox.php:438
+msgid "Still running — refresh the page in a minute."
+msgstr "И даље ради — освежите страницу за минут."
+
+#: inc/EditorMetaBox.php:440
+msgid "Could not start scan."
+msgstr "Nije moguće pokrenuti skeniranje."
+
+#: inc/EditorMetaBox.php:441
+msgid "Network error. Check your connection and try again."
+msgstr "Грешка на мрежи. Проверите везу и покушајте поново."
+
+#: inc/EditorMetaBox.php:580
+msgid "Page-level score"
+msgstr "Rezultat na nivou stranice"
+
+#: inc/EditorMetaBox.php:583
+msgid "Site-level score (page not yet crawled)"
+msgstr "Rezultat na nivou sajta (stranica još nije indeksirana)"
+
+#: inc/EditorMetaBox.php:586
+#: inc/SettingsPage.php:662
+msgid "Awaiting first scan"
+msgstr "Čeka se prvo skeniranje"
+
+#: inc/EditorMetaBox.php:814
+msgid "Premium Feature"
+msgstr "Premium funkcija"
+
+#: inc/EditorMetaBox.php:817
+msgid "See accessibility scores for each page/post with a premium account."
+msgstr "Погледајте оцене приступачности за сваку страницу/објаву уз премијум налог."
+
+#: inc/EditorMetaBox.php:820
+msgid "Upgrade to Premium"
+msgstr "Унапредите на Премиум"
+
+#: inc/EditorMetaBox.php:823
+msgid "7-day free trial available"
+msgstr "Dostupna je besplatna probna verzija od 7 dana"
+
+#: inc/FeatureComparison.php:28
+msgid "Compare Plans"
+msgstr "Упореди планове"
+
+#: inc/FeatureComparison.php:37
+msgid "Feature"
+msgstr "Функција"
+
+#: inc/FeatureComparison.php:52
+msgid "Accessibility Widget"
+msgstr "Виџет за приступачност"
+
+#: inc/FeatureComparison.php:53
+#: inc/FeatureComparison.php:54
+#: inc/FeatureComparison.php:55
+#: inc/FeatureComparison.php:80
+#: inc/FeatureComparison.php:81
+#: inc/FeatureComparison.php:87
+#: inc/FeatureComparison.php:92
+msgid "Included"
+msgstr "Uključeno"
+
+#: inc/FeatureComparison.php:58
+msgid "Monthly Pageviews"
+msgstr "Месечни прегледи страница"
+
+#: inc/FeatureComparison.php:61
+#: inc/FeatureComparison.php:68
+#: inc/FeatureComparison.php:69
+msgid "Unlimited"
+msgstr "Neograničeno"
+
+#: inc/FeatureComparison.php:65
+msgid "AI Image Alt Text"
+msgstr "AI алтернативни текст за слике"
+
+#: inc/FeatureComparison.php:67
+msgid "10 preview"
+msgstr "Преглед 10"
+
+#: inc/FeatureComparison.php:72
+msgid "Compliance Audits"
+msgstr "Ревизије усклађености"
+
+#: inc/FeatureComparison.php:73
+#: inc/FeatureComparison.php:79
+#: inc/FeatureComparison.php:85
+#: inc/FeatureComparison.php:86
+#: inc/FeatureComparison.php:91
+msgid "Not included"
+msgstr "Није укључено"
+
+#: inc/FeatureComparison.php:78
+msgid "Widget Customization"
+msgstr "Прилагођавање виџета"
+
+#: inc/FeatureComparison.php:84
+msgid "VPAT Reports"
+msgstr "VPAT извештаји"
+
+#: inc/FeatureComparison.php:90
+msgid "Priority Support"
+msgstr "Приоритетна подршка"
+
+#: inc/FeatureComparison.php:93
+msgid "Dedicated"
+msgstr "Наменски"
+
+#: inc/FeatureComparison.php:103
+msgid "Upgrade Plan"
+msgstr "Pretplati se"
+
+#: inc/ImageManagerPage.php:28
+#: inc/ImageManagerPage.php:29
+#: inc/SettingsPage.php:695
+msgid "Image AI"
+msgstr "AI za slike"
+
+#: inc/ImageManagerPage.php:101
+msgid "Image alt text is available on paid plans"
+msgstr "Alternativni tekst za slike je dostupan u plaćenim planovima"
+
+#: inc/ImageManagerPage.php:102
+msgid "Upgrade to review, refine, and approve every alt text on your site. Includes inline editing, manual overrides, and full media library coverage."
+msgstr "Надоградите да бисте прегледали, дорађивали и одобрили сваки алтернативни текст на вашем сајту. Укључује уређивање у самом приказу, ручна подешавања и потпуну покривеност библиотеке медија."
+
+#: inc/ImageManagerPage.php:116
+msgid "Could not load image data right now."
+msgstr "Trenutno nije moguće učitati podatke o slici."
+
+#. translators: %d = number of images on this page
+#: inc/ImageManagerPage.php:132
+#, php-format
+msgid "%d image on this page."
+msgid_plural "%d images on this page."
+msgstr[0] "%d slika na ovoj stranici."
+msgstr[1] "%d slike na ovoj stranici."
+msgstr[2] "%d slika na ovoj stranici."
+
+#: inc/constants.php:19
+#: inc/ImageManagerPage.php:157
+#: inc/PostListColumn.php:264
+#: inc/PostListColumn.php:270
+msgid "Accessibility"
+msgstr "Приступачности"
+
+#: inc/ImageManagerPage.php:159
+msgid "Image alt text"
+msgstr "Alt tekst slike"
+
+#: inc/ImageManagerPage.php:163
+msgid "AllAccessible AI suggests descriptive alt text for every image on your site. Review and approve, or edit before it goes live."
+msgstr "AllAccessible AI предлаже описни алтернативни текст за сваку слику на вашем сајту. Прегледајте и одобрите или уредите пре него што буде објављено."
+
+#: inc/ImageManagerPage.php:167
+#: inc/SettingsPage.php:923
+msgid "Open full dashboard"
+msgstr "Otvori kompletnu kontrolnu tablu"
+
+#: inc/ImageManagerPage.php:225
+msgid "AI-authored"
+msgstr "Написано уз помоћ вештачке интелигенције"
+
+#: inc/ImageManagerPage.php:237
+msgid "All images"
+msgstr "Sve slike"
+
+#: inc/ImageManagerPage.php:238
+msgid "Missing alt"
+msgstr "Nedostaje alternativni tekst"
+
+#: inc/ImageManagerPage.php:239
+msgid "AI-suggested"
+msgstr "Predloženo od strane AI"
+
+#: inc/ImageManagerPage.php:240
+#: inc/SettingsPage.php:537
+msgid "Manual"
+msgstr "Мануелно"
+
+#: inc/ImageManagerPage.php:251
+msgid "Show"
+msgstr "Прикажи"
+
+#: inc/ImageManagerPage.php:262
+msgid "Search filename or alt text"
+msgstr "Претражи назив датотеке или алтернативни текст"
+
+#: inc/ImageManagerPage.php:265
+msgid "Type to filter visible images…"
+msgstr "Куцајте да бисте филтрирали видљиве слике…"
+
+#: inc/ImageManagerPage.php:270
+msgid "Apply"
+msgstr "Primeni"
+
+#: inc/ImageManagerPage.php:319
+msgid "AI suggestion"
+msgstr "AI predlog"
+
+#: inc/ImageManagerPage.php:345
+msgid "No alt text yet."
+msgstr "Још нема алтернативног текста."
+
+#: inc/ImageManagerPage.php:357
+msgid "Found on:"
+msgstr "Пронађено на:"
+
+#: inc/ImageManagerPage.php:386
+msgid "Needs alt"
+msgstr "Потребан алтернативни текст"
+
+#: inc/ImageManagerPage.php:389
+msgid "Set"
+msgstr "Постави"
+
+#. translators: %d = image ID
+#: inc/ImageManagerPage.php:396
+#: inc/ImageManagerPage.php:404
+#, php-format
+msgid "Image #%d"
+msgstr "Слика #%d"
+
+#: inc/ImageManagerPage.php:431
+#, php-format
+msgid "You've used %1$d of %2$d preview alt-texts on this site"
+msgstr "Iskoristili ste %1$d od %2$d probnih alternativnih tekstova na ovom sajtu"
+
+#: inc/ImageManagerPage.php:436
+msgid "Real AI output, drafted for your real images. Upgrade to unlock unlimited alt-text generation for every image on your site."
+msgstr "Pravi AI izlaz, pripremljen za vaše stvarne slike. Nadogradite da biste otključali neograničeno generisanje alt-teksta za svaku sliku na vašem sajtu."
+
+#: inc/ImageManagerPage.php:481
+#, php-format
+msgid "Unlock AI alt text for all %d images on your site"
+msgstr "Otključajte AI alternativni tekst za svih %d slika na vašem sajtu"
+
+#: inc/ImageManagerPage.php:504
+msgid "No images discovered yet"
+msgstr "Још није откривена ниједна слика"
+
+#: inc/ImageManagerPage.php:530
+msgid "Image pagination"
+msgstr "Пагинација слика"
+
+#. translators: 1: current page, 2: total pages, 3: total items
+#: inc/ImageManagerPage.php:534
+#, php-format
+msgid "Page %1$d of %2$d (%3$s images)"
+msgstr "Stranica %1$d od %2$d (%3$s slika)"
+
+#: inc/ImageManagerPage.php:544
+msgid "Previous"
+msgstr "Претходно"
+
+#: inc/ImageManagerPage.php:566
+msgid "Edit alt text"
+msgstr "Уреди алтернативни текст"
+
+#: inc/ImageManagerPage.php:567
+#: inc/ReviewNudge.php:129
+#: inc/WhatsNew.php:131
+msgid "Close"
+msgstr "Затвори"
+
+#: inc/ImageManagerPage.php:580
+msgid "AllAccessible AI suggests"
+msgstr "AllAccessible AI предлаже"
+
+#: inc/ImageManagerPage.php:586
+msgid "Use this suggestion"
+msgstr "Користи овај предлог"
+
+#: inc/ImageManagerPage.php:591
+msgid "Alt text"
+msgstr "Алтернативни текст"
+
+#: inc/ImageManagerPage.php:597
+msgid "Aim for 1–2 sentences describing the image's purpose, not its appearance."
+msgstr "Ciljajte na 1–2 rečenice koje opisuju svrhu slike, a ne njen izgled."
+
+#: inc/ImageManagerPage.php:697
+msgid "Saved. Updates may take up to a minute to appear after refresh as the change propagates through our system."
+msgstr "Sačuvano. Ažuriranja mogu potrajati do minut da se pojave nakon osvežavanja, jer se promena propagira kroz naš sistem."
+
+#: inc/ImageManagerPage.php:734
+msgid "Alt text is required."
+msgstr "Alternativni tekst je obavezan."
+
+#: inc/ImageManagerPage.php:738
+msgid "Alt text must be 500 characters or fewer."
+msgstr "Alternativni tekst mora imati 500 znakova ili manje."
+
+#: inc/ImageManagerPage.php:743
+#: inc/SettingsPage.php:1306
+#: inc/WidgetLanguageCard.php:78
+msgid "Saving…"
+msgstr "Čuvanje…"
+
+#: inc/ImageManagerPage.php:753
+#: inc/SettingsPage.php:1873
+msgid "Save failed"
+msgstr "Чување није успело"
+
+#: inc/ImageManagerPage.php:772
+msgid "Save failed. Please try again."
+msgstr "Čuvanje nije uspelo. Pokušajte ponovo."
+
+#: inc/ImageManagerPage.php:793
+msgid "Showing all images on this page."
+msgstr "Prikazuju se sve slike na ovoj stranici."
+
+#: inc/ImageManagerPage.php:795
+#, php-format
+msgid "Showing %d images matching your search."
+msgstr "Prikazuje se %d slika koje odgovaraju vašoj pretrazi."
+
+#: inc/ImageManagerPage.php:814
+msgid "Insufficient permissions"
+msgstr "Nedovoljne dozvole"
+
+#: inc/api/ApiClient.php:1059
+#: inc/ImageManagerPage.php:823
+msgid "Invalid image ID"
+msgstr "Nevažeći ID slike"
+
+#: inc/api/ApiClient.php:1063
+#: inc/ImageManagerPage.php:826
+msgid "Alt text must be 1–500 characters"
+msgstr "Alternativni tekst mora imati 1–500 znakova"
+
+#. translators: 1: page title, 2: site name
+#: inc/OnboardingWizard.php:46
+#: inc/OnboardingWizard.php:66
+#: inc/OnboardingWizard.php:77
+msgid "AllAccessible Setup"
+msgstr "AllAccessible podešavanje"
+
+#: inc/OnboardingWizard.php:47
+msgid "Setup"
+msgstr "Podešavanje"
+
+#: inc/OnboardingWizard.php:138
+msgid "First scan"
+msgstr "Prvo skeniranje"
+
+#: inc/OnboardingWizard.php:146
+msgid "AllAccessible setup"
+msgstr "AllAccessible podešavanje"
+
+#: inc/OnboardingWizard.php:153
+msgid "Setup progress"
+msgstr "Napredak podešavanja"
+
+#: inc/OnboardingWizard.php:180
+#: inc/OnboardingWizard.php:827
+msgid "Welcome to AllAccessible"
+msgstr "Dobrodošli u AllAccessible"
+
+#: inc/OnboardingWizard.php:183
+msgid "Make this WordPress site usable for every visitor. Enter your email and pick a plan to get started."
+msgstr "Učinite ovaj WordPress sajt upotrebljivim za svakog posetioca. Unesite svoj imejl i izaberite plan da biste započeli."
+
+#: inc/OnboardingWizard.php:189
+msgid "See what an account does for you"
+msgstr "Pogledajte šta vam nalog donosi"
+
+#: inc/OnboardingWizard.php:199
+msgid "Accessibility scans"
+msgstr "Скенирања приступачности"
+
+#: inc/OnboardingWizard.php:202
+msgid "Every published page checked against WCAG 2.2, ADA, and EAA. Severity-tagged."
+msgstr "Svaka objavljena stranica proverena u odnosu na WCAG 2.2, ADA i EAA. Obeleženo po nivou ozbiljnosti."
+
+#: inc/OnboardingWizard.php:213
+msgid "24 fixed"
+msgstr "24 ispravljeno"
+
+#: inc/OnboardingWizard.php:214
+msgid "3 to review"
+msgstr "3 za pregled"
+
+#: inc/OnboardingWizard.php:224
+msgid "Agentic AI fixes"
+msgstr "Agentni AI popravci"
+
+#: inc/OnboardingWizard.php:227
+msgid "AI drafts the fix; your team approves before anything ships."
+msgstr "AI priprema nacrt ispravke; vaš tim odobrava pre nego što bilo šta bude objavljeno."
+
+#: inc/OnboardingWizard.php:230
+msgid "Issue: button missing accessible name"
+msgstr "Problem: dugmetu nedostaje pristupačno ime"
+
+#: inc/OnboardingWizard.php:232
+msgid "AI fix"
+msgstr "AI ispravka"
+
+#: inc/OnboardingWizard.php:241
+msgid "Smart alt text"
+msgstr "Pametni alternativni tekst"
+
+#: inc/OnboardingWizard.php:244
+msgid "Missing alt generated for every image, in the language your visitors use."
+msgstr "Nedostajući alt se generiše za svaku sliku, na jeziku koji koriste vaši posetioci."
+
+#: inc/OnboardingWizard.php:252
+msgid "AI generated"
+msgstr "Generisano pomoću AI"
+
+#: inc/OnboardingWizard.php:254
+msgid "A golden retriever sitting in a sunlit park, wearing a pink bandana."
+msgstr "Zlatni retriver sedi u osunčanom parku, nosi ružičastu maramu."
+
+#: inc/OnboardingWizard.php:280
+msgid "Email address"
+msgstr "Email adresa"
+
+#: inc/OnboardingWizard.php:292
+#: inc/OnboardingWizard.php:830
+msgid "We'll create a new account or link your existing one — same email, either way."
+msgstr "Napravićemo novi nalog ili povezati vaš postojeći — u oba slučaja, isti imejl."
+
+#: inc/OnboardingWizard.php:299
+msgid "Plan"
+msgstr "Plan"
+
+#: inc/OnboardingWizard.php:305
+msgid "Free forever"
+msgstr "Besplatno zauvek"
+
+#: inc/OnboardingWizard.php:311
+msgid "Widget, contrast + sizing controls, essential accessibility tools."
+msgstr "Vidžet, kontrole kontrasta i veličine, ključni alati za pristupačnost."
+
+#: inc/OnboardingWizard.php:319
+msgid "Most popular"
+msgstr "Najpopularnije"
+
+#: inc/OnboardingWizard.php:325
+msgid "7 days free"
+msgstr "7 dana besplatno"
+
+#: inc/OnboardingWizard.php:325
+msgid "then $10/mo"
+msgstr "zatim $10/mesečno"
+
+#: inc/OnboardingWizard.php:328
+msgid "Agentic AI fixes, smart alt text, WCAG/ADA/EAA audits."
+msgstr "Agentni AI popravci, pametan alt tekst, WCAG/ADA/EAA revizije."
+
+#: inc/OnboardingWizard.php:341
+msgid "Ready to reconnect"
+msgstr "Spremni za ponovno povezivanje"
+
+#: inc/OnboardingWizard.php:355
+msgid "Heads up:"
+msgstr "Važno:"
+
+#: inc/OnboardingWizard.php:356
+msgid "This site is on another AllAccessible account. The plugin will work right away, but the site only appears in your dashboard once the existing admin approves your access — they'll get an email automatically."
+msgstr "Ovaj sajt je na drugom AllAccessible nalogu. Dodatak će raditi odmah, ali će se sajt pojaviti na vašoj kontrolnoj tabli tek kada postojeći administrator odobri vaš pristup — automatski će dobiti imejl."
+
+#: inc/OnboardingWizard.php:366
+#: inc/OnboardingWizard.php:723
+#: inc/OnboardingWizard.php:835
+msgid "Continue"
+msgstr "Nastavi"
+
+#. translators: 1: Terms link, 2: Privacy Policy link
+#: inc/OnboardingWizard.php:374
+#, php-format
+msgid "By continuing you agree to our %1$s and %2$s."
+msgstr "Nastavkom se slažete sa našim %1$s i %2$s."
+
+#: inc/OnboardingWizard.php:375
+#: inc/SettingsPage.php:1533
+msgid "Terms & Conditions"
+msgstr "Услови коришћења"
+
+#: inc/OnboardingWizard.php:376
+#: inc/SettingsPage.php:1534
+msgid "Privacy Policy"
+msgstr "Politika privatnosti"
+
+#: inc/OnboardingWizard.php:388
+msgid "Skip and use just the free widget"
+msgstr "Preskočite i koristite samo besplatni vidžet"
+
+#: inc/OnboardingWizard.php:435
+msgid "WCAG 2.2"
+msgstr "WCAG 2.2"
+
+#: inc/OnboardingWizard.php:436
+msgid "ADA"
+msgstr "ADA"
+
+#: inc/OnboardingWizard.php:437
+msgid "Section 508"
+msgstr "Section 508"
+
+#: inc/OnboardingWizard.php:459
+msgid "Free to start"
+msgstr "Besplatno za početak"
+
+#: inc/OnboardingWizard.php:463
+msgid "No credit card required"
+msgstr "Nije potrebna kreditna kartica"
+
+#: inc/OnboardingWizard.php:467
+msgid "Privacy-first — GDPR / CCPA"
+msgstr "Privatnost na prvom mestu — GDPR / CCPA"
+
+#: inc/OnboardingWizard.php:471
+msgid "Cancel any time on paid plans"
+msgstr "Otkažite u bilo kom trenutku na plaćenim planovima"
+
+#: inc/OnboardingWizard.php:475
+msgid "Trusted on thousands of WordPress sites worldwide."
+msgstr "Pouzdano na hiljadama WordPress sajtova širom sveta."
+
+#: inc/OnboardingWizard.php:490
+msgid "Account ready"
+msgstr "Nalog je spreman"
+
+#: inc/OnboardingWizard.php:499
+msgid "Your account is set up."
+msgstr "Vaš nalog je podešen."
+
+#: inc/OnboardingWizard.php:501
+msgid "The AllAccessible agents are ready to scan this site for accessibility issues."
+msgstr "AllAccessible agenti su spremni da skeniraju ovaj sajt u potrazi za problemima pristupačnosti."
+
+#: inc/OnboardingWizard.php:511
+msgid "AllAccessible automatically finds every published page on your site — no sitemap needed. Start your first scan below; you can re-run it any time from the Agentic Fixes page."
+msgstr "AllAccessible automatski pronalazi svaku objavljenu stranicu na vašem sajtu — sitemap nije potreban. Pokrenite svoje prvo skeniranje ispod; možete ga ponovo pokrenuti u bilo kom trenutku sa stranice Agentic Fixes."
+
+#: inc/OnboardingWizard.php:522
+msgid "Skip for now"
+msgstr "Preskoči za sada"
+
+#: inc/OnboardingWizard.php:549
+msgid "Go to dashboard"
+msgstr "Idi na kontrolnu tablu"
+
+#: inc/OnboardingWizard.php:651
+msgid "Skip setup for now? You can finish any time from the settings page."
+msgstr "Preskočiti podešavanje za sada? Možete završiti u bilo kom trenutku na stranici podešavanja."
+
+#: inc/OnboardingWizard.php:683
+msgid "Account created. Provisioning your site…"
+msgstr "Nalog je kreiran. Pripremamo vaš sajt…"
+
+#: inc/OnboardingWizard.php:686
+msgid "Welcome back. We linked this WordPress site to your account."
+msgstr "Dobrodošli nazad. Povezali smo ovaj WordPress sajt sa vašim nalogom."
+
+#: inc/OnboardingWizard.php:689
+msgid "Welcome back. This site was already on your account."
+msgstr "Dobrodošli nazad. Ovaj sajt je već bio na vašem nalogu."
+
+#: inc/OnboardingWizard.php:691
+msgid "Connected."
+msgstr "Povezano."
+
+#: inc/OnboardingWizard.php:703
+msgid "Please enter your email address."
+msgstr "Молимо Вас да унесете важећу адресу е-поште."
+
+#: inc/OnboardingWizard.php:715
+msgid "Setting things up…"
+msgstr "Podešavamo sve…"
+
+#: inc/OnboardingWizard.php:716
+msgid "Connecting to AllAccessible…"
+msgstr "Povezivanje sa AllAccessible…"
+
+#: inc/OnboardingWizard.php:734
+#: inc/StatementPage.php:452
+msgid "Something went wrong. Please try again."
+msgstr "Нешто није успело. Молим да покушате поново касније."
+
+#: inc/OnboardingWizard.php:1020
+msgid "We received an unexpected response. Please try again."
+msgstr "Primili smo neočekivan odgovor. Molimo pokušajte ponovo."
+
+#: inc/OnboardingWizard.php:749
+#: inc/OnboardingWizard.php:900
+msgid "We could not save your settings. Please try again."
+msgstr "Nismo mogli da sačuvamo vaša podešavanja. Molimo pokušajte ponovo."
+
+#: inc/OnboardingWizard.php:753
+#: inc/OnboardingWizard.php:1000
+msgid "We could not reach AllAccessible. Please try again."
+msgstr "Nismo mogli da stupimo u kontakt sa AllAccessible. Molimo pokušajte ponovo."
+
+#: inc/OnboardingWizard.php:772
+#: inc/OnboardingWizard.php:800
+msgid "Welcome back"
+msgstr "Dobrodošli nazad"
+
+#: inc/OnboardingWizard.php:782
+msgid "Linking"
+msgstr "Povezivanje"
+
+#: inc/OnboardingWizard.php:783
+msgid "to"
+msgstr "za"
+
+#: inc/OnboardingWizard.php:787
+msgid "Reconnect this site"
+msgstr "Ponovo povežite ovaj sajt"
+
+#: inc/OnboardingWizard.php:802
+msgid "We will link this WordPress site to your existing AllAccessible account."
+msgstr "Povezaćemo ovaj WordPress sajt sa vašim postojećim AllAccessible nalogom."
+
+#: inc/OnboardingWizard.php:807
+msgid "Connect this site"
+msgstr "Povežite ovaj sajt"
+
+#: inc/OnboardingWizard.php:814
+msgid "Request access to this site"
+msgstr "Zatraži pristup ovom sajtu"
+
+#: inc/OnboardingWizard.php:816
+msgid "This site is on another AllAccessible account. Enter your email to request access."
+msgstr "Ovaj sajt je na drugom AllAccessible nalogu. Unesite svoju e-adresu da zatražite pristup."
+
+#: inc/OnboardingWizard.php:821
+msgid "Request access"
+msgstr "Zatraži pristup"
+
+#: inc/OnboardingWizard.php:885
+msgid "Reconnecting…"
+msgstr "Ponovno povezivanje…"
+
+#: inc/OnboardingWizard.php:896
+msgid "Reconnected. Provisioning…"
+msgstr "Ponovo povezano. Podešavanje…"
+
+#: inc/OnboardingWizard.php:923
+#: inc/OnboardingWizard.php:968
+msgid "Permission denied"
+msgstr "Pristup odbijen"
+
+#: inc/PostListColumn.php:306
+msgid "Loading accessibility score"
+msgstr "Учитавање оцене приступачности"
+
+#: inc/PostListColumn.php:307
+msgid "Loading"
+msgstr "Учитавање"
+
+#: inc/PostListColumn.php:308
+msgid "Loading…"
+msgstr "Учитавање…"
+
+#: inc/PostListColumn.php:434
+msgid "Will scan on publish"
+msgstr "Skeniraće pri objavljivanju"
+
+#: inc/PostListColumn.php:435
+msgid "Drafts are not reachable by the public crawler. Publish to scan automatically, or preview to scan now."
+msgstr "Nacrti nisu dostupni javnom crawleru. Objavite da bi se automatski skeniralo ili pregledajte da biste skenirali odmah."
+
+#: inc/PostListColumn.php:440
+msgid "Preview & scan"
+msgstr "Pregled i skeniranje"
+
+#: inc/PostListColumn.php:445
+msgid "Awaiting scan — AllAccessible will populate this on the next crawl"
+msgstr "Čeka se skeniranje — AllAccessible će ovo popuniti pri sledećem obilasku"
+
+#: inc/PostListColumn.php:456
+msgid "Score is stale — page hasn't been scanned recently"
+msgstr "Ocena je zastarela — stranica nije nedavno skenirana"
+
+#: inc/PostListColumn.php:457
+msgid "Last scan failed"
+msgstr "Последње скенирање није успело"
+
+#: inc/PostListColumn.php:458
+msgid "Accessibility score"
+msgstr "Ocena pristupačnosti"
+
+#: inc/PostListColumn.php:468
+msgid "Approve pending fixes to reach this score"
+msgstr "Odobrite ispravke na čekanju da biste dostigli ovu ocenu"
+
+#: inc/ReviewNudge.php:124
+#: inc/ReviewNudge.php:133
+msgid "How's your experience with AllAccessible so far?"
+msgstr "Kakvo je vaše iskustvo sa AllAccessible do sada?"
+
+#: inc/ReviewNudge.php:137
+msgid "Great 😊"
+msgstr "Sjajno 😊"
+
+#: inc/ReviewNudge.php:140
+msgid "Could be better"
+msgstr "Može bolje"
+
+#: inc/ReviewNudge.php:143
+msgid "Maybe later"
+msgstr "Можда касније"
+
+#: inc/ReviewNudge.php:151
+msgid "That's wonderful to hear!"
+msgstr "Drago nam je da to čujemo!"
+
+#: inc/ReviewNudge.php:152
+msgid "A quick review on WordPress.org helps other site owners find us — it takes about 30 seconds and means a lot."
+msgstr "Кратка рецензија на WordPress.org помаже другим власницима сајтова да нас пронађу — траје око 30 секунди и много нам значи."
+
+#: inc/ReviewNudge.php:157
+msgid "Leave a review"
+msgstr "Оставите рецензију"
+
+#: inc/ReviewNudge.php:160
+msgid "I already did"
+msgstr "Већ сам то урадио"
+
+#: inc/ReviewNudge.php:168
+msgid "Sorry to hear that — we'd like to make it right."
+msgstr "Жао нам је што то чујемо — желимо да то исправимо."
+
+#: inc/ReviewNudge.php:169
+msgid "Tell us what's not working and we'll follow up. This goes straight to our team."
+msgstr "Реците нам шта не ради и јавићемо вам се. Ово иде директно нашем тиму."
+
+#: inc/ReviewNudge.php:173
+#: inc/ReviewNudge.php:174
+msgid "What could be better?"
+msgstr "Šta bi moglo biti bolje?"
+
+#: inc/ReviewNudge.php:178
+msgid "Send feedback"
+msgstr "Pošalji povratne informacije"
+
+#: inc/ReviewNudge.php:182
+#: inc/SettingsPage.php:1516
+msgid "Contact support"
+msgstr "Контактирајте подршку"
+
+#: inc/ReviewNudge.php:190
+msgid "Thank you — we appreciate you."
+msgstr "Хвала вам — ценимо вас."
+
+#: inc/ScanTriggerPanel.php:32
+msgid "AllAccessible automatically finds every published page on your site — no sitemap needed. Start your first scan below; future scans then run automatically based on your plan."
+msgstr "AllAccessible automatski pronalazi svaku objavljenu stranicu na vašem sajtu — mapa sajta nije potrebna. Pokrenite prvo skeniranje ispod; buduća skeniranja se zatim automatski pokreću u skladu sa vašim planom."
+
+#: inc/GettingStarted.php:44
+#: inc/ScanTriggerPanel.php:50
+msgid "Scan now"
+msgstr "Скенирај сада"
+
+#: inc/ScanTriggerPanel.php:51
+#: inc/ScanTriggerPanel.php:288
+#: inc/ScanTriggerPanel.php:345
+msgid "Run scan again"
+msgstr "Покрени скенирање поново"
+
+#. translators: %s: human-readable time until
+#: inc/ScanTriggerPanel.php:108
+#, php-format
+msgid "Next scan in %s"
+msgstr "Sledeće skeniranje za %s"
+
+#: inc/ScanTriggerPanel.php:112
+msgid "Next scan due now"
+msgstr "Sledeće skeniranje je na redu sada"
+
+#. translators: %d: number of published posts + pages
+#: inc/ScanTriggerPanel.php:155
+#, php-format
+msgid "%d published page will be scanned. This can take a minute or two."
+msgid_plural "%d published pages and posts will be scanned. This can take a minute or two."
+msgstr[0] "%d objavljena stranica biće skenirana. Ovo može potrajati minut ili dva."
+msgstr[1] "%d objavljene stranice i objave biće skenirane. Ovo može potrajati minut ili dva."
+msgstr[2] "%d objavljenih stranica i objava biće skenirano. Ovo može potrajati minut ili dva."
+
+#: inc/ScanTriggerPanel.php:182
+msgid "pages scanned"
+msgstr "skeniranih stranica"
+
+#: inc/ScanTriggerPanel.php:191
+msgid "pages scanned. Accessibility scores appear in your Pages list within a minute or two as the AI finishes reviewing."
+msgstr "stranica skenirano. Ocene pristupačnosti pojavljuju se na listi Stranice za minut ili dva, čim AI završi pregled."
+
+#: inc/ScanTriggerPanel.php:196
+msgid "Open Pages list"
+msgstr "Отвори листу страница"
+
+#: inc/ScanTriggerPanel.php:210
+msgid "Scan a specific sitemap instead (advanced)"
+msgstr "Уместо тога скенирај одређену мапу сајта (напредно)"
+
+#: inc/ScanTriggerPanel.php:214
+msgid "Leave this closed to let AllAccessible auto-discover your pages (recommended). Open only to point the scan at a specific sitemap."
+msgstr "Ostavite ovo zatvoreno da bi AllAccessible automatski otkrio vaše stranice (preporučeno). Otvorite samo da biste usmerili skeniranje na određenu mapu sajta."
+
+#: inc/ScanTriggerPanel.php:217
+#: inc/ScanTriggerPanel.php:379
+msgid "Looking for sitemaps…"
+msgstr "Тражим мапе сајта…"
+
+#: inc/ScanTriggerPanel.php:249
+msgid "Enter your sitemap URL, or close Advanced to auto-discover."
+msgstr "Унесите URL своје мапе сајта или затворите Напредно да би се аутоматски открила."
+
+#: inc/ScanTriggerPanel.php:260
+msgid "Starting…"
+msgstr "Pokretanje…"
+
+#: inc/ScanTriggerPanel.php:272
+msgid "Scan failed to start."
+msgstr "Скенирање није успело да се покрене."
+
+#: inc/ScanTriggerPanel.php:273
+#: inc/ScanTriggerPanel.php:296
+#: inc/ScanTriggerPanel.php:324
+msgid "Start first scan"
+msgstr "Покрени прво скенирање"
+
+#: allaccessible.php:460
+#: inc/ScanTriggerPanel.php:284
+msgid "Scan started. Results appear on the Agentic Fixes page in 2-5 minutes."
+msgstr "Скенирање је започето. Резултати ће се појавити на страници Агентске исправке за 2–5 минута."
+
+#: inc/ScanTriggerPanel.php:295
+msgid "Server did not return a job ID."
+msgstr "Сервер није вратио ID посла."
+
+#: inc/ScanTriggerPanel.php:305
+msgid "Finishing setup…"
+msgstr "Завршавам подешавање…"
+
+#: inc/ScanTriggerPanel.php:310
+msgid "Network error"
+msgstr "Грешка на мрежи"
+
+#: inc/ScanTriggerPanel.php:319
+msgid "Server timeout while queuing scan. Try again."
+msgstr "Истекло је време на серверу приликом стављања скенирања у ред. Покушајте поново."
+
+#: inc/ScanTriggerPanel.php:321
+#, php-format
+msgid "Request failed (HTTP %s)"
+msgstr "Захтев није успео (HTTP %s)"
+
+#: inc/ScanTriggerPanel.php:350
+msgid "Scan failed. Try again."
+msgstr "Скенирање није успело. Покушајте поново."
+
+#: inc/ScanTriggerPanel.php:352
+msgid "Retry scan"
+msgstr "Поново покрени скенирање"
+
+#: inc/ScanTriggerPanel.php:368
+#: inc/ScanTriggerPanel.php:388
+msgid "Detected"
+msgstr "Откривено"
+
+#: inc/ScanTriggerPanel.php:395
+msgid "Open & verify"
+msgstr "Отвори и потврди"
+
+#: inc/ScanTriggerPanel.php:399
+msgid "No reachable sitemap found. Enter one below, or close Advanced to auto-discover."
+msgstr "Nije pronađena dostupna mapa sajta. Unesite je ispod ili zatvorite Napredno da biste omogućili automatsko otkrivanje."
+
+#: inc/ScanTriggerPanel.php:404
+msgid "Enter my own sitemap URL"
+msgstr "Унеси URL своје мапе сајта"
+
+#: inc/ScanTriggerPanel.php:410
+msgid "Could not check for sitemaps. Close Advanced to auto-discover instead."
+msgstr "Nije moguće proveriti mape sajta. Zatvorite Napredno da biste umesto toga omogućili automatsko otkrivanje."
+
+#. Plugin Name of the plugin
+#: allaccessible.php
+#: inc/SettingsPage.php:36
+#: inc/SettingsPage.php:37
+#: inc/SettingsPage.php:440
+#: inc/SettingsPage.php:907
+msgid "AllAccessible"
+msgstr "AllAccessible"
+
+#: inc/SettingsPage.php:59
+#: inc/SettingsPage.php:909
+msgid "Account & Settings"
+msgstr "Nalog i podešavanja"
+
+#: inc/SettingsPage.php:60
+msgid "Account"
+msgstr "Налог"
+
+#: inc/SettingsPage.php:70
+#: inc/SettingsPage.php:71
+#: inc/SettingsPage.php:108
+msgid "Widget Customizer"
+msgstr "Prilagođavanje vidžeta"
+
+#: inc/SettingsPage.php:107
+#: inc/SettingsPage.php:969
+msgid "Widget"
+msgstr "Vidžet"
+
+#: inc/SettingsPage.php:109
+msgid "Customize the AllAccessible widget that visitors see on your site. Changes save instantly and clear the visitor cache."
+msgstr "Прилагодите AllAccessible виџет који посетиоци виде на вашем сајту. Промене се чувају одмах и бришу кеш посетилаца."
+
+#: inc/SettingsPage.php:125
+msgid "Connect your AllAccessible account"
+msgstr "Povežite svoj AllAccessible nalog"
+
+#: inc/SettingsPage.php:126
+msgid "Finish setup to customize your widget."
+msgstr "Dovršite podešavanje da biste prilagodili svoj vidžet."
+
+#: inc/SettingsPage.php:128
+#: inc/SettingsPage.php:938
+msgid "Start setup"
+msgstr "Započni podešavanje"
+
+#: inc/SettingsPage.php:137
+msgid "Widget customization is a paid feature"
+msgstr "Prilagođavanje vidžeta je plaćena funkcija"
+
+#: inc/SettingsPage.php:138
+msgid "Upgrade your AllAccessible plan to customize the widget color, position, icon, and shape — plus enable agentic AI remediation."
+msgstr "Надоградите свој AllAccessible план да бисте прилагодили боју, позицију, икону и облик виџета — и омогућили агентску AI ремедијацију."
+
+#: inc/SettingsPage.php:400
+#: inc/SettingsPage.php:412
+#: inc/UsageDashboard.php:69
+msgid "Pageviews"
+msgstr "Прикази страница"
+
+#: inc/SettingsPage.php:438
+#: inc/SettingsPage.php:714
+msgid "Site overview"
+msgstr "Pregled sajta"
+
+#: inc/SettingsPage.php:447
+msgid "Widget connected"
+msgstr "Vidžet je povezan"
+
+#: inc/SettingsPage.php:451
+msgid "Accessibility widget and human-in-the-loop agentic AI remediation for your site."
+msgstr "Виџет за приступачност и агентска AI ремедијација уз људски надзор за ваш сајт."
+
+#: inc/SettingsPage.php:507
+msgid "Your current plan uses the legacy AllAccessible widget, which predates agentic AI remediation. Upgrade to the current plan tier to unlock auto-suggested fixes, larger pageview caps, and the full AllAccessible AI feature set."
+msgstr "Vaš trenutni plan koristi zastareli AllAccessible vidžet, koji je nastao pre agentne AI remedijacije. Nadogradite na trenutni nivo plana da biste otključali automatski predložene ispravke, veće limite pregleda stranica i kompletan skup AllAccessible AI funkcija."
+
+#: inc/SettingsPage.php:536
+msgid "AI Resolved"
+msgstr "Решено помоћу AI"
+
+#: inc/SettingsPage.php:538
+msgid "Completed"
+msgstr "Завршено"
+
+#: inc/SettingsPage.php:539
+msgid "Reopened"
+msgstr "Поново отворено"
+
+#: inc/SettingsPage.php:540
+msgid "Ignored"
+msgstr "Игнорисано"
+
+#: inc/SettingsPage.php:549
+msgid "Activity and quick actions"
+msgstr "Aktivnost i brze radnje"
+
+#: inc/SettingsPage.php:559
+msgid "Agentic Fixes not available on your plan"
+msgstr "Agentne ispravke nisu dostupne u vašem planu"
+
+#: inc/SettingsPage.php:564
+msgid "The legacy AllAccessible widget keeps running, but the agentic AI remediation pipeline requires a current plan tier. Upgrade to bring auto-suggested fixes, larger pageview caps, and continuous accessibility scoring to this site."
+msgstr "Nasleđeni AllAccessible vidžet nastavlja da radi, ali agentski AI proces otklanjanja problema zahteva aktuelni nivo plana. Nadogradite da biste na ovom sajtu dobili automatski predložene ispravke, veće limite pregleda stranica i kontinuirano ocenjivanje pristupačnosti."
+
+#: inc/SettingsPage.php:579
+msgid "Issues from your latest scan"
+msgstr "Problemi iz vašeg najnovijeg skeniranja"
+
+#: inc/SettingsPage.php:581
+msgid "Grouped by rule, newest scan first."
+msgstr "Grupisano po pravilu, najnovije skeniranje prvo."
+
+#: inc/SettingsPage.php:590
+msgid "View all"
+msgstr "Pogledaj sve"
+
+#: inc/SettingsPage.php:599
+msgid "Severity"
+msgstr "Ozbiljnost"
+
+#: inc/SettingsPage.php:600
+msgid "Rule"
+msgstr "Pravila"
+
+#: inc/SettingsPage.php:601
+msgid "Issues"
+msgstr "Problemi"
+
+#: inc/SettingsPage.php:602
+msgid "WCAG"
+msgstr "WCAG"
+
+#: inc/SettingsPage.php:603
+msgid "Status"
+msgstr "Статус"
+
+#: inc/SettingsPage.php:646
+#, php-format
+msgid "%s fix manifest ready for your review."
+msgid_plural "%s fix manifests ready for your review."
+msgstr[0] "%s manifest ispravki spreman za vaš pregled."
+msgstr[1] "%s manifesta ispravki spremna za vaš pregled."
+msgstr[2] "%s manifesta ispravki spremno za vaš pregled."
+
+#: inc/SettingsPage.php:650
+msgid "Review manifests"
+msgstr "Pregled manifestâ"
+
+#: inc/SettingsPage.php:667
+msgid "AllAccessible agents are getting ready to scan your site. Detected accessibility issues will appear here grouped by rule once your first crawl completes."
+msgstr "AllAccessible agenti se pripremaju da skeniraju vaš sajt. Otkriveni problemi pristupačnosti će se ovde pojaviti grupisani po pravilu kada se vaše prvo indeksiranje završi."
+
+#: inc/SettingsPage.php:670
+msgid "Open coverage"
+msgstr "Otvorena pokrivenost"
+
+#: inc/SettingsPage.php:680
+msgid "Quick actions"
+msgstr "Brze radnje"
+
+#: inc/SettingsPage.php:686
+msgid "In WordPress"
+msgstr "U WordPress-u"
+
+#: inc/SettingsPage.php:699
+msgid "Widget customizer"
+msgstr "Prilagođavač vidžeta"
+
+#: inc/SettingsPage.php:703
+msgid "Account & settings"
+msgstr "Nalog i podešavanja"
+
+#: inc/SettingsPage.php:711
+msgid "On AllAccessible"
+msgstr "Na AllAccessible"
+
+#: inc/SettingsPage.php:718
+msgid "Audit history"
+msgstr "Istorija revizija"
+
+#: inc/SettingsPage.php:722
+msgid "Tasks"
+msgstr "Задаци"
+
+#: inc/SettingsPage.php:727
+msgid "Reports"
+msgstr "Извештаји"
+
+#: inc/SettingsPage.php:748
+msgid "Usage limit exceeded"
+msgstr "Prekoračeno ograničenje upotrebe"
+
+#: inc/SettingsPage.php:755
+#, php-format
+msgid "You have exceeded your %s limit. Your widget has been temporarily downgraded to free features. Upgrade your plan to restore premium functionality."
+msgid_plural "You have exceeded the following limits: %s. Your widget has been temporarily downgraded to free features. Upgrade your plan to restore premium functionality."
+msgstr[0] "Prekoračili ste ograničenje za %s. Vaš vidžet je privremeno sveden na besplatne funkcije. Nadogradite plan da biste vratili premijum funkcionalnost."
+msgstr[1] "Prekoračili ste sledeća ograničenja: %s. Vaš vidžet je privremeno sveden na besplatne funkcije. Nadogradite plan da biste vratili premijum funkcionalnost."
+msgstr[2] "Prekoračili ste sledeća ograničenja: %s. Vaš vidžet je privremeno sveden na besplatne funkcije. Nadogradite plan da biste vratili premijum funkcionalnost."
+
+#: inc/SettingsPage.php:784
+msgid "Complete setup to get started"
+msgstr "Dovršite podešavanje da biste započeli"
+
+#: inc/SettingsPage.php:785
+msgid "Your accessibility widget is ready to go. Complete the quick setup wizard to activate your widget."
+msgstr "Vaš vidžet za pristupačnost je spreman. Dovršite čarobnjak za brzo podešavanje da biste aktivirali vidžet."
+
+#: inc/SettingsPage.php:787
+msgid "Start setup wizard"
+msgstr "Pokreni čarobnjak za podešavanje"
+
+#: inc/SettingsPage.php:917
+msgid "Manage your AllAccessible account, plan, widget settings, and integrations."
+msgstr "Управљајте својим AllAccessible налогом, планом, подешавањима виџета и интеграцијама."
+
+#: inc/SettingsPage.php:933
+msgid "No AllAccessible account linked"
+msgstr "Ниједан AllAccessible налог није повезан"
+
+#: inc/SettingsPage.php:934
+msgid "Complete the setup wizard to activate your accessibility widget."
+msgstr "Довршите чаробњак за подешавање да бисте активирали свој виџет за приступачност."
+
+#: inc/SettingsPage.php:952
+msgid "Usage limit reached"
+msgstr "Достигнуто ограничење коришћења"
+
+#: inc/SettingsPage.php:954
+msgid "Your widget is running in free mode until usage resets or your plan is upgraded."
+msgstr "Ваш виџет ради у бесплатном режиму док се коришћење не ресетује или док се ваш план не надогради."
+
+#: inc/SettingsPage.php:959
+msgid "Manage plan"
+msgstr "Upravljaj planom"
+
+#: inc/SettingsPage.php:964
+msgid "Account settings sections"
+msgstr "Odeljci podešavanja naloga"
+
+#: inc/SettingsPage.php:967
+#: inc/SettingsPage.php:997
+msgid "Connection"
+msgstr "Veze"
+
+#: inc/SettingsPage.php:968
+msgid "Plan & Usage"
+msgstr "План и коришћење"
+
+#: inc/SettingsPage.php:970
+msgid "Advanced"
+msgstr "Напредни"
+
+#: inc/SettingsPage.php:999
+msgid "How this site links to your AllAccessible account."
+msgstr "Kako se ovaj sajt povezuje sa vašim AllAccessible nalogom."
+
+#: inc/SettingsPage.php:1003
+msgid "Connected"
+msgstr "Повезано"
+
+#: inc/SettingsPage.php:1005
+msgid "Action required"
+msgstr "Potrebna radnja"
+
+#: inc/SettingsPage.php:1018
+msgid "Copy account ID"
+msgstr "Копирај ID налога"
+
+#: inc/SettingsPage.php:1019
+#: inc/SettingsPage.php:1038
+msgid "Copy"
+msgstr "Копирај"
+
+#: inc/SettingsPage.php:1023
+msgid "Identifies your AllAccessible account across every site you own."
+msgstr "Identifikuje vaš AllAccessible nalog na svim sajtovima koje posedujete."
+
+#: inc/SettingsPage.php:1029
+msgid "Site ID"
+msgstr "IDлокације"
+
+#: inc/SettingsPage.php:1037
+msgid "Copy site ID"
+msgstr "Копирај ID сајта"
+
+#: inc/SettingsPage.php:1042
+msgid "Identifies this specific WordPress site within your account."
+msgstr "Идентификује ову конкретну WordPress локацију у оквиру вашег налога."
+
+#: inc/SettingsPage.php:1048
+msgid "Site URL"
+msgstr "URL странице"
+
+#: inc/SettingsPage.php:1077
+msgid "Manage subscription"
+msgstr "Upravljaj pretplatom"
+
+#: inc/SettingsPage.php:1085
+msgid "Current plan"
+msgstr "Тренутни план"
+
+#: inc/SettingsPage.php:1107
+msgid "Plan changes update immediately across every site on this account."
+msgstr "Promene plana se odmah ažuriraju na svim sajtovima na ovom nalogu."
+
+#: inc/SettingsPage.php:1121
+msgid "Pageview usage"
+msgstr "Коришћење прегледа странице"
+
+#: inc/SettingsPage.php:1123
+msgid "Resets at the start of each billing cycle."
+msgstr "Ресетује се на почетку сваког обрачунског циклуса."
+
+#: inc/SettingsPage.php:1143
+msgid "Pageviews used this cycle"
+msgstr "Прегледа страница искоришћено у овом циклусу"
+
+#. translators: 1: used pageviews, 2: limit
+#: inc/SettingsPage.php:1151
+#, php-format
+msgid "%1$s of %2$s pageviews this cycle."
+msgstr "%1$s од %2$s прегледа страница у овом циклусу."
+
+#: inc/SettingsPage.php:1161
+msgid "You are close to your monthly limit. Add a pageview pack to keep premium features active."
+msgstr "Blizu ste mesečnog ograničenja. Dodajte paket pregleda stranica da biste zadržali premium funkcije aktivnim."
+
+#: inc/SettingsPage.php:1163
+msgid "Heads up — you are above 75% of your monthly pageviews."
+msgstr "Pažnja — iznad ste 75% of vaših mesečnih pregleda stranica."
+
+#: inc/SettingsPage.php:1170
+msgid "Pageview tracking is active. Detailed numbers appear after the first billing cycle."
+msgstr "Praćenje pregleda stranica je aktivno. Detaljni brojevi će se pojaviti nakon prvog obračunskog ciklusa."
+
+#: inc/SettingsPage.php:1187
+msgid "Widget appearance"
+msgstr "Izgled vidžeta"
+
+#: inc/SettingsPage.php:1189
+msgid "Color, position, icon, and label live in the Widget Customizer."
+msgstr "Boja, pozicija, ikonica i oznaka nalaze se u Prilagođavaču vidžeta."
+
+#: inc/SettingsPage.php:1194
+msgid "Open customizer"
+msgstr "Otvori prilagođavač"
+
+#: inc/SettingsPage.php:1207
+msgid "Preview your live widget on the front-end to confirm placement and styling."
+msgstr "Pregledajte svoj vidžet uživo na front-endu da biste potvrdili poziciju i stilizovanje."
+
+#: inc/SettingsPage.php:1213
+msgid "Preview on site"
+msgstr "Pregled na sajtu"
+
+#: inc/SettingsPage.php:1218
+msgid "Advanced settings"
+msgstr "Напредне опције"
+
+#: inc/SettingsPage.php:1229
+msgid "Quick toggles"
+msgstr "Brzi prekidači"
+
+#: inc/SettingsPage.php:1231
+msgid "Local overrides applied before the widget renders."
+msgstr "Lokalna premošćavanja se primenjuju pre nego što se vidžet prikaže."
+
+#: inc/SettingsPage.php:1241
+msgid "Headless mode"
+msgstr "Headless režim"
+
+#: inc/SettingsPage.php:1247
+msgid "Skip the floating button and trigger the panel from your own UI. Recommended for custom theme integrations."
+msgstr "Preskočite plutajuće dugme i pokrenite panel iz sopstvenog korisničkog interfejsa. Preporučeno za integracije sa prilagođenim temama."
+
+#. translators: %s: link to upgrade
+#: inc/SettingsPage.php:1263
+#, php-format
+msgid "Available on Enterprise. <a href=\"%s\" target=\"_blank\" rel=\"noopener\">See plans</a>."
+msgstr "Dostupno u Enterprise planu. <a href=\"%s\" target=\"_blank\" rel=\"noopener\">Pogledajte planove</a>."
+
+#: inc/SettingsPage.php:1274
+#: inc/SettingsPage.php:2110
+msgid "Hide widget branding"
+msgstr "Sakrij brendiranje vidžeta"
+
+#: inc/SettingsPage.php:1276
+msgid "Remove the \"Powered by\" footer link inside the widget panel."
+msgstr "Uklonite link u podnožju „Powered by“ unutar panela vidžeta."
+
+#. translators: %s: link to upgrade
+#: inc/SettingsPage.php:1292
+#, php-format
+msgid "Included with paid plans. <a href=\"%s\" target=\"_blank\" rel=\"noopener\">See plans</a>."
+msgstr "Uključeno u plaćene planove. <a href=\"%s\" target=\"_blank\" rel=\"noopener\">Pogledajte planove</a>."
+
+#: inc/SettingsPage.php:1305
+#: inc/SettingsPage.php:1308
+msgid "Save changes"
+msgstr "Сачувај промене"
+
+#: inc/SettingsPage.php:1307
+msgid "Saved"
+msgstr "Sačuvano"
+
+#: inc/SettingsPage.php:1325
+msgid "Diagnostics"
+msgstr "Dijagnostika"
+
+#: inc/SettingsPage.php:1327
+msgid "Local identifiers and tools for troubleshooting."
+msgstr "Lokalni identifikatori i alati za rešavanje problema."
+
+#: inc/SettingsPage.php:1334
+msgid "Plugin version"
+msgstr "Верзија додатка"
+
+#: inc/SettingsPage.php:1343
+msgid "Debug logging"
+msgstr "Evidentiranje za otklanjanje grešaka"
+
+#: inc/SettingsPage.php:1345
+msgid "Write extra diagnostics to the WordPress debug log."
+msgstr "Upisujte dodatnu dijagnostiku u WordPress dnevnik za otklanjanje grešaka."
+
+#: inc/SettingsPage.php:1368
+msgid "Disable error reporting to AllAccessible"
+msgstr "Onemogući prijavljivanje grešaka ka AllAccessible"
+
+#: inc/SettingsPage.php:1370
+msgid "AllAccessible records plugin errors (with your account ID + plugin version) so the team can spot issues affecting your install. Toggle on to stop sending. No personal data is collected."
+msgstr "AllAccessible бележи грешке додатка (са ID-јем вашег налога + верзијом додатка) како би тим могао да уочи проблеме који утичу на вашу инсталацију. Искључите да бисте престали да шаљете. Не прикупљају се лични подаци."
+
+#: inc/SettingsPage.php:1386
+msgid "Developer tools"
+msgstr "Alati za programere"
+
+#: inc/SettingsPage.php:1387
+msgid "Diagnose lookup · Sync · Flush caches"
+msgstr "Dijagnostikuj pretragu · Sinhronizuj · Isprazni keš"
+
+#: inc/SettingsPage.php:1392
+msgid "Diagnose page lookup"
+msgstr "Dijagnostikuj pronalaženje stranice"
+
+#: inc/SettingsPage.php:1394
+msgid "Pick a published page or post to inspect the exact URL canonicalization and API response. Useful when a row shows \"Not scanned\" but you expect a score."
+msgstr "Изаберите објављену страницу или објаву да бисте проверили тачну каноникализацију URL-а и API одговор. Корисно када ред приказује „Није скенирано“, а очекујете оцену."
+
+#: inc/SettingsPage.php:1400
+msgid "Post / page ID"
+msgstr "ID objave / stranice"
+
+#: inc/SettingsPage.php:1408
+#: inc/SettingsPage.php:1410
+msgid "Run diagnosis"
+msgstr "Pokreni dijagnostiku"
+
+#: inc/SettingsPage.php:1409
+msgid "Looking up…"
+msgstr "Провера…"
+
+#: inc/SettingsPage.php:1419
+msgid "Sync post audit links"
+msgstr "Синхронизуј линкове за ревизију након објаве"
+
+#: inc/SettingsPage.php:1421
+msgid "Manually run the post → audit linker. The background job runs about once a week (paid plans only, and only when your site receives traffic). Trigger here if the All Posts column or Editor box shows missing scores and you don't want to wait."
+msgstr "Ручно покрените повезивање објава → ревизија. Позадински задатак се покреће отприлике једном недељно (само плаћени планови, и само када ваш сајт има саобраћај). Покрените овде ако колона „Све објаве“ или поље у уређивачу приказује недостајуће оцене и не желите да чекате."
+
+#: inc/SettingsPage.php:1429
+#: inc/SettingsPage.php:1431
+msgid "Sync now"
+msgstr "Синхронизуј сада"
+
+#: inc/SettingsPage.php:1430
+msgid "Syncing…"
+msgstr "Синхронизација…"
+
+#: inc/SettingsPage.php:1438
+msgid "Flush plugin caches"
+msgstr "Испразни кешеве додатка"
+
+#: inc/SettingsPage.php:1440
+msgid "Wipes every plugin-side API transient (page scores, manifest, validate, images). Use when the API has been updated and the 2–10 min cache is still showing old data."
+msgstr "Брише сваки API transient на страни додатка (оцене страница, манифест, валидација, слике). Користите када је API ажуриран, а кеш од 2–10 мин и даље приказује старе податке."
+
+#: inc/SettingsPage.php:1448
+#: inc/SettingsPage.php:1450
+msgid "Flush caches"
+msgstr "Испразни кешеве"
+
+#: inc/SettingsPage.php:1449
+msgid "Flushing…"
+msgstr "Пражњење…"
+
+#: inc/SettingsPage.php:1460
+#: inc/SettingsPage.php:1468
+#: inc/SettingsPage.php:1471
+msgid "Clear widget caches"
+msgstr "Обриши кешеве виџета"
+
+#: inc/SettingsPage.php:1462
+msgid "Flush local browser storage and server response cache so the widget reloads fresh on the next page view."
+msgstr "Испразните локално складиште прегледача и кеш одговора сервера како би се виџет поново учитао свеж при следећем приказу странице."
+
+#: inc/SettingsPage.php:1469
+msgid "Clearing…"
+msgstr "Брисање…"
+
+#: inc/SettingsPage.php:1470
+msgid "Caches cleared"
+msgstr "Кешеви су обрисани"
+
+#: inc/SettingsPage.php:1481
+#: inc/SettingsPage.php:1497
+msgid "Reset plugin data"
+msgstr "Ресетуј податке додатка"
+
+#: inc/SettingsPage.php:1483
+msgid "Disconnect this site and clear local options. Cannot be undone."
+msgstr "Прекини везу са овим сајтом и обриши локалне опције. Не може се поништити."
+
+#: inc/SettingsPage.php:1489
+msgid "Use this if you are moving the plugin to a different account or starting over from the setup wizard. Uninstalling the plugin also removes these options automatically."
+msgstr "Користите ово ако премештате додатак на други налог или почињете испочетка из чаробњака за подешавање. Деинсталирање додатка такође аутоматски уклања ове опције."
+
+#: inc/SettingsPage.php:1509
+msgid "Need help?"
+msgstr "Potrebna vam je pomoć?"
+
+#: inc/SettingsPage.php:1511
+msgid "Our team is here for you — get answers fast."
+msgstr "Naš tim je tu za vas — brzo do odgovora."
+
+#: inc/SettingsPage.php:1520
+msgid "Knowledge base"
+msgstr "Baza znanja"
+
+#: inc/SettingsPage.php:1532
+msgid "Legal & Trust:"
+msgstr "Правно и поверење:"
+
+#: inc/SettingsPage.php:1535
+msgid "GDPR"
+msgstr "GDPR"
+
+#: inc/SettingsPage.php:1536
+msgid "Cookies"
+msgstr "Kolačići"
+
+#: inc/SettingsPage.php:1537
+msgid "Trust Center"
+msgstr "Центар поверења"
+
+#: inc/SettingsPage.php:1538
+msgid "Partner Agreement"
+msgstr "Партнерски уговор"
+
+#: inc/SettingsPage.php:1809
+#: inc/SettingsPage.php:1812
+msgid "Copied"
+msgstr "Kopirano"
+
+#: inc/SettingsPage.php:1813
+msgid "copied to clipboard"
+msgstr "копирано у међуспремник"
+
+#: inc/SettingsPage.php:1818
+#: inc/SettingsPage.php:1821
+msgid "Copy:"
+msgstr "Копирај:"
+
+#: inc/SettingsPage.php:1872
+msgid "Could not save. Try again."
+msgstr "Није могуће сачувати. Покушајте поново."
+
+#: inc/SettingsPage.php:1879
+#: inc/SettingsPage.php:1965
+msgid "Network error. Try again."
+msgstr "Грешка мреже. Покушајте поново."
+
+#: inc/SettingsPage.php:1935
+msgid "Reset all plugin data? This disconnects this site and cannot be undone."
+msgstr "Ресетовати све податке додатка? Ово прекида везу са овим сајтом и не може се поништити."
+
+#: inc/SettingsPage.php:1940
+msgid "Resetting…"
+msgstr "Ресетовање…"
+
+#: inc/SettingsPage.php:1941
+msgid "Resetting plugin data"
+msgstr "Ресетовање података додатка"
+
+#: inc/SettingsPage.php:1951
+msgid "Plugin data cleared. Reloading…"
+msgstr "Подаци додатка су обрисани. Поново се учитава…"
+
+#: inc/SettingsPage.php:1952
+msgid "Plugin data reset. Reloading."
+msgstr "Подаци додатка су ресетовани. Поновно учитавање."
+
+#: inc/SettingsPage.php:1959
+msgid "Could not reset plugin data. Try again."
+msgstr "Није могуће ресетовати податке додатка. Покушајте поново."
+
+#: inc/SettingsPage.php:1996
+msgid "Settings saved"
+msgstr "Подешавања сачувана"
+
+#: inc/SettingsPage.php:2034
+msgid "Premium Trial — 7 days free"
+msgstr "Премијум пробни период — 7 дана бесплатно"
+
+#: inc/SettingsPage.php:2052
+msgid "Legacy Premium"
+msgstr "Наслеђени Премијум"
+
+#. translators: %s: tier name (e.g., "Enterprise")
+#: inc/SettingsPage.php:2066
+#, php-format
+msgid "%s account"
+msgstr "%s налог"
+
+#. translators: %s: monthly pageview limit (e.g. "10,000")
+#: inc/SettingsPage.php:2086
+#, php-format
+msgid "Up to %s pageviews per month"
+msgstr "До %s прегледа странице месечно"
+
+#: inc/SettingsPage.php:2089
+msgid "Pageview cap based on your plan"
+msgstr "Ограничење прегледа страница на основу вашег плана"
+
+#. translators: %s: AI badge
+#: inc/SettingsPage.php:2092
+#, php-format
+msgid "Unlimited %s interactions — alt text and agentic fix proposals, no monthly cap"
+msgstr "Neograničene %s interakcije — alternativni tekst i agentički predlozi ispravki, bez mesečnog ograničenja"
+
+#: inc/SettingsPage.php:2099
+msgid "Unlimited pageviews and sites"
+msgstr "Неограничени прегледи страница и сајтови"
+
+#. translators: %s: AI badge
+#: inc/SettingsPage.php:2100
+#, php-format
+msgid "Human-in-the-loop agentic remediation powered by %s"
+msgstr "Агентска ремедијација уз људску контролу, покретана од стране %s"
+
+#. translators: %s: AI badge
+#: inc/SettingsPage.php:2101
+msgid "Priority support and dedicated success manager"
+msgstr "Prioritetna podrška i posvećeni menadžer za uspeh"
+
+#: inc/SettingsPage.php:2102
+msgid "Custom branding and white-label widget"
+msgstr "Прилагођено брендирање и white-label виџет"
+
+#: inc/SettingsPage.php:2103
+msgid "Single sign-on (SSO) and audit log export"
+msgstr "Jedinstvena prijava (SSO) i izvoz revizorskog dnevnika"
+
+#: inc/SettingsPage.php:2109
+msgid "Continuous site scans and accessibility scoring"
+msgstr "Kontinuirana skeniranja sajta i ocenjivanje pristupačnosti"
+
+#: inc/SettingsPage.php:2111
+msgid "Email support"
+msgstr "Подршка путем е-поште"
+
+#: inc/SettingsPage.php:2115
+msgid "Full premium widget for 7 days"
+msgstr "Potpuni premium vidžet na 7 dana"
+
+#. translators: %s: AI badge
+#: inc/SettingsPage.php:2116
+#, php-format
+msgid "Try %s agents on your real site"
+msgstr "Isprobajte %s agenata na svom stvarnom sajtu"
+
+#. translators: %s: AI badge
+#: inc/SettingsPage.php:2117
+msgid "Cancel any time — no card hold"
+msgstr "Otkažite u bilo kom trenutku — bez rezervacije na kartici"
+
+#: inc/SettingsPage.php:2121
+msgid "Premium widget on the legacy plan"
+msgstr "Premium vidžet u okviru legacy plana"
+
+#. translators: %s: AI badge
+#: inc/SettingsPage.php:2122
+#, php-format
+msgid "Includes %s agent features"
+msgstr "Uključuje %s agentskih funkcija"
+
+#. translators: %s: AI badge
+#: inc/SettingsPage.php:2123
+msgid "Continuous accessibility scoring"
+msgstr "Kontinuirano ocenjivanje pristupačnosti"
+
+#: inc/SettingsPage.php:2128
+msgid "Accessibility widget on every page"
+msgstr "Vidžet za pristupačnost na svakoj stranici"
+
+#: inc/SettingsPage.php:2129
+msgid "Keyboard navigation and screen reader helpers"
+msgstr "Navigacija tastaturom i pomoćnici za čitače ekrana"
+
+#. translators: %s: AI badge
+#: inc/SettingsPage.php:2130
+#, php-format
+msgid "Upgrade for agentic remediation with %s"
+msgstr "Nadogradite za agentsku remedijaciju uz %s"
+
+#: inc/TierGate.php:26
+msgid "Approve, edit, and revert agentic fixes"
+msgstr "Одобрите, уредите и вратите агентске исправке"
+
+#: inc/TierGate.php:27
+msgid "Image Descriptions"
+msgstr "Описи слика"
+
+#: inc/TierGate.php:28
+msgid "Reports & Statement deep-links"
+msgstr "Дубоке везе ка извештајима и изводима"
+
+#: inc/TierGate.php:29
+msgid "Per-page accessibility breakdown in editor"
+msgstr "Pregled pristupačnosti po stranici u uređivaču"
+
+#: inc/TierGate.php:30
+msgid "Notification center"
+msgstr "Центар за обавештења"
+
+#: inc/TierGate.php:31
+msgid "CSV export of fixes"
+msgstr "CSV izvoz ispravki"
+
+#: inc/TierGate.php:32
+msgid "PDF report export"
+msgstr "Извоз PDF извештаја"
+
+#: inc/TierGate.php:33
+msgid "White-label branding"
+msgstr "White-label brendiranje"
+
+#: inc/TierGate.php:34
+msgid "Weekly automatic scans"
+msgstr "Nedeljna automatska skeniranja"
+
+#: inc/TierGate.php:35
+msgid "Page change detection"
+msgstr "Detekcija promena na stranici"
+
+#: inc/TierGate.php:36
+msgid "Accommodation request widget"
+msgstr "Vidžet za zahtev za prilagođavanje"
+
+#. translators: %s: feature label
+#: inc/TierGate.php:84
+#, php-format
+msgid "%s is available on paid plans"
+msgstr "%s je dostupno u plaćenim planovima"
+
+#: inc/TierGate.php:87
+msgid "Upgrade to unlock this feature plus everything else included in the AllAccessible AI suite."
+msgstr "Nadogradite da biste otključali ovu funkciju, kao i sve ostalo uključeno u AllAccessible AI paket."
+
+#: inc/TierGate.php:98
+msgid "Upgrade required"
+msgstr "Potrebna je nadogradnja"
+
+#: inc/UsageDashboard.php:31
+msgid "Usage overview"
+msgstr "Преглед коришћења"
+
+#: inc/UsageDashboard.php:34
+msgid "Usage this month"
+msgstr "Коришћење овог месеца"
+
+#: inc/UsageDashboard.php:36
+msgid "Tracks pageviews and AllAccessible AI activity against your plan."
+msgstr "Прати прегледе страница и AllAccessible AI активност у односу на ваш план."
+
+#: inc/UsageDashboard.php:55
+msgid "No usage to show yet"
+msgstr "Још нема приказа коришћења"
+
+#: inc/UsageDashboard.php:57
+msgid "Usage appears here once your widget starts serving pageviews."
+msgstr "Коришћење ће се појавити овде када ваш виџет почне да опслужује прегледе страница."
+
+#: inc/UsageDashboard.php:61
+msgid "Preview your widget"
+msgstr "Прегледајте свој виџет"
+
+#: inc/UsageDashboard.php:70
+msgid "Active visits served by your widget this month."
+msgstr "Активне посете које је ваш виџет опслужио овог месеца."
+
+#: inc/UsageDashboard.php:74
+msgid "AI image alt text"
+msgstr "AI алтернативни текст за слике"
+
+#: inc/UsageDashboard.php:75
+msgid "Alt text generated by AllAccessible AI for images on your site."
+msgstr "Алтернативни текст који AllAccessible AI генерише за слике на вашем сајту."
+
+#: inc/UsageDashboard.php:79
+msgid "Accessibility audits"
+msgstr "Ревизије приступачности"
+
+#: inc/UsageDashboard.php:80
+msgid "Automated scans run by AllAccessible agents."
+msgstr "Аутоматизована скенирања која покрећу AllAccessible агенти."
+
+#: inc/UsageDashboard.php:84
+msgid "Compliance reports"
+msgstr "Извештаји о усаглашености"
+
+#: inc/UsageDashboard.php:85
+msgid "VPAT and accessibility statement PDFs generated."
+msgstr "Генерисани су VPAT и PDF-ови изјаве о приступачности."
+
+#: inc/UsageDashboard.php:133
+#, php-format
+msgid "%1$s usage: %2$d percent"
+msgstr "%1$s употреба: %2$d процената"
+
+#: inc/UsageDashboard.php:150
+msgid "Upgrade to unlock"
+msgstr "Надоградите да бисте откључали"
+
+#: inc/UsageDashboard.php:175
+#, php-format
+msgid "%s percent used"
+msgstr "Искоришћено: %s процената"
+
+#: inc/UsageDashboard.php:183
+msgid "Limit reached — widget temporarily on free features."
+msgstr "Достигнут је лимит — виџет је привремено на бесплатним функцијама."
+
+#. translators: %s: count of remaining units this month
+#: inc/UsageDashboard.php:188
+#, php-format
+msgid "%s remaining this month"
+msgstr "Преостало овог месеца: %s"
+
+#: inc/UsageDashboard.php:195
+msgid "Manage"
+msgstr "Upravljaj"
+
+#: inc/UsageDashboard.php:203
+msgid "Upgrade your plan"
+msgstr "Надоградите свој план"
+
+#: inc/UsageDashboard.php:209
+msgid "Manage in dashboard"
+msgstr "Управљајте у контролној табли"
+
+#: inc/UsageDashboard.php:220
+msgid "No metered features on your plan yet"
+msgstr "На вашем плану још нема мерених функција"
+
+#: inc/UsageDashboard.php:221
+msgid "Usage will appear here once your widget starts serving pages."
+msgstr "Употреба ће се појавити овде када ваш виџет почне да приказује странице."
+
+#: inc/UsageDashboard.php:230
+msgid "Need more pageviews or AllAccessible AI capacity?"
+msgstr "Треба вам више прегледа страница или AllAccessible AI капацитета?"
+
+#: inc/WidgetCustomizer.php:147
+msgid "Quick Widget Settings"
+msgstr "Brza podešavanja vidžeta"
+
+#: inc/WidgetCustomizer.php:148
+msgid "Customize your widget appearance"
+msgstr "Prilagodite izgled svog vidžeta"
+
+#: inc/WidgetCustomizer.php:152
+msgid "Advanced Settings"
+msgstr "Напредна подешавања"
+
+#: inc/WidgetCustomizer.php:165
+msgid "Pro Tip:"
+msgstr "Pro savet:"
+
+#: inc/WidgetCustomizer.php:166
+msgid "For more options including accessibility profiles, custom CSS, and advanced features, visit"
+msgstr "За више опција, укључујући профиле приступачности, прилагођени CSS и напредне функције, посетите"
+
+#: inc/WidgetCustomizer.php:167
+#: inc/WidgetLanguageCard.php:86
+msgid "Advanced Widget Settings"
+msgstr "Napredna podešavanja vidžeta"
+
+#: inc/WidgetCustomizer.php:185
+msgid "Widget Color"
+msgstr "Boja vidžeta"
+
+#: inc/WidgetCustomizer.php:190
+msgid "Choose the color for your accessibility widget button."
+msgstr "Изаберите боју дугмета виџета за приступачност."
+
+#: inc/WidgetCustomizer.php:193
+msgid "Widget Position"
+msgstr "Pozicija vidžeta"
+
+#: inc/WidgetCustomizer.php:195
+msgid "Bottom Right"
+msgstr "Dole Desno"
+
+#: inc/WidgetCustomizer.php:196
+msgid "Bottom Left"
+msgstr "Dole Ljevo"
+
+#: inc/WidgetCustomizer.php:197
+msgid "Bottom Center"
+msgstr "Доњи центар"
+
+#: inc/WidgetCustomizer.php:198
+msgid "Middle Right"
+msgstr "Средњи десни"
+
+#: inc/WidgetCustomizer.php:199
+msgid "Middle Left"
+msgstr "Средња лева"
+
+#: inc/WidgetCustomizer.php:200
+msgid "Top Right"
+msgstr "Gore Desno"
+
+#: inc/WidgetCustomizer.php:201
+msgid "Top Left"
+msgstr "Gore Ljevo"
+
+#: inc/WidgetCustomizer.php:203
+msgid "Where the widget button appears on your site."
+msgstr "Gde se dugme vidžeta pojavljuje na vašem sajtu."
+
+#: inc/WidgetCustomizer.php:210
+msgid "Widget Size"
+msgstr "Величина виџета"
+
+#: inc/WidgetCustomizer.php:212
+msgid "Small"
+msgstr "Malo"
+
+#: inc/WidgetCustomizer.php:213
+msgid "Medium (Default)"
+msgstr "Средњи (подразумевани)"
+
+#: inc/WidgetCustomizer.php:214
+msgid "Large"
+msgstr "Велика"
+
+#: inc/WidgetCustomizer.php:216
+msgid "Size of the widget button in pixels."
+msgstr "Veličina dugmeta vidžeta u pikselima."
+
+#: inc/WidgetCustomizer.php:231
+msgid "Widget Icon"
+msgstr "Ikonica vidžeta"
+
+#: inc/WidgetCustomizer.php:83
+msgid "Default"
+msgstr "Подраумевано"
+
+#: inc/WidgetCustomizer.php:84
+msgid "Accessibility Person"
+msgstr "Osoba za pristupačnost"
+
+#: inc/WidgetCustomizer.php:85
+msgid "Accessibility Settings"
+msgstr "Podešavanja pristupačnosti"
+
+#: inc/WidgetCustomizer.php:86
+msgid "Adjust"
+msgstr "Подеси"
+
+#: inc/WidgetCustomizer.php:87
+msgid "Wheelchair 1"
+msgstr "Invalidska kolica 1"
+
+#: inc/WidgetCustomizer.php:89
+msgid "Heart"
+msgstr "Срце"
+
+#: inc/WidgetCustomizer.php:90
+msgid "Braille"
+msgstr "Brajevo pismo"
+
+#: inc/WidgetCustomizer.php:91
+msgid "Blind/Cane"
+msgstr "Slepa osoba/štap"
+
+#: inc/WidgetCustomizer.php:92
+msgid "Eye"
+msgstr "Oko"
+
+#: inc/WidgetCustomizer.php:93
+msgid "Globe"
+msgstr "Globus"
+
+#: inc/WidgetCustomizer.php:94
+msgid "Universal Access"
+msgstr "Univerzalni pristup"
+
+#: inc/WidgetCustomizer.php:244
+msgid "Icon displayed in the widget button."
+msgstr "Ikonica prikazana na dugmetu vidžeta."
+
+#: inc/WidgetCustomizer.php:219
+msgid "Widget Shape"
+msgstr "Oblik vidžeta"
+
+#: inc/WidgetCustomizer.php:221
+msgid "Circle"
+msgstr "Кrug"
+
+#: inc/WidgetCustomizer.php:222
+msgid "Square"
+msgstr "Коцка"
+
+#: inc/WidgetCustomizer.php:224
+msgid "Shape of the widget button."
+msgstr "Oblik dugmeta vidžeta."
+
+#: inc/WidgetCustomizer.php:253
+msgid "Run without the bubble"
+msgstr "Pokreni bez oblačića"
+
+#: inc/WidgetCustomizer.php:257
+msgid "Hide widget, keep agentic AI remediation running."
+msgstr "Sakrij vidžet, zadrži agentičku AI sanaciju da radi."
+
+#: inc/WidgetCustomizer.php:259
+msgid "Visitors won't see the accessibility toolbar. AllAccessible agents continue scanning and applying approved fixes in the background."
+msgstr "Posetioci neće videti traku sa alatkama za pristupačnost. AllAccessible agenti nastavljaju skeniranje i primenu odobrenih ispravki u pozadini."
+
+#: inc/WidgetCustomizer.php:279
+msgid "Save Settings"
+msgstr "Сачувај подешавања"
+
+#: inc/WidgetCustomizer.php:283
+msgid "Having trouble viewing updates?"
+msgstr "Imate problema sa prikazom ažuriranja?"
+
+#: inc/WidgetCustomizer.php:287
+msgid "Clear all caches: browser, cookies, and server (full reset)"
+msgstr "Obriši sve keš memorije: pregledač, kolačiće i server (potpuno resetovanje)"
+
+#: inc/WidgetCustomizer.php:288
+msgid "Clear All Caches"
+msgstr "Obriši sve keš memorije"
+
+#: inc/WidgetCustomizer.php:298
+msgid "Saving..."
+msgstr "Чување..."
+
+#: inc/WidgetCustomizer.php:302
+msgid "Settings saved!"
+msgstr "Podešavanja su sačuvana!"
+
+#: inc/WidgetCustomizer.php:308
+msgid "Cache cleared! Refresh your site to see changes."
+msgstr "Keš je obrisan! Osvežite sajt da biste videli promene."
+
+#: inc/WidgetCustomizer.php:316
+msgid "Clearing all caches..."
+msgstr "Brisanje svih keš memorija..."
+
+#: inc/WidgetCustomizer.php:320
+msgid "All caches cleared! Refresh your site to see changes."
+msgstr "Sve keš memorije su obrisane! Osvežite sajt da biste videli promene."
+
+#: inc/WidgetCustomizer.php:333
+msgid "Live Preview"
+msgstr "Pregledaj:"
+
+#: inc/WidgetCustomizer.php:346
+msgid "See how your widget will look on your site."
+msgstr "Pogledajte kako će vaš vidžet izgledati na vašem sajtu."
+
+#: inc/WidgetCustomizer.php:603
+msgid "Failed to save settings. Please try again."
+msgstr "Nije uspelo čuvanje podešavanja. Pokušajte ponovo."
+
+#: inc/WidgetCustomizer.php:650
+msgid "Error clearing cache. Please check browser console."
+msgstr "Greška pri brisanju keš memorije. Proverite konzolu pregledača."
+
+#: inc/WidgetCustomizer.php:704
+msgid "Server cache invalidation failed. Browser cache was cleared."
+msgstr "Poništavanje keša na serveru nije uspelo. Keš pregledača je obrisan."
+
+#: inc/WidgetCustomizer.php:726
+msgid "Error clearing caches. Please check browser console."
+msgstr "Greška pri brisanju keš memorije. Proverite konzolu pregledača."
+
+#: inc/api/ApiClient.php:108
+msgid "Account ID not found"
+msgstr "ID налога није пронађен"
+
+#: inc/api/ApiClient.php:155
+msgid "Invalid API response"
+msgstr "Неважећи API одговор"
+
+#: inc/api/ApiClient.php:487
+msgid "A page URL is required to trigger a scan."
+msgstr "URL странице је обавезан да би се покренуло скенирање."
+
+#: inc/api/ApiClient.php:589
+msgid "post_id or page_url required"
+msgstr "post_id или page_url су обавезни"
+
+#: inc/api/ApiClient.php:684
+msgid "post_id and page_url required"
+msgstr "post_id и page_url су обавезни"
+
+#: inc/api/ApiClient.php:707
+msgid "pairs required"
+msgstr "парови су обавезни"
+
+#: inc/api/ApiClient.php:710
+msgid "batch limited to 100 pairs"
+msgstr "пакет је ограничен на 100 парова"
+
+#: inc/api/ApiClient.php:781
+#: inc/api/ApiClient.php:858
+#: inc/api/ApiClient.php:1158
+msgid "Account not configured"
+msgstr "Налог није конфигурисан"
+
+#: inc/api/ApiClient.php:911
+#: inc/api/ApiClient.php:926
+#: inc/api/ApiClient.php:946
+msgid "Invalid manifest ID"
+msgstr "Неважећи ID манифеста"
+
+#: inc/api/ApiClient.php:972
+msgid "Invalid manifest or fix index"
+msgstr "Неважећи манифест или индекс исправке"
+
+#: inc/api/ApiClient.php:976
+msgid "Value is required"
+msgstr "Вредност је обавезна"
+
+#: inc/api/ApiClient.php:979
+msgid "Value too long (max 500 characters)"
+msgstr "Вредност је предугачка (макс. 500 карактера)"
+
+#: inc/api/ApiClient.php:999
+msgid "Invalid site ID"
+msgstr "Неважећи ID сајта"
+
+#: inc/api/ApiClient.php:1003
+msgid "No manifest IDs supplied"
+msgstr "Нису достављени ID-еви манифеста"
+
+#: inc/api/ApiClient.php:1199
+msgid "Server returned invalid plugin secret payload"
+msgstr "Сервер је вратио неважећи payload тајне додатка"
+
+#: inc/api/ApiClient.php:1244
+msgid "No site associated with this account yet. Visit your WordPress homepage once to register this site, then return here."
+msgstr "Још увек нема сајта повезаног са овим налогом. Посетите своју WordPress почетну страницу једном да бисте регистровали овај сајт, а затим се вратите овде."
+
+#: inc/api/ApiClient.php:1417
+msgid "Invalid scan job ID"
+msgstr "Неважећи ID посла скенирања"
+
+#: inc/api/ApiClient.php:1439
+msgid "Plugin secret unavailable. Re-validate license to refresh credentials."
+msgstr "Тајна додатка није доступна. Поново потврдите лиценцу да бисте освежили акредитиве."
+
+#. translators: %s: error message
+#: inc/api/ApiClient.php:1628
+#, php-format
+msgid "API request failed: %s"
+msgstr "API zahtev nije uspeo: %s"
+
+#: inc/api/ApiClient.php:1651
+msgid "Failed to decode API response"
+msgstr "Nije uspelo dekodiranje API odgovora"
+
+#. Plugin URI of the plugin
+#: allaccessible.php
+msgid "https://www.allaccessible.org/platform/wordpress/"
+msgstr "https://www.allaccessible.org/platform/wordpress/"
+
+#. Author of the plugin
+#: allaccessible.php
+msgid "AllAccessible Team"
+msgstr "AllAccessible tim"
+
+#. Author URI of the plugin
+#: allaccessible.php
+msgid "https://www.allaccessible.org/"
+msgstr "https://www.allaccessible.org/"
+
+#. Description of the plugin
+#: allaccessible.php
+msgid "Accessibility for WordPress that lands in your pages. A customizable visitor widget on every plan, plus AllAccessible agents that scan your site, draft WCAG fixes, and apply them only after you approve."
+msgstr "Pristupačnost za WordPress koja stiže direktno na vaše stranice. Prilagodljiv vidžet za posetioce u svakom planu, uz AllAccessible agente koji skeniraju vaš sajt, sastavljaju WCAG ispravke i primenjuju ih tek nakon vašeg odobrenja."
+
+#: inc/AdminBar.php:55
+#, php-format
+msgid "widget not loaded (%s)"
+msgstr "vidžet nije učitan (%s)"
+
+#: inc/AgenticFixes/Labels.php:235
+msgid "Approved · applies on next page load"
+msgstr "Odobreno · primenjuje se pri sledećem učitavanju stranice"
+
+#: inc/AgenticFixes/Labels.php:237
+msgid "Verify on your site"
+msgstr "Proverite na svom sajtu"
+
+#. translators: %s: minutes since last delivery
+#: inc/AgenticFixes/Labels.php:241
+#, php-format
+msgid "Fixes live · last delivered %s min ago"
+msgstr "Ispravke aktivne · poslednji put isporučene pre %s min"
+
+#: inc/AgenticFixes/Labels.php:245
+msgid "No fixes approved yet."
+msgstr "Još nema odobrenih ispravki."
+
+#: inc/AgenticFixesDashboardWidget.php:30
+msgid "AllAccessible — Accessibility"
+msgstr "AllAccessible — Pristupačnost"
+
+#: inc/AgenticFixesDashboardWidget.php:73
+msgid "image is missing alt text"
+msgid_plural "images are missing alt text"
+msgstr[0] "slika bez alternativnog teksta"
+msgstr[1] "slike bez alternativnog teksta"
+msgstr[2] "slika bez alternativnog teksta"
+
+#: inc/AgenticFixesDashboardWidget.php:77
+msgid "Missing alt text is the most common accessibility issue (WCAG 1.1.1) — screen readers skip these images entirely."
+msgstr "Nedostajući alternativni tekst je najčešći problem pristupačnosti (WCAG 1.1.1) — čitači ekrana potpuno preskaču ove slike."
+
+#: inc/AgenticFixesDashboardWidget.php:80
+msgid "AllAccessible AI can draft descriptive alt text for these images — free preview, no credit card."
+msgstr "AllAccessible AI može da sastavi opisni alternativni tekst za ove slike — besplatan pregled, bez kreditne kartice."
+
+#: inc/AgenticFixesDashboardWidget.php:84
+msgid "Fix alt text with AI"
+msgstr "Ispravite alternativni tekst pomoću AI"
+
+#: inc/AgenticFixesDashboardWidget.php:89
+msgid "All your images have alt text — nice work. Alt text is only one of the accessibility checks your pages need."
+msgstr "Sve vaše slike imaju alternativni tekst — odličan posao. Alternativni tekst je samo jedna od provera pristupačnosti koje su vašim stranicama potrebne."
+
+#: inc/AgenticFixesDashboardWidget.php:93
+msgid "Scan your site free"
+msgstr "Skenirajte svoj sajt besplatno"
+
+#: inc/api/ApiClient.php:95
+#: inc/api/ApiClient.php:775
+msgid "AllAccessible API temporarily unreachable"
+msgstr "AllAccessible API je privremeno nedostupan"
+
+#: inc/EditorMetaBox.php:134
+msgid "Couldn't reach AllAccessible"
+msgstr "Nije moguće kontaktirati AllAccessible"
+
+#: inc/EditorMetaBox.php:136
+msgid "This page's score could not be loaded right now. Your site and widget are unaffected."
+msgstr "Ocenu ove stranice trenutno nije moguće učitati. Vaš sajt i vidžet nisu pogođeni."
+
+#: inc/EditorMetaBox.php:142
+msgid "Try again"
+msgstr "Pokušajte ponovo"
+
+#. translators: 1: page title, 2: site name
+#: inc/OnboardingWizard.php:77
+#, php-format
+msgid "%1$s ‹ %2$s — WordPress"
+msgstr "%1$s ‹ %2$s — WordPress"
+
+#: inc/OnboardingWizard.php:381
+msgid "Connected sites send anonymous plugin error reports (plugin version + account ID) so we can fix problems quickly. You can switch this off any time under Account → Advanced."
+msgstr "Povezani sajtovi šalju anonimne izveštaje o greškama dodatka (verzija dodatka + ID naloga) kako bismo brzo rešavali probleme. Ovo možete isključiti u bilo kom trenutku u odeljku Nalog → Napredno."
+
+#: inc/OnboardingWizard.php:414
+msgid "On WordPress"
+msgstr "Na WordPress-u"
+
+#: inc/OnboardingWizard.php:422
+msgid "WordPress.org rating"
+msgstr "Ocena na WordPress.org"
+
+#: inc/OnboardingWizard.php:430
+msgid "Widget languages"
+msgstr "Jezici vidžeta"
+
+#: inc/OnboardingWizard.php:438
+msgid "EN 301 549"
+msgstr "EN 301 549"
+
+#: inc/OnboardingWizard.php:710
+#: inc/OnboardingWizard.php:974
+msgid "Please enter a valid email address."
+msgstr "Unesite važeću adresu e-pošte."
+
+#: inc/WidgetCustomizer.php:88
+msgid "Wheelchair 2"
+msgstr "Invalidska kolica 2"
+
+#: inc/WidgetCustomizer.php:262
+msgid "Hide the widget button on phones"
+msgstr "Sakrij dugme vidžeta na telefonima"
+
+#: inc/WidgetCustomizer.php:265
+msgid "Hide the button on screens under 768px."
+msgstr "Sakrij dugme na ekranima užim od 768px."
+
+#: inc/WidgetCustomizer.php:267
+msgid "Keeps the button out of the way of chat bubbles and cookie banners on screens under 768px. Visitors on phones can still use their browser and system accessibility settings."
+msgstr "Sklanja dugme sa puta balončićima za ćaskanje i banerima za kolačiće na ekranima užim od 768px. Posetioci na telefonima i dalje mogu da koriste podešavanja pristupačnosti pregledača i sistema."
+
+#: inc/WidgetLanguageCard.php:42
+msgid "Widget Language"
+msgstr "Jezik vidžeta"
+
+#: inc/WidgetLanguageCard.php:44
+msgid "The language the widget opens in for your visitors. Each visitor can still switch languages inside the widget."
+msgstr "Jezik na kom se vidžet otvara za vaše posetioce. Svaki posetilac i dalje može da promeni jezik unutar vidžeta."
+
+#: inc/WidgetLanguageCard.php:54
+msgid "Default Language"
+msgstr "Podrazumevani jezik"
+
+#: inc/WidgetLanguageCard.php:56
+msgid "Auto (match each visitor's browser)"
+msgstr "Automatski (prema pregledaču svakog posetioca)"
+
+#: inc/WidgetLanguageCard.php:62
+msgid "Auto follows each visitor's browser language, then your page language. Pick a language to show the widget in that language to every visitor unless they choose another."
+msgstr "Automatski prati jezik pregledača svakog posetioca, a zatim jezik vaše stranice. Izaberite jezik da bi se vidžet prikazivao na tom jeziku svim posetiocima, osim ako sami ne izaberu drugi."
+
+#. translators: 1: language name, 2: WordPress locale code
+#: inc/WidgetLanguageCard.php:66
+#, php-format
+msgid "Your WordPress site language is %1$s (%2$s)."
+msgstr "Jezik vašeg WordPress sajta je %1$s (%2$s)."
+
+#: inc/WidgetLanguageCard.php:71
+#, php-format
+msgid "Use %s"
+msgstr "Koristi %s"
+
+#: inc/WidgetLanguageCard.php:77
+msgid "Save Language"
+msgstr "Sačuvaj jezik"
+
+#: inc/WidgetLanguageCard.php:79
+msgid "Saved. Changes typically apply immediately; allow up to 30 minutes for cached widgets."
+msgstr "Sačuvano. Promene se obično primenjuju odmah; za keširane vidžete sačekajte do 30 minuta."
+
+#: inc/WidgetLanguageCard.php:85
+msgid "Text-to-Speech voices and other advanced options live in"
+msgstr "Glasovi za pretvaranje teksta u govor i druge napredne opcije nalaze se u odeljku"
+
+#: inc/WidgetLanguageCard.php:109
+msgid "Missing site ID. Please refresh and try again."
+msgstr "Nedostaje ID sajta. Osvežite stranicu i pokušajte ponovo."
+
+#: inc/WidgetLanguageCard.php:143
+msgid "Could not save. Please try again."
+msgstr "Čuvanje nije uspelo. Pokušajte ponovo."
+
+#: inc/AgenticFixes/Labels.php:236
+msgid "Approved · your site is receiving fixes"
+msgstr "Odobreno · vaš sajt prima ispravke"
+
+#: inc/AgenticFixes/Labels.php:238
+msgid "(opens in a new tab)"
+msgstr "(otvara se u novoj kartici)"
+
+#: inc/AgenticFixes/Labels.php:239
+msgid "Most fixes don't change how the page looks."
+msgstr "Većina ispravki ne menja izgled stranice."
+
+#: inc/AgenticFixes/Labels.php:242
+msgid "Approved fixes are waiting for the first page load. Open a page that has an approved fix, then check back."
+msgstr "Odobrene ispravke čekaju prvo učitavanje stranice. Otvorite stranicu koja ima odobrenu ispravku, a zatim proverite ponovo."
+
+#. translators: %s: hours since last delivery
+#: inc/AgenticFixes/Labels.php:244
+#, php-format
+msgid "Fixes last delivered %s h ago. None of the pages with approved fixes has been visited in the last 24 hours."
+msgstr "Ispravke su poslednji put isporučene pre %s h. Nijedna stranica sa odobrenim ispravkama nije posećena u poslednja 24 sata."
+
+#: inc/AgenticFixes/Labels.php:246
+msgid "Fix approved on 1 page. It applies the next time that page loads — usually within a minute."
+msgstr "Ispravka je odobrena na 1 stranici. Primeniće se pri sledećem učitavanju te stranice — obično u roku od jednog minuta."
+
+#. translators: %s: number of pages
+#: inc/AgenticFixes/Labels.php:248
+#, php-format
+msgid "Fix approved on %s pages. It applies the next time each page loads — usually within a minute."
+msgstr "Ispravka je odobrena na %s stranica. Primeniće se pri sledećem učitavanju svake od tih stranica — obično u roku od jednog minuta."
+
+#: inc/api/ApiClient.php:178
+msgid "Connect this site to AllAccessible first."
+msgstr "Prvo povežite ovaj sajt sa AllAccessible."
+
+#. translators: %d: HTTP status code
+#: inc/api/ApiClient.php:194
+#, php-format
+msgid "AllAccessible did not accept the change (HTTP %d)."
+msgstr "AllAccessible nije prihvatio izmenu (HTTP %d)."
+
+#: inc/GettingStarted.php:33
+msgid "Connect your site to AllAccessible"
+msgstr "Povežite svoj sajt sa AllAccessible"
+
+#: inc/GettingStarted.php:36
+msgid "Connect"
+msgstr "Poveži"
+
+#: inc/GettingStarted.php:50
+msgid "Approve your first suggested fix ✦"
+msgstr "Odobrite svoju prvu predloženu ispravku ✦"
+
+#: inc/GettingStarted.php:61
+msgid "Create it"
+msgstr "Napravi je"
+
+#: inc/GettingStarted.php:63
+msgid "Publish it"
+msgstr "Objavi je"
+
+#: inc/GettingStarted.php:65
+msgid "Link it"
+msgstr "Poveži je"
+
+#: inc/GettingStarted.php:69
+msgid "Publish an accessibility statement page"
+msgstr "Objavite stranicu sa izjavom o pristupačnosti"
+
+#. translators: 1: done, 2: total
+#: inc/GettingStarted.php:121
+msgid "Hide"
+msgstr "Sakrij"
+
+#: inc/GettingStarted.php:132
+msgid "done"
+msgstr "urađeno"
+
+#: inc/GettingStarted.php:132
+msgid "to do"
+msgstr "preostalo"
+
+#: inc/OnboardingWizard.php:139
+#: inc/StatementPage.php:155
+#: inc/StatementPage.php:253
+#: inc/StatementPage.php:263
+#: inc/StatementPage.php:384
+#: inc/StatementPage.php:538
+msgid "Accessibility statement"
+msgstr "Izjava o pristupačnosti"
+
+#. translators: 1: current step number, 2: total steps
+#: inc/OnboardingWizard.php:142
+#, php-format
+msgid "Step %1$d of %2$d"
+msgstr "Korak %1$d od %2$d"
+
+#: inc/OnboardingWizard.php:525
+msgid "Next: accessibility statement"
+msgstr "Sledeće: izjava o pristupačnosti"
+
+#: inc/OnboardingWizard.php:537
+msgid "Would you like an accessibility statement page as well?"
+msgstr "Želite li i stranicu sa izjavom o pristupačnosti?"
+
+#: inc/OnboardingWizard.php:541
+msgid "Most accessibility guidelines expect one. It tells visitors what you do for accessibility and how to reach you. Nothing is published until you say so."
+msgstr "Većina smernica za pristupačnost je očekuje. Ona posetiocima govori šta radite za pristupačnost i kako da vas kontaktiraju. Ništa se ne objavljuje dok vi to ne odlučite."
+
+#: inc/OnboardingWizard.php:546
+msgid "Back"
+msgstr "Nazad"
+
+#: inc/StatementPage.php:124
+msgid "or call"
+msgstr "ili pozovite"
+
+#: inc/StatementPage.php:127
+msgid "If something on this site is hard to use, please let us know"
+msgstr "Ako je nešto na ovom sajtu teško za korišćenje, javite nam"
+
+#: inc/StatementPage.php:129
+msgid "Include the page address and what went wrong."
+msgstr "Navedite adresu stranice i šta je pošlo naopako."
+
+#: inc/StatementPage.php:150
+msgid "Accessibility Statement"
+msgstr "Izjava o pristupačnosti"
+
+#: inc/StatementPage.php:200
+msgid "That page could not be found."
+msgstr "Ta stranica nije pronađena."
+
+#: inc/StatementPage.php:303
+msgid "Unknown action"
+msgstr "Nepoznata radnja"
+
+#: inc/StatementPage.php:355
+msgid "Yes, use this page"
+msgstr "Da, koristi ovu stranicu"
+
+#: inc/StatementPage.php:356
+msgid "No, create a new one"
+msgstr "Ne, napravi novu"
+
+#: inc/StatementPage.php:336
+msgid "Published"
+msgstr "Objavljena"
+
+#: inc/StatementPage.php:336
+msgid "Draft"
+msgstr "Nacrt"
+
+#: inc/StatementPage.php:415
+msgid "Also add a small “Accessibility statement” link at the bottom of every page"
+msgstr "Dodaj i mali link „Izjava o pristupačnosti” na dnu svake stranice"
+
+#: inc/StatementPage.php:423
+msgid "Accessibility contact email"
+msgstr "Imejl za kontakt u vezi sa pristupačnošću"
+
+#: inc/StatementPage.php:425
+msgid "Phone (optional)"
+msgstr "Telefon (opciono)"
+
+#: inc/StatementNudge.php:98
+#: inc/StatementNudge.php:110
+#: inc/StatementPage.php:436
+#: inc/WhatsNew.php:40
+msgid "Create my statement page"
+msgstr "Napravi moju stranicu sa izjavom"
+
+#: inc/StatementPage.php:451
+msgid "Working…"
+msgstr "U toku…"
+
+#: inc/StatementPage.php:453
+msgid "Page saved, but AllAccessible could not be told about it yet. Use “Link it now” on the Dashboard."
+msgstr "Stranica je sačuvana, ali AllAccessible još nije obavešten o tome. Koristite „Poveži je sada” na kontrolnoj tabli."
+
+#: inc/StatementPage.php:539
+msgid "A page that tells visitors what you do for accessibility and how to reach you. Once linked, the on-page accessibility menu opens it."
+msgstr "Stranica koja posetiocima govori šta radite za pristupačnost i kako da vas kontaktiraju. Kada se poveže, meni za pristupačnost na stranici je otvara."
+
+#: inc/AgenticFixesPage.php:210
+msgid "Nothing open on checked pages"
+msgstr "Nema otvorenih problema na proverenim stranicama"
+
+#: inc/AgenticFixesPage.php:213
+msgid "A few fixes to go"
+msgstr "Još nekoliko ispravki"
+
+#: inc/AgenticFixesPage.php:220
+msgid "Score"
+msgstr "Ocena"
+
+#: inc/AgenticFixesPage.php:222
+msgid "of 100"
+msgstr "od 100"
+
+#: inc/AgenticFixesPage.php:230
+msgid "Pages audited"
+msgstr "Proverene stranice"
+
+#: inc/AgenticFixesPage.php:233
+msgid "on this site"
+msgstr "na ovom sajtu"
+
+#: inc/AgenticFixesPage.php:244
+msgid "Next scan overdue"
+msgstr "Sledeće skeniranje kasni"
+
+#. translators: %s: human-readable time until the next scan (e.g. "3 days")
+#: inc/AgenticFixesPage.php:249
+#, php-format
+msgid "Next in %s"
+msgstr "Sledeće za %s"
+
+#: inc/AgenticFixesPage.php:254
+msgid "On demand"
+msgstr "Na zahtev"
+
+#: inc/AgenticFixesPage.php:258
+msgid "Last scan"
+msgstr "Poslednje skeniranje"
+
+#: inc/AgenticFixesPage.php:271
+msgid "Pending your review ✦"
+msgstr "Čeka vaš pregled ✦"
+
+#: inc/AgenticFixesPage.php:275
+#: inc/DashboardLayout.php:431
+msgid "Waiting for a person"
+msgstr "Čeka ljudsku proveru"
+
+#: inc/AgenticFixesPage.php:276
+#: inc/DashboardLayout.php:434
+msgid "Queue is clear"
+msgstr "Red je prazan"
+
+#: inc/AgenticFixesPage.php:280
+msgid "Agentic fixes at a glance"
+msgstr "Agentske ispravke ukratko"
+
+#: inc/AgenticFixesPage.php:842
+#: inc/AgenticFixesPage.php:853
+msgid "Nothing waiting for you"
+msgstr "Ništa ne čeka na vas"
+
+#: inc/AgenticFixesPage.php:843
+#: inc/AgenticFixesPage.php:854
+msgid "Agents draft fixes after each scan. Run one and anything they find lands here for your approval."
+msgstr "Agenti pripremaju ispravke posle svakog skeniranja. Pokrenite jedno i sve što pronađu stiže ovde na vaše odobrenje."
+
+#: inc/DashboardLayout.php:270
+msgid "Overdue"
+msgstr "Kasni"
+
+#. translators: %s: number of open issues
+#: inc/DashboardLayout.php:293
+#, php-format
+msgid "%s issue open on the pages we've checked"
+msgid_plural "%s issues open on the pages we've checked"
+msgstr[0] "%s otvoren problem na stranicama koje smo proverili"
+msgstr[1] "%s otvorena problema na stranicama koje smo proverili"
+msgstr[2] "%s otvorenih problema na stranicama koje smo proverili"
+
+#: inc/DashboardLayout.php:296
+msgid "Nothing open on the pages we've checked"
+msgstr "Nema otvorenih problema na stranicama koje smo proverili"
+
+#. translators: %s: number of open issues
+#: inc/AgenticFixesPage.php:207
+#: inc/DashboardLayout.php:301
+#, php-format
+msgid "Looking good, %s issue left"
+msgid_plural "Looking good, %s issues left"
+msgstr[0] "Dobro izgleda, preostao je %s problem"
+msgstr[1] "Dobro izgleda, preostala su %s problema"
+msgstr[2] "Dobro izgleda, preostalo je %s problema"
+
+#: inc/DashboardLayout.php:304
+msgid "Looking good. Nothing open."
+msgstr "Dobro izgleda. Nema otvorenih problema."
+
+#: inc/DashboardLayout.php:306
+msgid "Good, a few fixes to go"
+msgstr "Dobro, još nekoliko ispravki"
+
+#: inc/DashboardLayout.php:310
+msgid "Needs work. Start with the top issues"
+msgstr "Treba poraditi. Počnite od najvažnijih problema"
+
+#. translators: 1: pages audited, 2: pages on this site
+#: inc/DashboardLayout.php:318
+#, php-format
+msgid "Only %1$s of %2$s pages on this site have been audited."
+msgstr "Provereno je samo %1$s od %2$s stranica na ovom sajtu."
+
+#. translators: %s: human time diff
+#: inc/DashboardLayout.php:334
+#, php-format
+msgid "Last scan was %s ago."
+msgstr "Poslednje skeniranje je bilo pre %s."
+
+#: inc/DashboardLayout.php:338
+msgid "Your scheduled scan is overdue."
+msgstr "Zakazano skeniranje kasni."
+
+#: inc/DashboardLayout.php:341
+msgid "Run a scan to get a real picture."
+msgstr "Pokrenite skeniranje da biste dobili pravu sliku."
+
+#. translators: %s: scan cadence, e.g. "Monthly"
+#: inc/DashboardLayout.php:397
+#, php-format
+msgid "Nothing needs you right now. AllAccessible agents re-check your site on a %s schedule."
+msgstr "Trenutno ništa ne zahteva vašu pažnju. AllAccessible agenti ponovo proveravaju vaš sajt po rasporedu: %s."
+
+#: inc/DashboardLayout.php:400
+msgid "Nothing needs you right now."
+msgstr "Trenutno ništa ne zahteva vašu pažnju."
+
+#: inc/DashboardLayout.php:406
+msgid "Fixes live on your site ✦"
+msgstr "Ispravke aktivne na vašem sajtu ✦"
+
+#: inc/DashboardLayout.php:410
+#, php-format
+msgid "%s more waiting for approval"
+msgid_plural "%s more waiting for approval"
+msgstr[0] "Još %s čeka na odobrenje"
+msgstr[1] "Još %s čekaju na odobrenje"
+msgstr[2] "Još %s čeka na odobrenje"
+
+#: inc/DashboardLayout.php:411
+msgid "Applied by AllAccessible agents"
+msgstr "Primenili AllAccessible agenti"
+
+#: inc/DashboardLayout.php:411
+msgid "Nothing approved yet"
+msgstr "Još ništa nije odobreno"
+
+#: inc/DashboardLayout.php:440
+msgid "Images with alt text"
+msgstr "Slike sa alternativnim tekstom"
+
+#. translators: %s: total images
+#. translators: %s: pageview allowance
+#. translators: %s = total number of images
+#: inc/DashboardLayout.php:443
+#: inc/DashboardLayout.php:456
+#: inc/ImageManagerPage.php:197
+#, php-format
+msgid "of %s"
+msgstr "od %s"
+
+#: inc/DashboardLayout.php:445
+#, php-format
+msgid "%s suggestion waiting"
+msgid_plural "%s suggestions waiting"
+msgstr[0] "%s predlog čeka"
+msgstr[1] "%s predloga čekaju"
+msgstr[2] "%s predloga čeka"
+
+#: inc/DashboardLayout.php:446
+msgid "All reviewed"
+msgstr "Sve pregledano"
+
+#: inc/DashboardLayout.php:453
+msgid "Pageviews this month"
+msgstr "Pregledi stranica ovog meseca"
+
+#. translators: %s: percent used
+#: inc/DashboardLayout.php:459
+#, php-format
+msgid "%s%% of your allowance used"
+msgstr "Iskorišćeno %s%% vašeg limita"
+
+#: inc/DashboardLayout.php:482
+msgid "Scan my site"
+msgstr "Skeniraj moj sajt"
+
+#: inc/DashboardLayout.php:482
+msgid "Scan all pages now"
+msgstr "Skeniraj sve stranice sada"
+
+#: inc/DashboardLayout.php:518
+msgid "Scan all pages"
+msgstr "Skeniraj sve stranice"
+
+#: inc/DashboardLayout.php:519
+msgid "AllAccessible agents find every published page on your site and check each one. It takes a few minutes and runs in the background."
+msgstr "AllAccessible agenti pronalaze svaku objavljenu stranicu na vašem sajtu i proveravaju svaku od njih. Traje nekoliko minuta i radi u pozadini."
+
+#: inc/DashboardLayout.php:549
+msgid "This month at a glance"
+msgstr "Ovaj mesec ukratko"
+
+#. translators: %s: percent
+#: inc/DashboardLayout.php:555
+#, php-format
+msgid "%s percent of monthly pageview allowance used"
+msgstr "Iskorišćeno %s procenata mesečnog limita pregleda stranica"
+
+#: inc/GettingStarted.php:105
+msgid "Finish setting up"
+msgstr "Završite podešavanje"
+
+#. translators: 1: done count, 2: total rows
+#: inc/GettingStarted.php:110
+#, php-format
+msgid "%1$d of %2$d done."
+msgstr "Urađeno %1$d od %2$d."
+
+#: inc/GettingStarted.php:114
+msgid "One step left and this card goes away."
+msgstr "Još jedan korak i ova kartica nestaje."
+
+#. translators: %d: steps left
+#: inc/GettingStarted.php:115
+#, php-format
+msgid "%d step left."
+msgid_plural "%d steps left."
+msgstr[0] "Preostao je %d korak."
+msgstr[1] "Preostala su %d koraka."
+msgstr[2] "Preostalo je %d koraka."
+
+#. translators: 1: done, 2: total
+#: inc/GettingStarted.php:120
+#, php-format
+msgid "%1$d of %2$d setup steps complete"
+msgstr "Završeno %1$d od %2$d koraka podešavanja"
+
+#: inc/ImageManagerPage.php:185
+msgid "Image alt text at a glance"
+msgstr "Alternativni tekst slika ukratko"
+
+#: inc/ImageManagerPage.php:187
+msgid "Images on your site"
+msgstr "Slike na vašem sajtu"
+
+#: inc/ImageManagerPage.php:189
+msgid "Discovered by scans"
+msgstr "Otkrivene skeniranjem"
+
+#: inc/ImageManagerPage.php:192
+msgid "With alt text"
+msgstr "Sa alternativnim tekstom"
+
+#. translators: %d = percentage of images that have alt text
+#: inc/ImageManagerPage.php:202
+#, php-format
+msgid "%d percent of images have alt text"
+msgstr "%d procenata slika ima alternativni tekst"
+
+#: inc/ImageManagerPage.php:207
+msgid "Nothing scanned yet"
+msgstr "Još ništa nije skenirano"
+
+#. translators: %d = percentage of images that have alt text
+#: inc/ImageManagerPage.php:211
+#, php-format
+msgid "%d%% covered"
+msgstr "%d%% pokriveno"
+
+#: inc/ImageManagerPage.php:216
+msgid "Missing alt text"
+msgstr "Nedostaje alternativni tekst"
+
+#: inc/ImageManagerPage.php:219
+msgid "Screen readers skip these"
+msgstr "Čitači ekrana ih preskaču"
+
+#: inc/ImageManagerPage.php:221
+msgid "Nothing missing"
+msgstr "Ništa ne nedostaje"
+
+#: inc/ImageManagerPage.php:227
+msgid "Written by AllAccessible agents"
+msgstr "Napisali AllAccessible agenti"
+
+#: inc/ImageManagerPage.php:506
+msgid "Run a site scan to discover images. AllAccessible agents write alt text for each one; you review or edit it here."
+msgstr "Pokrenite skeniranje sajta da biste otkrili slike. AllAccessible agenti pišu alternativni tekst za svaku od njih; vi ga ovde pregledate ili menjate."
+
+#: inc/ImageManagerPage.php:509
+msgid "Scan your site"
+msgstr "Skeniraj svoj sajt"
+
+#: inc/StatementPage.php:343
+msgid "Is this your statement page?"
+msgstr "Da li je ovo vaša stranica sa izjavom?"
+
+#. translators: 1: date, 2: author display name
+#: inc/StatementPage.php:349
+#, php-format
+msgid "created %1$s by %2$s"
+msgstr "napravljena %1$s, autor %2$s"
+
+#. translators: 1: date, 2: author display name
+#: inc/StatementPage.php:349
+#, php-format
+msgid "created %s"
+msgstr "napravljena %s"
+
+#: inc/StatementPage.php:357
+msgid "Open in editor"
+msgstr "Otvori u uređivaču"
+
+#: inc/StatementPage.php:359
+msgid "Using it links the page to AllAccessible. Nothing on the page itself changes."
+msgstr "Njenim korišćenjem stranica se povezuje sa AllAccessible. Na samoj stranici se ništa ne menja."
+
+#: inc/StatementPage.php:371
+msgid "Your accessibility statement is live and linked"
+msgstr "Vaša izjava o pristupačnosti je objavljena i povezana"
+
+#: inc/StatementPage.php:373
+msgid "Your accessibility statement is live"
+msgstr "Vaša izjava o pristupačnosti je objavljena"
+
+#: inc/StatementPage.php:375
+msgid "Your accessibility statement is still a draft"
+msgstr "Vaša izjava o pristupačnosti je još uvek nacrt"
+
+#: inc/StatementPage.php:392
+msgid "visitors reach it from the accessibility menu"
+msgstr "posetioci do nje stižu iz menija za pristupačnost"
+
+#: inc/StatementPage.php:394
+msgid "nothing is public until you publish it"
+msgstr "ništa nije javno dok je ne objavite"
+
+#: inc/StatementPage.php:400
+msgid "Review and publish"
+msgstr "Pregledaj i objavi"
+
+#: inc/StatementPage.php:402
+msgid "Link it to AllAccessible"
+msgstr "Poveži je sa AllAccessible"
+
+#: inc/StatementPage.php:403
+#: inc/StatementPage.php:406
+msgid "Edit wording"
+msgstr "Izmeni tekst"
+
+#: inc/StatementPage.php:405
+msgid "View page"
+msgstr "Prikaži stranicu"
+
+#: inc/StatementPage.php:421
+msgid "We will create a page with the current statement wording from your AllAccessible dashboard. You choose when it goes live."
+msgstr "Napravićemo stranicu sa trenutnim tekstom izjave iz vaše AllAccessible kontrolne table. Vi birate kada će biti objavljena."
+
+#: inc/StatementPage.php:429
+msgid "How should we create it?"
+msgstr "Kako da je napravimo?"
+
+#: inc/StatementPage.php:431
+msgid "Save as a draft"
+msgstr "Sačuvaj kao nacrt"
+
+#: inc/StatementPage.php:431
+msgid "Review it in the editor first. Recommended."
+msgstr "Prvo je pregledajte u uređivaču. Preporučeno."
+
+#: inc/StatementPage.php:432
+msgid "Publish right away"
+msgstr "Objavi odmah"
+
+#: inc/StatementPage.php:432
+msgid "Goes live at /accessibility-statement and links from the accessibility menu."
+msgstr "Objavljuje se na /accessibility-statement i povezuje iz menija za pristupačnost."
+
+#: inc/api/ApiClient.php:1338
+msgid "A scan is already running for this site, so a new one was not started. If this keeps happening, contact support."
+msgstr "Skeniranje za ovaj sajt je već u toku, pa novo nije pokrenuto. Ako se ovo ponavlja, obratite se podršci."
+
+#: inc/api/ApiClient.php:1340
+msgid "A full-site scan ran recently, and your plan allows one per scan period. You can still rescan a single page from the admin bar while viewing it."
+msgstr "Skeniranje celog sajta je nedavno obavljeno, a vaš plan dozvoljava jedno po periodu skeniranja. I dalje možete ponovo skenirati pojedinačnu stranicu iz administratorske trake dok je gledate."
+
+#: inc/api/ApiClient.php:1342
+msgid "Full-site scans are not included in this site's plan."
+msgstr "Skeniranja celog sajta nisu uključena u plan ovog sajta."
+
+#: inc/api/ApiClient.php:1344
+msgid "No pages were found to scan. Add your sitemap URL and try again."
+msgstr "Nije pronađena nijedna stranica za skeniranje. Dodajte URL mape sajta i pokušajte ponovo."
+
+#: inc/api/ApiClient.php:1346
+msgid "The scan could not be started. Try again in a few minutes."
+msgstr "Skeniranje nije moglo da se pokrene. Pokušajte ponovo za nekoliko minuta."
+
+#. translators: 1: stale page count, 2: pages audited, 3: human time diff
+#: inc/DashboardLayout.php:326
+#, php-format
+msgid "%1$s of %2$s audited pages were last checked over %3$s ago."
+msgstr "%1$s od %2$s proverenih stranica poslednji put je provereno pre više od %3$s."
+
+#. translators: 1: human-readable time difference, 2: reason sentence
+#: inc/ScanTriggerPanel.php:134
+#, php-format
+msgid "Scan requested %1$s ago. %2$s"
+msgstr "Skeniranje zatraženo pre %1$s. %2$s"
+
+#. translators: %s: human-readable time difference
+#: inc/ScanTriggerPanel.php:140
+#, php-format
+msgid "Last scan started %s ago"
+msgstr "Poslednje skeniranje pokrenuto pre %s"
+
+#. translators: %s: human-readable time difference
+#: inc/ScanTriggerPanel.php:143
+#, php-format
+msgid "Last scan requested %s ago"
+msgstr "Poslednje skeniranje zatraženo pre %s"
+
+#: allaccessible.php:463
+#: inc/ScanTriggerPanel.php:287
+msgid "Scan started just now"
+msgstr "Skeniranje je upravo pokrenuto"
+
+#: inc/ScanTriggerPanel.php:316
+msgid "Scan requested just now but not started."
+msgstr "Skeniranje je upravo zatraženo, ali nije pokrenuto."
+
+#: allaccessible.php:461
+msgid "Scan requested. The server is still confirming it; check back in a few minutes."
+msgstr "Skeniranje je zatraženo. Server ga još potvrđuje; proverite ponovo za nekoliko minuta."
+
+#: allaccessible.php:464
+msgid "Scan requested just now"
+msgstr "Skeniranje je upravo zatraženo"
+
+#: inc/StatementNudge.php:87
+msgid "New in 2.2: your accessibility statement page."
+msgstr "Novo u verziji 2.2: vaša stranica sa izjavom o pristupačnosti."
+
+#: inc/StatementNudge.php:88
+msgid "We draft it from your AllAccessible statement, you publish it, and the accessibility menu links visitors to it."
+msgstr "Mi je sastavljamo iz vaše AllAccessible izjave, vi je objavljujete, a meni za pristupačnost vodi posetioce do nje."
+
+#: inc/StatementNudge.php:99
+#: inc/StatementNudge.php:111
+msgid "Not now"
+msgstr "Ne sada"
+
+#: inc/WhatsNew.php:35
+msgid "What's new in AllAccessible 2.2"
+msgstr "Šta je novo u AllAccessible 2.2"
+
+#: inc/WhatsNew.php:38
+msgid "Build your accessibility statement page"
+msgstr "Napravite stranicu sa izjavom o pristupačnosti"
+
+#: inc/WhatsNew.php:44
+msgid "A status-first dashboard"
+msgstr "Kontrolna tabla koja prvo pokazuje stanje"
+
+#: inc/WhatsNew.php:45
+msgid "One health card answers \"is my site OK?\" in plain words, says when the score only covers part of your site, and carries one clear next action."
+msgstr "Jedna kartica stanja jednostavnim rečima odgovara na pitanje „da li je moj sajt u redu?”, kaže kada ocena pokriva samo deo sajta i nudi jednu jasnu sledeću radnju."
+
+#: inc/WhatsNew.php:48
+msgid "Scan from the overview"
+msgstr "Skeniranje iz pregleda"
+
+#: inc/WhatsNew.php:49
+msgid "When a scan is due it runs right from the overview with live progress, and if it cannot start the plugin tells you why."
+msgstr "Kada je skeniranje na redu, pokreće se direktno iz pregleda uz napredak uživo, a ako ne može da se pokrene, dodatak vam kaže zašto."
+
+#: inc/WhatsNew.php:110
+msgid "What's new"
+msgstr "Šta je novo"
+
+#: inc/WhatsNew.php:132
+msgid "Release notes"
+msgstr "Beleške o izdanju"
+
+#: inc/WhatsNew.php:148
+msgid "Got it"
+msgstr "Razumem"
+
+#: inc/StatementNudge.php:93
+msgid "New in 2.2"
+msgstr "Novo u 2.2"
+
+#: inc/StatementNudge.php:94
+msgid "Your accessibility statement page"
+msgstr "Vaša stranica sa izjavom o pristupačnosti"
+
+#: inc/StatementPage.php:126
+msgid "Accessibility contact"
+msgstr "Kontakt za pristupačnost"
+
+#: inc/StatementPage.php:177
+msgid "Only a page created by the plugin can be refreshed."
+msgstr "Samo stranica koju je kreirao dodatak može da se osveži."
+
+#: inc/StatementPage.php:181
+msgid "Could not fetch the current statement wording. Try again in a minute."
+msgstr "Nije moguće preuzeti trenutni tekst izjave. Pokušajte ponovo za minut."
+
+#: inc/StatementPage.php:408
+msgid "Click again to replace the page text"
+msgstr "Kliknite ponovo da zamenite tekst stranice"
+
+#: inc/StatementPage.php:408
+msgid "Refresh from AllAccessible"
+msgstr "Osveži iz AllAccessible-a"
+
+#: inc/StatementPage.php:411
+msgid "Refresh replaces the statement text with the current wording from your AllAccessible dashboard. Your contact details stay, and the previous version is kept in the page's revisions."
+msgstr "Osvežavanje zamenjuje tekst izjave trenutnim tekstom iz vaše AllAccessible kontrolne table. Vaši kontakt podaci ostaju, a prethodna verzija se čuva u revizijama stranice."
+
+#: inc/WhatsNew.php:39
+msgid "We draft it from your AllAccessible statement, you publish it as a page, and the accessibility menu links visitors to it. If you already have one, we ask before touching anything. When the wording changes, one click refreshes the page."
+msgstr "Sastavljamo je iz vaše AllAccessible izjave, vi je objavljujete kao stranicu, a meni pristupačnosti vodi posetioce do nje. Ako je već imate, pitamo pre nego što bilo šta promenimo. Kada se tekst promeni, jedan klik osvežava stranicu."
+
+#. translators: 1: fixes waiting for approval, 2: issues that need a manual fix
+#: inc/DashboardLayout.php:419
+#, php-format
+msgid "%1$s to approve · %2$s needs a manual fix"
+msgid_plural "%1$s to approve · %2$s need a manual fix"
+msgstr[0] "%1$s za odobrenje · %2$s problem zahteva ručnu ispravku"
+msgstr[1] "%1$s za odobrenje · %2$s problema zahtevaju ručnu ispravku"
+msgstr[2] "%1$s za odobrenje · %2$s problema zahteva ručnu ispravku"
+
+#. translators: %s: fixes waiting for approval
+#: inc/DashboardLayout.php:425
+#, php-format
+msgid "%s fix to approve"
+msgid_plural "%s fixes to approve"
+msgstr[0] "%s ispravka za odobrenje"
+msgstr[1] "%s ispravke za odobrenje"
+msgstr[2] "%s ispravki za odobrenje"
+
+#. translators: %s: issues that need a manual fix
+#: inc/DashboardLayout.php:428
+#, php-format
+msgid "%s needs a manual fix"
+msgid_plural "%s need a manual fix"
+msgstr[0] "%s problem zahteva ručnu ispravku"
+msgstr[1] "%s problema zahtevaju ručnu ispravku"
+msgstr[2] "%s problema zahteva ručnu ispravku"
+
+#: inc/ScanTriggerPanel.php:194
+msgid "Open Agentic Fixes"
+msgstr "Otvori Agentske ispravke"
+
+#: inc/StatementNudge.php:149
+msgid "That did not save. Reload the page and try again."
+msgstr "Nije sačuvano. Ponovo učitajte stranicu i pokušajte ponovo."
+
+#. translators: %s: statement page title
+#: inc/StatementPage.php:389
+#, php-format
+msgid "Preview “%s”"
+msgstr "Pregled „%s“"

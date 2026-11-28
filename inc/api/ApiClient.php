@@ -71,7 +71,7 @@ class AllAccessible_ApiClient {
      * @return object|WP_Error Site validation data or error
      */
     public function get_site_options($force_refresh = false) {
-        
+        // Per-request memo — multiple consumers (TierGate, Sentry, columns,
         // settings) call this within a single request; only the first may
         // touch the network.
         static $memo = null;
@@ -386,7 +386,9 @@ class AllAccessible_ApiClient {
         return $this->get_billing_url();
     }
 
-    
+    /**
+     * Legacy V1 → current-tier migration landing page.
+     */
     public function get_migration_url() {
         $site_id = $this->get_site_id();
         if ($site_id) {
@@ -837,7 +839,19 @@ class AllAccessible_ApiClient {
     /** Per-call status filter — set by get_manifest_summary, read by URL builder. */
     private $_summary_status_filter = null;
 
-    
+    /**
+     * Paginated alt-text grid for the Image Description Manager (KAN-19).
+     * Read endpoint — simple query-string auth. Server validates account/site
+     * ownership before returning rows.
+     * See docs/plugin-architecture-internals.md (internal) for the response shape.
+     *
+     * @param array $args {
+     *   @type int    $page    1-based page number (default 1)
+     *   @type int    $perPage Items per page, max 100 (default 24)
+     *   @type string $filter  'all' | 'missing' | 'ai' | 'manual'
+     * }
+     * @return array|WP_Error
+     */
     public function get_plugin_images($args = array()) {
         $account_id = get_option('aacb_accountID');
         if (!$account_id) {
@@ -1030,7 +1044,15 @@ class AllAccessible_ApiClient {
         delete_transient('aacb_cache_audit_aggregation_v1');
     }
 
-    
+    /**
+     * Override alt text on a single image row (KAN-19). Signed mutation sent
+     * to the App service. Caller must validate input length (1-500 chars)
+     * before this is called; server enforces the same bounds defensively.
+     *
+     * @param int    $image_id  Image row id.
+     * @param string $text      New alt text. Trimmed by server.
+     * @return array|WP_Error   Updated row projection on success.
+     */
     public function override_image_alt_text($image_id, $text) {
         $image_id = (int) $image_id;
         if ($image_id <= 0) {
@@ -1487,7 +1509,14 @@ class AllAccessible_ApiClient {
         return sanitize_text_field($locale);
     }
 
-    
+    /**
+     * Issue an HTTP request with one retry on TRANSIENT failures (connection
+     * timeouts, 502/503/504). A single blip is logged non-reporting (info) and
+     * retried after a short backoff; only a persistent failure falls through to
+     * the caller's error reporting. Cuts Sentry noise from one-off cURL 28 /
+     * 5xx against slow upstreams (WORDPRESS-PLUGIN-6/7/8) without hiding real
+     * outages (two consecutive failures still report).
+     */
     private function remote_with_retry($url, $args, $resign = null) {
         $attempts = 2;
         $delay_ms = 300;
@@ -1495,7 +1524,7 @@ class AllAccessible_ApiClient {
 
         // Total wall-clock budget. Without this a 15s-timeout call became a
         // 30.3s call the moment retry was added, and admin pages that make
-        
+        // several sequential calls could exceed PHP-FPM's request timeout and
         // return a 502 instead of degrading gracefully. The retry gets whatever
         // is left of the budget, never a second full timeout.
         $budget    = (float) ($args['timeout'] ?? 15);
@@ -1580,7 +1609,7 @@ class AllAccessible_ApiClient {
             // Transient connectivity (timeout / cURL 28 / connection reset) is
             // expected background noise on a hot path — log at warn for rate
             // visibility, not error. Genuinely unexpected transport failures
-            
+            // still go to error. $endpoint rides along so Sentry can say WHICH
             // API path timed out (WORDPRESS-PLUGIN-N was unattributable without it).
             $err_code = $response->get_error_code();
             $err_msg  = $response->get_error_message();
