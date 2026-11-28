@@ -1,0 +1,17 @@
+{
+  "name": "allaccessible-wordpress-plugin",
+  "version": "2.1.4",
+  "description": "AllAccessible WordPress Plugin",
+  "scripts": {
+    "test": "node ../tests/validate-v2.js",
+    "test:legacy": "node ../tests/validate.js",
+    "predeploy": "node ../tests/predeploy-check.js",
+    "i18n:pot": "wp i18n make-pot . languages/allaccessible.pot --domain=allaccessible --exclude=build,node_modules,tests,demo,dist --skip-js --headers='{\"Report-Msgid-Bugs-To\":\"https://wordpress.org/support/plugin/allaccessible\"}'",
+    "i18n:po": "wp i18n update-po languages/allaccessible.pot languages/",
+    "i18n:mo": "for f in languages/*.po; do msgfmt -c -o \"${f%.po}.mo\" \"$f\" || exit 1; done",
+    "i18n": "npm run i18n:pot && npm run i18n:po && npm run i18n:mo"
+  },
+  "keywords": ["wordpress", "accessibility", "wcag", "ada"],
+  "author": "AllAccessible Team",
+  "license": "GPL-2.0-or-later"
+}
